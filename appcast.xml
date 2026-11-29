@@ -17,6 +17,99 @@
         <description>Updates for RGMP, a music player for macOS.</description>
         <language>en</language>
         <item>
+            <title>Version 2.7</title>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>2.7</sparkle:shortVersionString>
+            <sparkle:channel>beta</sparkle:channel>
+            <pubDate>Sun, 29 Nov 2026 21:44:31 +0300</pubDate>
+            <description xml:lang="en" sparkle:format="markdown">- added: "Keyboard Shortcuts" now has "Play/Pause", "Next Track" and "Previous Track" - you can give them a shortcut of your own, on a Mac with a Touch Bar for instance, and the ⏮ ⏯ ⏭ keys on the keyboard work as before;
+- added: **keys in the window** - every command in "Keyboard Shortcuts" now has two keys: "Everywhere" and "In Window". An "In Window" key works while the player's window is in front, and it can be a single letter with no ⌘ or ⌃. Out of the box Space pauses and resumes, and in the search field letters type as usual;
+- added: **signing in to a YouTube account** - when **YouTube asks you to confirm you're not a bot**, the YouTube Support plugin asks again on behalf of the account, and the link, the track or the live broadcast opens. You sign in on the plugin's page in "Plugins"; without signing in everything works as before;
+- added: **going back to the last playlist** - a double click on the open tab brings back the tab that was open before it, another double click goes back again; "Play Last Opened Playlist" in the track menu starts it straight away. The player remembers the last tab after a restart too;
+- added: "Send To" in the track menu opens the selected files in another app - the list has the apps that can open such files, plus "Other Application…" to pick any; the "Add to Bookmarks" item, which did nothing, is gone from the menu;
+- added: in "Thanks" in the "About RGMP" window - the first person to support the project with a donation. Thank you!
+- fixed: the player's window no longer hangs at launch on a licence agreement nobody had opened, or on looking for VST® 3 plugins at the first launch; a long playlist on macOS 26.6 no longer hangs when a display is connected or disconnected;
+- fixed: seeking in long files on a slow disk or in a network folder no longer freezes the window - the bar moves to the new spot at once and the sound catches up as soon as the disk answers;
+- fixed: a playlist grouped by folders no longer hangs when the files are on a slow or network disk;
+- fixed: HLS radio stations (an address ending in .m3u8) and YouTube live broadcasts start playing right after connecting - before, the player stayed silent for a few seconds while showing the bitrate, and sometimes took that silence for a dropout and connected again;
+- fixed: the player's window no longer hangs at launch while going through other apps' crash reports - it happened if VST3 effects or plugins had been running the time before;
+- fixed: the player's window no longer has macOS tabs ("Show All Tabs", "Merge All Windows") - they opened extra copies of the player's window, and the player could crash in the tab overview;
+- fixed: a long playlist no longer hangs for a few seconds when the list scrolls to the playing track far down or a tab opens where it was left - and after that, files are added to such a playlist without pauses of several seconds; files added to the start of a long playlist or after the playing track go in several times faster.
+
+![VST Compatible](https://gewisser.github.io/RGMP-releases/images/vst-compatible.svg)
+
+VST is a registered trademark of Steinberg Media Technologies GmbH.</description>
+            <description xml:lang="de" sparkle:format="markdown">- neu: unter "Tastaturkurzbefehle" gibt es jetzt "Wiedergabe/Pause", "Nächster Titel" und "Vorheriger Titel" - man kann ihnen ein eigenes Tastenkürzel geben, etwa auf einem Mac mit Touch Bar, und die Tasten ⏮ ⏯ ⏭ der Tastatur funktionieren wie bisher;
+- neu: **Tasten im Fenster** - jeder Befehl unter "Tastaturkurzbefehle" hat jetzt zwei Tasten: "Überall" und "Im Fenster". Eine Taste "Im Fenster" wirkt, solange das Fenster des Players vorne ist, und darf ein einzelner Buchstabe ohne ⌘ und ⌃ sein. Ab Werk pausiert die Leertaste und setzt fort, und im Suchfeld werden Buchstaben wie gewohnt getippt;
+- neu: **Anmeldung mit einem YouTube-Konto** - wenn **YouTube verlangt, dass man bestätigt, kein Bot zu sein**, wiederholt das Plugin YouTube Support die Anfrage im Namen des Kontos, und der Link, der Titel oder die Live-Übertragung öffnet sich. Anmelden kann man sich auf der Seite des Plugins unter "Plug-ins"; ohne Anmeldung funktioniert alles wie bisher;
+- neu: **zurück zur letzten Wiedergabeliste** - ein Doppelklick auf den geöffneten Tab bringt den Tab zurück, der davor offen war, ein weiterer Doppelklick wieder zurück; "Zuletzt geöffnete Wiedergabeliste abspielen" im Titelmenü startet ihn sofort. Der Player merkt sich den letzten Tab auch nach einem Neustart;
+- neu: "Senden an" im Titelmenü öffnet die ausgewählten Dateien in einer anderen App - in der Liste stehen die Apps, die solche Dateien öffnen können, und "Andere Anwendung…", um eine beliebige zu wählen; der Eintrag "Zu Lesezeichen hinzufügen", hinter dem nichts steckte, ist aus dem Menü verschwunden;
+- neu: unter "Danksagungen" im Fenster "Über RGMP" - der erste Mensch, der das Projekt mit einer Spende unterstützt hat. Danke!
+- behoben: das Fenster des Players hängt beim Start nicht mehr an einer Lizenzvereinbarung, die niemand geöffnet hatte, und nicht mehr an der Suche nach VST® 3-Plugins beim ersten Start; eine lange Wiedergabeliste hängt unter macOS 26.6 nicht mehr, wenn ein Monitor angeschlossen oder getrennt wird;
+- behoben: Spulen in langen Dateien auf einer langsamen Festplatte oder in einem Netzwerkordner friert das Fenster nicht mehr ein - der Balken springt sofort an die neue Stelle, und der Ton holt auf, sobald die Festplatte antwortet;
+- behoben: eine nach Ordnern gruppierte Wiedergabeliste hängt nicht mehr, wenn die Dateien auf einer langsamen oder einer Netzwerkfestplatte liegen;
+- behoben: HLS-Radiosender (eine Adresse auf .m3u8) und YouTube-Live-Übertragungen sind gleich nach dem Verbinden zu hören - vorher schwieg der Player ein paar Sekunden, während er die Bitrate zeigte, und hielt die Stille manchmal für einen Abbruch und verband sich neu;
+- behoben: das Fenster des Players hängt beim Start nicht mehr, während er Absturzberichte anderer Apps durchgeht - das passierte, wenn beim letzten Mal VST3-Effekte oder Plugins gelaufen waren;
+- behoben: das Fenster des Players hat keine macOS-Tabs mehr ("Alle Tabs einblenden", "Alle Fenster zusammenführen") - darüber öffneten sich zusätzliche Kopien des Player-Fensters, und in der Tab-Übersicht konnte der Player abstürzen;
+- behoben: eine lange Wiedergabeliste hängt nicht mehr ein paar Sekunden, wenn die Liste zum laufenden Titel weit unten scrollt oder ein Tab dort aufgeht, wo man ihn verlassen hat - und danach werden Dateien ohne sekundenlange Pausen in so eine Liste eingefügt; Dateien, die am Anfang einer langen Wiedergabeliste oder nach dem laufenden Titel eingefügt werden, landen dort um ein Vielfaches schneller.
+
+![VST Compatible](https://gewisser.github.io/RGMP-releases/images/vst-compatible.svg)
+
+VST is a registered trademark of Steinberg Media Technologies GmbH.</description>
+            <description xml:lang="fr" sparkle:format="markdown">- ajouté : "Raccourcis clavier" propose maintenant "Lecture/Pause", "Piste suivante" et "Piste précédente" - on peut leur donner son propre raccourci, par exemple sur un Mac avec Touch Bar, et les touches ⏮ ⏯ ⏭ du clavier fonctionnent comme avant ;
+- ajouté : **des touches dans la fenêtre** - chaque commande de "Raccourcis clavier" a maintenant deux touches : "Partout" et "Dans la fenêtre". Une touche "Dans la fenêtre" fonctionne tant que la fenêtre du lecteur est au premier plan, et peut être une seule lettre sans ⌘ ni ⌃. D'origine, la barre d'espace met en pause et reprend, et dans le champ de recherche les lettres se tapent normalement ;
+- ajouté : **la connexion à un compte YouTube** - quand **YouTube demande de confirmer qu'on n'est pas un robot**, le plug-in YouTube Support refait la demande au nom du compte, et le lien, la piste ou le direct s'ouvre. On se connecte sur la page du plug-in dans "Plug-ins" ; sans connexion, tout fonctionne comme avant ;
+- ajouté : **le retour à la liste précédente** - un double clic sur l'onglet ouvert ramène l'onglet ouvert avant lui, un autre double clic revient en arrière ; "Lire la dernière liste ouverte" dans le menu d'une piste la lance tout de suite. Le lecteur se souvient du dernier onglet même après un redémarrage ;
+- ajouté : "Envoyer vers" dans le menu d'une piste ouvre les fichiers sélectionnés dans une autre app - la liste montre les apps qui savent ouvrir ces fichiers, et "Autre application…" pour en choisir n'importe laquelle ; l'élément "Ajouter aux signets", qui ne faisait rien, a quitté le menu ;
+- ajouté : dans "Remerciements" de la fenêtre "À propos de RGMP" - la première personne à avoir soutenu le projet par un don. Merci !
+- corrigé : la fenêtre du lecteur ne se bloque plus au lancement sur un contrat de licence que personne n'avait ouvert, ni sur la recherche des plug-ins VST® 3 au premier lancement ; une longue liste sous macOS 26.6 ne se bloque plus quand on branche ou débranche un écran ;
+- corrigé : se déplacer dans un long fichier sur un disque lent ou dans un dossier réseau ne fige plus la fenêtre - la barre se place tout de suite au nouvel endroit, et le son suit dès que le disque répond ;
+- corrigé : une liste groupée par dossiers ne se bloque plus quand les fichiers sont sur un disque lent ou réseau ;
+- corrigé : les radios HLS (une adresse en .m3u8) et les directs YouTube se font entendre dès la connexion - avant, le lecteur restait muet quelques secondes en affichant le débit, et prenait parfois ce silence pour une coupure et se reconnectait ;
+- corrigé : la fenêtre du lecteur ne se bloque plus au lancement en parcourant les rapports de plantage d'autres apps - cela arrivait si des effets VST3 ou des plug-ins avaient tourné la fois précédente ;
+- corrigé : la fenêtre du lecteur n'a plus d'onglets macOS ("Afficher tous les onglets", "Fusionner toutes les fenêtres") - ils ouvraient des copies en trop de la fenêtre du lecteur, et le lecteur pouvait planter dans l'aperçu des onglets ;
+- corrigé : une longue liste ne se bloque plus quelques secondes quand elle défile jusqu'à la piste en cours tout en bas ou qu'un onglet s'ouvre là où on l'avait laissé - et ensuite, les fichiers s'ajoutent à une telle liste sans pauses de plusieurs secondes ; les fichiers ajoutés au début d'une longue liste ou après la piste en cours y arrivent plusieurs fois plus vite.
+
+![VST Compatible](https://gewisser.github.io/RGMP-releases/images/vst-compatible.svg)
+
+VST is a registered trademark of Steinberg Media Technologies GmbH.</description>
+            <description xml:lang="ja" sparkle:format="markdown">- 追加: "キーボードショートカット" に "再生/一時停止"、"次の曲"、"前の曲" が加わった。好きなショートカットを割り当てられるので、たとえば Touch Bar 付きの Mac でも使える。キーボードの ⏮ ⏯ ⏭ キーはこれまでどおり動く
+- 追加: **ウインドウ内のキー** - "キーボードショートカット" のどのコマンドにも、"どこでも" と "ウインドウ内" の 2 つのキーがつくようになった。"ウインドウ内" のキーはプレーヤーのウインドウが前面にある間だけ動き、⌘ や ⌃ なしの 1 文字でもいい。最初からスペースで一時停止と再開ができ、検索フィールドでは文字が普通に入力される
+- 追加: **YouTube アカウントでのログイン** - **YouTube がロボットでないことの確認を求めてきたとき**、YouTube Support プラグインがアカウントの名前でもう一度リクエストし、リンク、曲、ライブ配信が開く。ログインは "プラグイン" のプラグインのページからできる。ログインしなくても、これまでどおりすべて動く
+- 追加: **前のプレイリストに戻る** - 開いているタブをダブルクリックすると、その前に開いていたタブに戻り、もう一度ダブルクリックすると元に戻る。曲のメニューの "直前のプレイリストを再生" ですぐに再生も始まる。前のタブはプレーヤーを再起動しても覚えている
+- 追加: 曲のメニューの "送る" で、選んだファイルをほかのアプリで開ける。リストにはそのファイルを開けるアプリが並び、"その他のアプリケーション…" で好きなアプリを選べる。何もしなかった "ブックマークに追加" はメニューから消えた
+- 追加: "RGMPについて" ウインドウの "謝辞" に、寄付でプロジェクトを支援してくれた最初の人が載った。ありがとう!
+- 修正: 誰も開いていない使用許諾契約や、初回起動時の VST® 3 プラグインの検索で、起動時にプレーヤーのウインドウが固まることがなくなった。macOS 26.6 で、モニタをつないだり外したりしたときに長いプレイリストが固まることもなくなった
+- 修正: 遅いディスクやネットワークフォルダにある長いファイルをシークしても、ウインドウが固まらなくなった。バーはすぐに新しい位置に移り、音はディスクが応答しだい追いつく
+- 修正: フォルダでグループ化したプレイリストが、ファイルが遅いディスクやネットワークディスクにあるときに固まらなくなった
+- 修正: HLS のラジオ局 (.m3u8 で終わるアドレス) と YouTube のライブ配信が、接続してすぐに鳴るようになった。以前はビットレートを表示したまま数秒間無音で、その無音を切断と取り違えて接続し直すこともあった
+- 修正: 起動時にほかのアプリのクラッシュレポートを読んでいる間、プレーヤーのウインドウが固まることがなくなった。前回 VST3 エフェクトやプラグインが動いていたときに起きていた
+- 修正: プレーヤーのウインドウから macOS のタブ ("すべてのタブを表示"、"すべてのウインドウを結合") がなくなった。そこからプレーヤーのウインドウの余計なコピーが開き、タブの一覧ではプレーヤーがクラッシュすることもあった
+- 修正: 長いプレイリストで、ずっと下にある再生中の曲までリストがスクロールするときや、タブが前回の位置で開くときに、数秒固まることがなくなった。そのあとのファイルの追加でも数秒の待ちがなくなり、長いプレイリストの先頭や再生中の曲のあとに追加するファイルは何倍も速く入る
+
+![VST Compatible](https://gewisser.github.io/RGMP-releases/images/vst-compatible.svg)
+
+VST is a registered trademark of Steinberg Media Technologies GmbH.</description>
+            <description xml:lang="ru" sparkle:format="markdown">- добавлено: в "Горячих клавишах" появились "Старт/пауза", "Следующий трек" и "Предыдущий трек" - им можно назначить своё сочетание, например для Mac с Touch Bar, а клавиши ⏮ ⏯ ⏭ на клавиатуре работают как раньше;
+- добавлено: **клавиши в окне** - у каждой команды "Горячих клавиш" теперь две клавиши: "Везде" и "В окне". Клавиша "В окне" работает, пока окно плеера впереди, и может быть одной буквой без ⌘ и ⌃. Пробел из коробки ставит на паузу и продолжает, а в поле поиска буквы печатаются как обычно;
+- добавлено: **вход в аккаунт YouTube** - когда **YouTube просит подтвердить, что вы не робот**, плагин YouTube Support повторяет запрос от имени аккаунта, и ссылка, трек или прямой эфир открываются. Войти можно на странице плагина в "Плагинах"; без входа всё работает как раньше;
+- добавлено: **возврат к прошлому плейлисту** - двойной щелчок по открытой вкладке возвращает вкладку, открытую до неё, ещё один двойной щелчок - обратно; пункт меню трека "Проиграть прошлый плейлист" сразу запускает её. Плеер помнит прошлую вкладку и после перезапуска;
+- добавлено: "Отправить в" в меню трека открывает выбранные файлы в другой программе - в списке программы, которые умеют открывать такие файлы, и "Другая программа…" для выбора любой; пункт "Добавить в закладки", за которым ничего не было, убран из меню;
+- добавлено: в "Благодарностях" окна "О приложении" - первый человек, который поддержал проект донатом. Спасибо!
+- исправлено: окно плеера больше не подвисает при запуске на лицензионном соглашении, которое никто не открывал, и на поиске плагинов VST® 3 при первом запуске; длинный плейлист на macOS 26.6 больше не подвисает при подключении или отключении монитора;
+- исправлено: перемотка длинных файлов с медленного диска или из сетевой папки больше не подвешивает окно - полоса сразу встаёт на новое место, а звук догоняет, как только диск ответит;
+- исправлено: плейлист, сгруппированный по папкам, больше не подвисает, когда файлы лежат на медленном или сетевом диске;
+- исправлено: радиостанции HLS (адрес на .m3u8) и прямые эфиры YouTube начинают звучать сразу после подключения - раньше плеер несколько секунд молчал, показывая битрейт, а иногда принимал это молчание за обрыв и подключался заново;
+- исправлено: окно плеера больше не подвисает при запуске, разбирая отчёты о сбоях других программ, - это случалось, если в прошлый раз работали эффекты VST3 или плагины;
+- исправлено: у окна плеера больше нет вкладок macOS ("Показать все вкладки", "Объединить все окна") - через них открывались лишние копии окна плеера, а в обзоре вкладок плеер мог упасть;
+- исправлено: длинный плейлист больше не подвисает на несколько секунд, когда список прокручивается к играющему треку далеко внизу или вкладка открывается там, где её оставили, - и после этого файлы в такой плейлист добавляются без многосекундных пауз; файлы, добавленные в начало длинного плейлиста или после играющего трека, ложатся в несколько раз быстрее.
+
+![VST Compatible](https://gewisser.github.io/RGMP-releases/images/vst-compatible.svg)
+
+VST is a registered trademark of Steinberg Media Technologies GmbH.</description>
+            <enclosure url="https://github.com/gewisser/RGMP-releases/releases/download/v2.7/RGMP-2.7.zip" length="22640229" type="application/octet-stream" sparkle:edSignature="eKlnH5xiTPm+RheJNxtD09H5T9J6CLCXBr/jfjYCDvf6DA65BczUNIexh+STQxJBxbJ7AHG2KggyqiLVcF0yBQ==" />
+        </item>
+        <item>
             <title>Version 2.6</title>
             <sparkle:version>13</sparkle:version>
             <sparkle:shortVersionString>2.6</sparkle:shortVersionString>
