@@ -33,8 +33,9 @@ Better to update RGMP first.
 
 ## YouTube Support
 
-[YouTube-1.2.zip](https://github.com/gewisser/RGMP-releases/raw/main/plugins/YouTube-1.2.zip), needs
-RGMP 2.6. On RGMP 1.9 to 2.5 it's [YouTube-1.1.zip](https://github.com/gewisser/RGMP-releases/raw/main/plugins/YouTube-1.1.zip).
+[YouTube-1.3.zip](https://github.com/gewisser/RGMP-releases/raw/main/plugins/YouTube-1.3.zip), needs
+RGMP 2.7. On RGMP 2.6 it's [YouTube-1.2.zip](https://github.com/gewisser/RGMP-releases/raw/main/plugins/YouTube-1.2.zip),
+on RGMP 1.9 to 2.5 [YouTube-1.1.zip](https://github.com/gewisser/RGMP-releases/raw/main/plugins/YouTube-1.1.zip).
 
 Videos, playlists and channels from YouTube and YouTube Music, by link.
 
@@ -59,8 +60,10 @@ Two things to know:
 
 - A track starts once it has downloaded in full, and the row shows how far it has got. A
   three-minute track takes a few seconds on a good connection, an hour-long mix about a minute.
-- Many links read in a row can make YouTube ask to confirm you are not a bot. The row says so; try
-  again a minute later.
+- Many links read in a row can make YouTube ask to confirm you are not a bot. The row says so.
+  Since 1.3 you can sign in to a YouTube account on the plugin's page, and when YouTube asks, the
+  plugin asks again as that account. The sign-in is kept in the Keychain on your Mac. Without it,
+  try again a minute later.
 
 ## Yandex Music
 
