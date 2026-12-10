@@ -1,0 +1,426 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "account.approve" : {
+      "comment" : "Allow access in the browser",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ブラウザでアクセスを許可してください"
+          }
+        }
+      }
+    },
+    "account.badToken" : {
+      "comment" : "The token was not accepted",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "トークンが受け付けられませんでした"
+          }
+        }
+      }
+    },
+    "account.checking" : {
+      "comment" : "Checking the token…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "トークンを確認しています…"
+          }
+        }
+      }
+    },
+    "account.expired" : {
+      "comment" : "Access was not allowed in time - connect again",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "時間内に許可されませんでした。再接続してください"
+          }
+        }
+      }
+    },
+    "account.failed" : {
+      "comment" : "Could not connect - try again",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "接続できませんでした。もう一度お試しください"
+          }
+        }
+      }
+    },
+    "account.noKey" : {
+      "comment" : "This build has no Last.fm key",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このビルドには Last.fm のキーがありません"
+          }
+        }
+      }
+    },
+    "account.off" : {
+      "comment" : "Not connected",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未接続"
+          }
+        }
+      }
+    },
+    "account.pasteToken" : {
+      "comment" : "Paste the token from the page that opened and press Connect",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "開いたページのトークンを貼り付けて「接続」を押してください"
+          }
+        }
+      }
+    },
+    "account.revoked" : {
+      "comment" : "%@ - access revoked, connect again",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ - アクセスが取り消されました。再接続してください"
+          }
+        }
+      }
+    },
+    "button.cancel" : {
+      "comment" : "Cancel",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キャンセル"
+          }
+        }
+      }
+    },
+    "button.connect" : {
+      "comment" : "Connect",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "接続"
+          }
+        }
+      }
+    },
+    "button.disconnect" : {
+      "comment" : "Disconnect",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "接続解除"
+          }
+        }
+      }
+    },
+    "button.profile" : {
+      "comment" : "Open profile",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロフィールを開く"
+          }
+        }
+      }
+    },
+    "confirm.disconnect" : {
+      "comment" : "Disconnect %@?\nListens not sent yet will be deleted.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ の接続を解除しますか？\n未送信の再生履歴は削除されます。"
+          }
+        }
+      }
+    },
+    "field.account" : {
+      "comment" : "Account",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アカウント"
+          }
+        }
+      }
+    },
+    "field.nowPlaying" : {
+      "comment" : "Show what is playing now",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "再生中の曲を表示"
+          }
+        }
+      }
+    },
+    "field.nowPlaying.help" : {
+      "comment" : "The service shows the track on your page while it plays. It enters your history once half of it, or four minutes, has been heard.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "再生中の曲をサービスのページに表示します。半分または4分聴くと履歴に記録されます。"
+          }
+        }
+      }
+    },
+    "field.sending" : {
+      "comment" : "Sending",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "送信"
+          }
+        }
+      }
+    },
+    "field.token" : {
+      "comment" : "Token",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "トークン"
+          }
+        }
+      }
+    },
+    "field.token.help" : {
+      "comment" : "The user token from listenbrainz.org/settings. With it the plugin can add your listens.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "listenbrainz.org/settings のユーザートークンです。これでプラグインが再生履歴を記録できます。"
+          }
+        }
+      }
+    },
+    "page.title" : {
+      "comment" : "Scrobbler",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スクロブラー"
+          }
+        }
+      }
+    },
+    "reason.1" : {
+      "comment" : "the artist is filtered by the service",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アーティストがサービスにフィルタされました"
+          }
+        }
+      }
+    },
+    "reason.2" : {
+      "comment" : "the track is filtered by the service",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "曲がサービスにフィルタされました"
+          }
+        }
+      }
+    },
+    "reason.3" : {
+      "comment" : "listened too long ago",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "再生日時が古すぎます"
+          }
+        }
+      }
+    },
+    "reason.4" : {
+      "comment" : "dated in the future - check the clock",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "日時が未来です。時計を確認してください"
+          }
+        }
+      }
+    },
+    "reason.5" : {
+      "comment" : "the service's daily limit is reached",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サービスの1日の上限に達しました"
+          }
+        }
+      }
+    },
+    "reason.other" : {
+      "comment" : "refused by the service",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サービスに拒否されました"
+          }
+        }
+      }
+    },
+    "section.general" : {
+      "comment" : "General",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一般"
+          }
+        }
+      }
+    },
+    "state.appRefused" : {
+      "comment" : "%@ refuses the plugin - waiting for an update",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ がプラグインを拒否しています。更新をお待ちください"
+          }
+        }
+      }
+    },
+    "state.last" : {
+      "comment" : "Last: %@, %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最新: %@、%@"
+          }
+        }
+      }
+    },
+    "state.none" : {
+      "comment" : "Nothing sent yet",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "まだ何も送信していません"
+          }
+        }
+      }
+    },
+    "state.offline" : {
+      "comment" : "Waiting to be sent: %ld - no connection, will retry",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "送信待ち: %ld - 接続できません。自動で再試行します"
+          }
+        }
+      }
+    },
+    "state.pending" : {
+      "comment" : "Waiting to be sent: %ld",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "送信待ち: %ld"
+          }
+        }
+      }
+    },
+    "state.refused" : {
+      "comment" : "The service refused a request - its listens were dropped",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サービスがリクエストを拒否しました。その再生履歴は削除されました"
+          }
+        }
+      }
+    },
+    "state.rejected" : {
+      "comment" : "Not accepted: %@ - %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "受け付けられませんでした: %@ - %@"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

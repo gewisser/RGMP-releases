@@ -1,0 +1,426 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "account.approve" : {
+      "comment" : "Allow access in the browser",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подтвердите доступ в браузере"
+          }
+        }
+      }
+    },
+    "account.badToken" : {
+      "comment" : "The token was not accepted",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Токен не подошёл"
+          }
+        }
+      }
+    },
+    "account.checking" : {
+      "comment" : "Checking the token…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Проверяем токен…"
+          }
+        }
+      }
+    },
+    "account.expired" : {
+      "comment" : "Access was not allowed in time - connect again",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Доступ не подтвердили вовремя - подключите снова"
+          }
+        }
+      }
+    },
+    "account.failed" : {
+      "comment" : "Could not connect - try again",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось подключить - попробуйте ещё раз"
+          }
+        }
+      }
+    },
+    "account.noKey" : {
+      "comment" : "This build has no Last.fm key",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "В этой сборке нет ключа Last.fm"
+          }
+        }
+      }
+    },
+    "account.off" : {
+      "comment" : "Not connected",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не подключён"
+          }
+        }
+      }
+    },
+    "account.pasteToken" : {
+      "comment" : "Paste the token from the page that opened and press Connect",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вставьте токен со страницы, которая открылась, и нажмите «Подключить»"
+          }
+        }
+      }
+    },
+    "account.revoked" : {
+      "comment" : "%@ - access revoked, connect again",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ - доступ отозван, подключите снова"
+          }
+        }
+      }
+    },
+    "button.cancel" : {
+      "comment" : "Cancel",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отменить"
+          }
+        }
+      }
+    },
+    "button.connect" : {
+      "comment" : "Connect",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подключить"
+          }
+        }
+      }
+    },
+    "button.disconnect" : {
+      "comment" : "Disconnect",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отключить"
+          }
+        }
+      }
+    },
+    "button.profile" : {
+      "comment" : "Open profile",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть профиль"
+          }
+        }
+      }
+    },
+    "confirm.disconnect" : {
+      "comment" : "Disconnect %@?\nListens not sent yet will be deleted.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отключить %@?\nНеотправленные прослушивания будут удалены."
+          }
+        }
+      }
+    },
+    "field.account" : {
+      "comment" : "Account",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Аккаунт"
+          }
+        }
+      }
+    },
+    "field.nowPlaying" : {
+      "comment" : "Show what is playing now",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показывать, что играет сейчас"
+          }
+        }
+      }
+    },
+    "field.nowPlaying.help" : {
+      "comment" : "The service shows the track on your page while it plays. It enters your history once half of it, or four minutes, has been heard.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сервис показывает трек на вашей странице, пока он играет. В историю трек попадает, когда прослушана половина или четыре минуты."
+          }
+        }
+      }
+    },
+    "field.sending" : {
+      "comment" : "Sending",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отправка"
+          }
+        }
+      }
+    },
+    "field.token" : {
+      "comment" : "Token",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Токен"
+          }
+        }
+      }
+    },
+    "field.token.help" : {
+      "comment" : "The user token from listenbrainz.org/settings. With it the plugin can add your listens.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Токен пользователя со страницы listenbrainz.org/settings. С ним плагин может записывать ваши прослушивания."
+          }
+        }
+      }
+    },
+    "page.title" : {
+      "comment" : "Scrobbler",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скробблер"
+          }
+        }
+      }
+    },
+    "reason.1" : {
+      "comment" : "the artist is filtered by the service",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "исполнитель в фильтре сервиса"
+          }
+        }
+      }
+    },
+    "reason.2" : {
+      "comment" : "the track is filtered by the service",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "трек в фильтре сервиса"
+          }
+        }
+      }
+    },
+    "reason.3" : {
+      "comment" : "listened too long ago",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "прослушан слишком давно"
+          }
+        }
+      }
+    },
+    "reason.4" : {
+      "comment" : "dated in the future - check the clock",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "дата в будущем - проверьте часы"
+          }
+        }
+      }
+    },
+    "reason.5" : {
+      "comment" : "the service's daily limit is reached",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "достигнут дневной предел сервиса"
+          }
+        }
+      }
+    },
+    "reason.other" : {
+      "comment" : "refused by the service",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "отклонён сервисом"
+          }
+        }
+      }
+    },
+    "section.general" : {
+      "comment" : "General",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Общие"
+          }
+        }
+      }
+    },
+    "state.appRefused" : {
+      "comment" : "%@ refuses the plugin - waiting for an update",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ не принимает плагин - ждём обновления"
+          }
+        }
+      }
+    },
+    "state.last" : {
+      "comment" : "Last: %@, %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Последний: %@, %@"
+          }
+        }
+      }
+    },
+    "state.none" : {
+      "comment" : "Nothing sent yet",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пока ничего не отправлено"
+          }
+        }
+      }
+    },
+    "state.offline" : {
+      "comment" : "Waiting to be sent: %ld - no connection, will retry",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ждут отправки: %ld - нет связи, повторим сами"
+          }
+        }
+      }
+    },
+    "state.pending" : {
+      "comment" : "Waiting to be sent: %ld",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ждут отправки: %ld"
+          }
+        }
+      }
+    },
+    "state.refused" : {
+      "comment" : "The service refused a request - its listens were dropped",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сервис отклонил запрос - его прослушивания удалены"
+          }
+        }
+      }
+    },
+    "state.rejected" : {
+      "comment" : "Not accepted: %@ - %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не принят: %@ - %@"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

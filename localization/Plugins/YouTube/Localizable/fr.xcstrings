@@ -1,0 +1,618 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "account.expired" : {
+      "comment" : "The sign-in has expired - sign in again",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La connexion a expiré - reconnectez-vous"
+          }
+        }
+      }
+    },
+    "account.signedIn" : {
+      "comment" : "Signed in",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connecté"
+          }
+        }
+      }
+    },
+    "account.signedInAs" : {
+      "comment" : "Signed in: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connecté : %@"
+          }
+        }
+      }
+    },
+    "account.signedOut" : {
+      "comment" : "Not signed in",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Non connecté"
+          }
+        }
+      }
+    },
+    "account.waiting" : {
+      "comment" : "Sign in in the window that opened",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connectez-vous dans la fenêtre qui s'est ouverte"
+          }
+        }
+      }
+    },
+    "choice.12h" : {
+      "comment" : "Every 12 hours",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toutes les 12 heures"
+          }
+        }
+      }
+    },
+    "choice.1h" : {
+      "comment" : "Every hour",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toutes les heures"
+          }
+        }
+      }
+    },
+    "choice.24h" : {
+      "comment" : "Every 24 hours",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toutes les 24 heures"
+          }
+        }
+      }
+    },
+    "choice.3h" : {
+      "comment" : "Every 3 hours",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toutes les 3 heures"
+          }
+        }
+      }
+    },
+    "choice.6h" : {
+      "comment" : "Every 6 hours",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toutes les 6 heures"
+          }
+        }
+      }
+    },
+    "choice.never" : {
+      "comment" : "Never",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jamais"
+          }
+        }
+      }
+    },
+    "exclusions.addToPlaylist" : {
+      "comment" : "Add to Current Playlist",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajouter à la liste de lecture actuelle"
+          }
+        }
+      }
+    },
+    "exclusions.clear" : {
+      "comment" : "Clear All",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tout effacer"
+          }
+        }
+      }
+    },
+    "exclusions.clear.confirm" : {
+      "comment" : "Clear the exclusions?\nAny of these videos can arrive again by a link.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vider les exclusions ?\nChacune de ces vidéos pourra de nouveau arriver par un lien."
+          }
+        }
+      }
+    },
+    "exclusions.help" : {
+      "comment" : "These videos never arrive, neither by a link nor among new videos.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ces vidéos n'arrivent jamais, ni par un lien ni parmi les nouvelles vidéos."
+          }
+        }
+      }
+    },
+    "exclusions.remove" : {
+      "comment" : "Remove",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprimer"
+          }
+        }
+      }
+    },
+    "exclusions.title" : {
+      "comment" : "Exclusions",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exclusions"
+          }
+        }
+      }
+    },
+    "field.checkAtLaunch" : {
+      "comment" : "Check at launch",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechercher au lancement"
+          }
+        }
+      }
+    },
+    "field.checkEvery" : {
+      "comment" : "Check",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechercher"
+          }
+        }
+      }
+    },
+    "field.checkEvery.help" : {
+      "comment" : "For every link to a playlist or a channel: its new videos are added to the playlist the link was added to.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pour chaque lien vers une playlist ou une chaîne : ses nouvelles vidéos s'ajoutent à la liste de lecture où le lien a été ajouté."
+          }
+        }
+      }
+    },
+    "field.checkNow" : {
+      "comment" : "Check Now",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechercher maintenant"
+          }
+        }
+      }
+    },
+    "field.lastCheck" : {
+      "comment" : "Last check",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dernière recherche"
+          }
+        }
+      }
+    },
+    "field.signIn" : {
+      "comment" : "Sign In",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se connecter"
+          }
+        }
+      }
+    },
+    "field.signOut" : {
+      "comment" : "Sign Out",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se déconnecter"
+          }
+        }
+      }
+    },
+    "field.state" : {
+      "comment" : "Status",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "État"
+          }
+        }
+      }
+    },
+    "field.state.help" : {
+      "comment" : "The plugin downloads from GitHub and runs on this Mac two open-source programs: yt-dlp, which reads YouTube, and QuickJS, which yt-dlp needs.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le plug-in télécharge depuis GitHub et exécute sur ce Mac deux programmes open source : yt-dlp, qui lit YouTube, et QuickJS, dont yt-dlp a besoin."
+          }
+        }
+      }
+    },
+    "field.update" : {
+      "comment" : "Update yt-dlp",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mettre à jour yt-dlp"
+          }
+        }
+      }
+    },
+    "following.help" : {
+      "comment" : "The plugin checks these links and adds their new videos to the playlist shown on the right.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le plug-in vérifie ces liens et ajoute leurs nouvelles vidéos à la liste de lecture indiquée à droite."
+          }
+        }
+      }
+    },
+    "following.stop" : {
+      "comment" : "Stop Following",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ne plus suivre"
+          }
+        }
+      }
+    },
+    "following.title" : {
+      "comment" : "Followed Links",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Liens suivis"
+          }
+        }
+      }
+    },
+    "menu.checkNew" : {
+      "comment" : "Check for New YouTube Videos",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechercher de nouvelles vidéos YouTube"
+          }
+        }
+      }
+    },
+    "menu.exclude" : {
+      "comment" : "Add to Exclusions",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajouter aux exclusions"
+          }
+        }
+      }
+    },
+    "menu.openInBrowser" : {
+      "comment" : "Open in Browser",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir dans le navigateur"
+          }
+        }
+      }
+    },
+    "page.title" : {
+      "comment" : "YouTube",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "YouTube"
+          }
+        }
+      }
+    },
+    "section.account" : {
+      "comment" : "Account",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compte"
+          }
+        }
+      }
+    },
+    "section.account.help" : {
+      "comment" : "Needed only when YouTube asks to confirm you are not a bot: the plugin then repeats the request on behalf of the account. YouTube may block an account used for downloading, for a while or for good, so a separate account is safer. Passkeys do not work in the sign-in window - choose another way to sign in.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utile seulement quand YouTube demande de confirmer que vous n'êtes pas un robot : le plug-in refait alors la requête au nom du compte. YouTube peut bloquer, temporairement ou définitivement, un compte utilisé pour télécharger - un compte distinct est plus sûr. Les clés d'accès ne fonctionnent pas dans la fenêtre de connexion - choisissez un autre mode de connexion."
+          }
+        }
+      }
+    },
+    "section.components" : {
+      "comment" : "Components",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Composants"
+          }
+        }
+      }
+    },
+    "section.newVideos" : {
+      "comment" : "New Videos",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nouvelles vidéos"
+          }
+        }
+      }
+    },
+    "signIn.window" : {
+      "comment" : "Sign In to YouTube",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connexion à YouTube"
+          }
+        }
+      }
+    },
+    "status.lastCheck.never" : {
+      "comment" : "Not yet",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pas encore"
+          }
+        }
+      }
+    },
+    "status.lastCheck.result" : {
+      "comment" : "%1$@ - new videos: %2$lld",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ - nouvelles vidéos : %2$lld"
+          }
+        }
+      }
+    },
+    "status.lastCheck.running" : {
+      "comment" : "Checking…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recherche en cours…"
+          }
+        }
+      }
+    },
+    "status.row.bot" : {
+      "comment" : "YouTube asks to confirm you are not a bot. Try again later.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "YouTube demande de confirmer que vous n'êtes pas un robot. Réessayez plus tard."
+          }
+        }
+      }
+    },
+    "status.row.bot.expired" : {
+      "comment" : "YouTube asks to confirm you are not a bot, and the sign-in has expired. Sign in again on the plugin's page.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "YouTube demande de confirmer que vous n'êtes pas un robot, et la connexion a expiré. Reconnectez-vous sur la page du plug-in."
+          }
+        }
+      }
+    },
+    "status.row.bot.signIn" : {
+      "comment" : "YouTube asks to confirm you are not a bot. Sign in on the plugin's page, or try again later.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "YouTube demande de confirmer que vous n'êtes pas un robot. Connectez-vous sur la page du plug-in ou réessayez plus tard."
+          }
+        }
+      }
+    },
+    "status.row.unavailable" : {
+      "comment" : "The video is unavailable on YouTube",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La vidéo n'est pas disponible sur YouTube"
+          }
+        }
+      }
+    },
+    "status.tools.checking" : {
+      "comment" : "Looking for the latest yt-dlp…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recherche de la dernière version de yt-dlp…"
+          }
+        }
+      }
+    },
+    "status.tools.checksum" : {
+      "comment" : "the file did not match its checksum",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "le fichier ne correspond pas à sa somme de contrôle"
+          }
+        }
+      }
+    },
+    "status.tools.downloading" : {
+      "comment" : "Downloading %1$@: %2$@ of %3$@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Téléchargement de %1$@ : %2$@ sur %3$@"
+          }
+        }
+      }
+    },
+    "status.tools.failed" : {
+      "comment" : "Could not download: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Téléchargement impossible : %@"
+          }
+        }
+      }
+    },
+    "status.tools.ready" : {
+      "comment" : "yt-dlp %1$@ and QuickJS %2$@ are ready",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "yt-dlp %1$@ et QuickJS %2$@ sont prêts"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

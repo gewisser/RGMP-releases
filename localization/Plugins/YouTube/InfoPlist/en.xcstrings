@@ -1,0 +1,28 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "CFBundleName" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "YouTube Support"
+          }
+        }
+      }
+    },
+    "RGMPPluginDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "YouTube videos, playlists and channels by link - with covers, and new videos as they come out"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

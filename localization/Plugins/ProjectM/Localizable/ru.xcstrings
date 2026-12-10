@@ -1,0 +1,162 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "interval.120" : {
+      "comment" : "Every 2 minutes",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Каждые 2 минуты"
+          }
+        }
+      }
+    },
+    "interval.15" : {
+      "comment" : "Every 15 s",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Каждые 15 с"
+          }
+        }
+      }
+    },
+    "interval.30" : {
+      "comment" : "Every 30 s",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Каждые 30 с"
+          }
+        }
+      }
+    },
+    "interval.60" : {
+      "comment" : "Every minute",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Каждую минуту"
+          }
+        }
+      }
+    },
+    "interval.never" : {
+      "comment" : "Never",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не менять"
+          }
+        }
+      }
+    },
+    "interval.title" : {
+      "comment" : "Change the preset",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Менять пресет"
+          }
+        }
+      }
+    },
+    "shuffle.help" : {
+      "comment" : "A preset changed by time is picked at random from the themes ticked in the Visualization window's preset list. Unticked, it is the next one in the list.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пресет, выбранный по времени, берётся случайно из тем, отмеченных в списке пресетов окна «Визуализация». Без галочки - следующий по списку."
+          }
+        }
+      }
+    },
+    "shuffle.title" : {
+      "comment" : "Shuffle",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вперемешку"
+          }
+        }
+      }
+    },
+    "transition.0" : {
+      "comment" : "Instant",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сразу"
+          }
+        }
+      }
+    },
+    "transition.1" : {
+      "comment" : "1 s",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 с"
+          }
+        }
+      }
+    },
+    "transition.3" : {
+      "comment" : "3 s",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3 с"
+          }
+        }
+      }
+    },
+    "transition.5" : {
+      "comment" : "5 s",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "5 с"
+          }
+        }
+      }
+    },
+    "transition.title" : {
+      "comment" : "Transition",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Переход"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

@@ -1,0 +1,210 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "button.copy" : {
+      "comment" : "Copy",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copier"
+          }
+        }
+      }
+    },
+    "field.status" : {
+      "comment" : "State",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "État"
+          }
+        }
+      }
+    },
+    "field.status.help" : {
+      "comment" : "An assistant starts the server itself when it needs the player. This line says whether one is connected now.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un assistant lance le serveur lui-même quand il a besoin du lecteur. Cette ligne indique si l'un d'eux est connecté."
+          }
+        }
+      }
+    },
+    "hint.claudeCode" : {
+      "comment" : "A command for Terminal",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Une commande pour le Terminal"
+          }
+        }
+      }
+    },
+    "hint.claudeDesktop" : {
+      "comment" : "Into claude_desktop_config.json",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dans claude_desktop_config.json"
+          }
+        }
+      }
+    },
+    "hint.codex" : {
+      "comment" : "Into ~/.codex/config.toml",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dans ~/.codex/config.toml"
+          }
+        }
+      }
+    },
+    "hint.cursor" : {
+      "comment" : "Into ~/.cursor/mcp.json",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dans ~/.cursor/mcp.json"
+          }
+        }
+      }
+    },
+    "hint.vscode" : {
+      "comment" : "Into .vscode/mcp.json",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dans .vscode/mcp.json"
+          }
+        }
+      }
+    },
+    "page.title" : {
+      "comment" : "MCP Server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Serveur MCP"
+          }
+        }
+      }
+    },
+    "section.connect" : {
+      "comment" : "Connecting an assistant",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connecter un assistant"
+          }
+        }
+      }
+    },
+    "section.connect.help" : {
+      "comment" : "Copy the line for your assistant and paste it where it says. The assistant then starts the server itself, even while the player is closed.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copiez la ligne de votre assistant et collez-la à l'endroit indiqué. L'assistant lance ensuite le serveur lui-même, même lorsque le lecteur est fermé."
+          }
+        }
+      }
+    },
+    "section.server" : {
+      "comment" : "Server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Serveur"
+          }
+        }
+      }
+    },
+    "status.busy" : {
+      "comment" : "Another copy of RGMP answers assistants",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Une autre copie de RGMP répond aux assistants"
+          }
+        }
+      }
+    },
+    "status.connected" : {
+      "comment" : "Connected: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connecté : %@"
+          }
+        }
+      }
+    },
+    "status.failed" : {
+      "comment" : "Could not start: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible de démarrer : %@"
+          }
+        }
+      }
+    },
+    "status.off" : {
+      "comment" : "Off",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Désactivé"
+          }
+        }
+      }
+    },
+    "status.waiting" : {
+      "comment" : "Waiting for an assistant",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En attente d'un assistant"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

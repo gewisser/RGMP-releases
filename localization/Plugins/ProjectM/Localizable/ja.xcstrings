@@ -1,0 +1,162 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "interval.120" : {
+      "comment" : "Every 2 minutes",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2分ごと"
+          }
+        }
+      }
+    },
+    "interval.15" : {
+      "comment" : "Every 15 s",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "15秒ごと"
+          }
+        }
+      }
+    },
+    "interval.30" : {
+      "comment" : "Every 30 s",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "30秒ごと"
+          }
+        }
+      }
+    },
+    "interval.60" : {
+      "comment" : "Every minute",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1分ごと"
+          }
+        }
+      }
+    },
+    "interval.never" : {
+      "comment" : "Never",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "切り替えない"
+          }
+        }
+      }
+    },
+    "interval.title" : {
+      "comment" : "Change the preset",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プリセットの切り替え"
+          }
+        }
+      }
+    },
+    "shuffle.help" : {
+      "comment" : "A preset changed by time is picked at random from the themes ticked in the Visualization window's preset list. Unticked, it is the next one in the list.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "時間で切り替わるプリセットは、「ビジュアライザー」ウィンドウのプリセット一覧でチェックしたテーマからランダムに選ばれます。オフにすると一覧の次のプリセットになります。"
+          }
+        }
+      }
+    },
+    "shuffle.title" : {
+      "comment" : "Shuffle",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "シャッフル"
+          }
+        }
+      }
+    },
+    "transition.0" : {
+      "comment" : "Instant",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "即時"
+          }
+        }
+      }
+    },
+    "transition.1" : {
+      "comment" : "1 s",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1秒"
+          }
+        }
+      }
+    },
+    "transition.3" : {
+      "comment" : "3 s",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3秒"
+          }
+        }
+      }
+    },
+    "transition.5" : {
+      "comment" : "5 s",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "5秒"
+          }
+        }
+      }
+    },
+    "transition.title" : {
+      "comment" : "Transition",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "切り替え効果"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

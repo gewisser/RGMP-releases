@@ -1,0 +1,30 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "CFBundleName" : {
+      "comment" : "Yandex Music",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Яндекс Музыка"
+          }
+        }
+      }
+    },
+    "RGMPPluginDescription" : {
+      "comment" : "Yandex Music tracks, albums and playlists - by link or imported from your account",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Треки, альбомы и плейлисты Яндекс Музыки - по ссылке или импортом из аккаунта"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

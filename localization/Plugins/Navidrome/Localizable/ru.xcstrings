@@ -1,0 +1,2214 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "ask.delete.message" : {
+      "comment" : "It goes on every device, and its tab closes. The tracks themselves stay on the server.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Он пропадёт на всех устройствах, его вкладка закроется. Сами треки останутся на сервере."
+          }
+        }
+      }
+    },
+    "ask.delete.ok" : {
+      "comment" : "Delete",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалить"
+          }
+        }
+      }
+    },
+    "ask.delete.title" : {
+      "comment" : "Delete the playlist “%@” from “%@”?",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалить плейлист «%@» с сервера «%@»?"
+          }
+        }
+      }
+    },
+    "ask.describe.message" : {
+      "comment" : "It shows on the server and on other devices.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Его видно на сервере и на других устройствах."
+          }
+        }
+      }
+    },
+    "ask.describe.title" : {
+      "comment" : "Description of the playlist “%@”",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Описание плейлиста «%@»"
+          }
+        }
+      }
+    },
+    "ask.new.ok" : {
+      "comment" : "Create",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Создать"
+          }
+        }
+      }
+    },
+    "ask.new.title" : {
+      "comment" : "New playlist on “%@”",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Новый плейлист на сервере «%@»"
+          }
+        }
+      }
+    },
+    "ask.ok" : {
+      "comment" : "OK",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        }
+      }
+    },
+    "ask.rename.ok" : {
+      "comment" : "Rename",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Переименовать"
+          }
+        }
+      }
+    },
+    "ask.rename.title" : {
+      "comment" : "Rename the playlist “%@”",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Переименовать плейлист «%@»"
+          }
+        }
+      }
+    },
+    "ask.save.ok" : {
+      "comment" : "Save",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сохранить"
+          }
+        }
+      }
+    },
+    "choice.automatic" : {
+      "comment" : "Automatic",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Автоматически"
+          }
+        }
+      }
+    },
+    "choice.economy" : {
+      "comment" : "Data Saver",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Экономия трафика"
+          }
+        }
+      }
+    },
+    "choice.file" : {
+      "comment" : "Original",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Оригинал"
+          }
+        }
+      }
+    },
+    "choice.original" : {
+      "comment" : "No Limit",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Без ограничения"
+          }
+        }
+      }
+    },
+    "conflict.copyName" : {
+      "comment" : "%@ (copy)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ (копия)"
+          }
+        }
+      }
+    },
+    "conflict.keep" : {
+      "comment" : "Keep Mine as a Copy",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сохранить свою копией"
+          }
+        }
+      }
+    },
+    "conflict.load" : {
+      "comment" : "Load from the Server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Загрузить с сервера"
+          }
+        }
+      }
+    },
+    "conflict.message" : {
+      "comment" : "Your change is not on the server yet. Load its version, or keep yours as a playlist of its own.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ваша правка ещё не на сервере. Загрузите его версию или сохраните свою отдельным плейлистом."
+          }
+        }
+      }
+    },
+    "conflict.title" : {
+      "comment" : "The playlist “%@” was changed on another device",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Плейлист «%@» изменили на другом устройстве"
+          }
+        }
+      }
+    },
+    "deleted.message" : {
+      "comment" : "Its tab stays as an ordinary playlist.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Его вкладка осталась обычным плейлистом."
+          }
+        }
+      }
+    },
+    "deleted.title" : {
+      "comment" : "The playlist “%@” was deleted on the server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Плейлист «%@» удалили на сервере"
+          }
+        }
+      }
+    },
+    "details.automatic" : {
+      "comment" : "Automatic: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Автоматически: %@"
+          }
+        }
+      }
+    },
+    "details.cached" : {
+      "comment" : "from the cache",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "из кэша"
+          }
+        }
+      }
+    },
+    "details.kept" : {
+      "comment" : "kept on this Mac",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "скачанная копия"
+          }
+        }
+      }
+    },
+    "fail.address" : {
+      "comment" : "The address must begin with https:// or http://",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Адрес должен начинаться с https:// или http://"
+          }
+        }
+      }
+    },
+    "fail.cancelled" : {
+      "comment" : "Stopped",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Остановлено"
+          }
+        }
+      }
+    },
+    "fail.certificate" : {
+      "comment" : "The system does not trust the server's certificate. SHA-256: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Система не доверяет сертификату сервера. SHA-256: %@"
+          }
+        }
+      }
+    },
+    "fail.certificateUnknown" : {
+      "comment" : "The system does not trust the server's certificate",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Система не доверяет сертификату сервера"
+          }
+        }
+      }
+    },
+    "fail.credentials" : {
+      "comment" : "Wrong user or password. Nothing more is asked of the server until you change them.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Неверный пользователь или пароль. Пока вы их не измените, к серверу больше не обращаемся."
+          }
+        }
+      }
+    },
+    "fail.network" : {
+      "comment" : "The server does not answer: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сервер не отвечает: %@"
+          }
+        }
+      }
+    },
+    "fail.notAllowed" : {
+      "comment" : "This user may not do that on the server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "У этого пользователя нет на сервере таких прав"
+          }
+        }
+      }
+    },
+    "fail.notFound" : {
+      "comment" : "The server has no such track, album, playlist or share",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "На сервере нет такого трека, альбома, плейлиста или ссылки"
+          }
+        }
+      }
+    },
+    "fail.notNavidrome" : {
+      "comment" : "This is not Navidrome but %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Это не Navidrome, а %@"
+          }
+        }
+      }
+    },
+    "fail.plainHTTP" : {
+      "comment" : "The server is reached over unencrypted HTTP. To connect, turn on Allow unencrypted HTTP.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сервер работает без шифрования (HTTP). Чтобы подключиться, включите «Разрешить HTTP без шифрования»."
+          }
+        }
+      }
+    },
+    "fail.redirected" : {
+      "comment" : "The server sent the request on to another address. RGMP does not hand the sign-in to another server.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сервер перенаправил запрос на другой адрес. RGMP не передаёт данные входа чужому серверу."
+          }
+        }
+      }
+    },
+    "fail.resting" : {
+      "comment" : "it did not answer a moment ago, the next try is in a few seconds",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "только что он не ответил, следующая попытка через несколько секунд"
+          }
+        }
+      }
+    },
+    "fail.server" : {
+      "comment" : "The server answered with error %d: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сервер ответил ошибкой %d: %@"
+          }
+        }
+      }
+    },
+    "fail.status" : {
+      "comment" : "The server answered HTTP %d",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сервер ответил HTTP %d"
+          }
+        }
+      }
+    },
+    "fail.tooOld" : {
+      "comment" : "Navidrome %@ is too old: version 0.64.2 or later is needed",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Navidrome %@ слишком старый: нужна версия 0.64.2 или новее"
+          }
+        }
+      }
+    },
+    "fail.unreadable" : {
+      "comment" : "The server did not answer the way Navidrome does",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сервер ответил не так, как отвечает Navidrome"
+          }
+        }
+      }
+    },
+    "favourite.refused.add" : {
+      "comment" : "Could not add to Favourites: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось добавить в избранное: %@"
+          }
+        }
+      }
+    },
+    "favourite.refused.remove" : {
+      "comment" : "Could not remove from Favourites: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось убрать из избранного: %@"
+          }
+        }
+      }
+    },
+    "field.add" : {
+      "comment" : "Add Server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Добавить сервер"
+          }
+        }
+      }
+    },
+    "field.address" : {
+      "comment" : "Address",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Адрес"
+          }
+        }
+      }
+    },
+    "field.address.help" : {
+      "comment" : "The address the Navidrome web interface opens at, for example https://music.example.com or http://192.168.1.10:4533/music",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Адрес, по которому открывается веб-интерфейс Navidrome, например https://music.example.com или http://192.168.1.10:4533/music"
+          }
+        }
+      }
+    },
+    "field.certificate" : {
+      "comment" : "Certificate",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сертификат"
+          }
+        }
+      }
+    },
+    "field.check" : {
+      "comment" : "Check",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Проверить"
+          }
+        }
+      }
+    },
+    "field.deleteAll" : {
+      "comment" : "Delete All",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалить всё"
+          }
+        }
+      }
+    },
+    "field.deleteAll.confirm" : {
+      "comment" : "Delete every downloaded track from this Mac?\nThey will play from the server again, with the network.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалить все скачанные треки с этого Mac?\nОни снова будут играть с сервера, когда есть сеть."
+          }
+        }
+      }
+    },
+    "field.downloadQuality" : {
+      "comment" : "Download Quality",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Качество загрузок"
+          }
+        }
+      }
+    },
+    "field.downloadQuality.help" : {
+      "comment" : "What Download keeps on this Mac. A downloaded track plays from the Mac whatever Quality above says, even with the network gone.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Что «Скачать» сохраняет на этом Mac. Скачанный трек играет с Mac при любом «Качестве» выше, и без сети тоже."
+          }
+        }
+      }
+    },
+    "field.http" : {
+      "comment" : "Allow unencrypted HTTP",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Разрешить HTTP без шифрования"
+          }
+        }
+      }
+    },
+    "field.http.help" : {
+      "comment" : "The password still never travels, but the sign-in token and the music go in the clear. Only for a server on your home network.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пароль по-прежнему не передаётся, но токен входа и музыка идут открытым текстом. Только для сервера в домашней сети."
+          }
+        }
+      }
+    },
+    "field.listens" : {
+      "comment" : "The server sends listens to Last.fm and ListenBrainz itself",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сервер сам отправляет прослушивания на Last.fm и ListenBrainz"
+          }
+        }
+      }
+    },
+    "field.listens.help" : {
+      "comment" : "Navidrome can pass the listens on itself. Then the RGMP Scrobbler does not send the listens of this server's tracks a second time.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Navidrome умеет сам пересылать прослушивания. Тогда Скробблер RGMP не отправит прослушивания треков этого сервера второй раз."
+          }
+        }
+      }
+    },
+    "field.name" : {
+      "comment" : "Name",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Название"
+          }
+        }
+      }
+    },
+    "field.password" : {
+      "comment" : "Password",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пароль"
+          }
+        }
+      }
+    },
+    "field.password.help" : {
+      "comment" : "Kept in the macOS Keychain and never sent: each request carries a token made from it. Press Return to save it.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Хранится в Связке ключей macOS и никуда не передаётся: каждый запрос несёт сделанный из него токен. Чтобы сохранить, нажмите Return."
+          }
+        }
+      }
+    },
+    "field.quality" : {
+      "comment" : "Quality",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Качество"
+          }
+        }
+      }
+    },
+    "field.quality.help" : {
+      "comment" : "Automatic: Data Saver on a network the system calls expensive (sharing from an iPhone) or with Low Data Mode on, No Limit otherwise. Sharing from another phone is an ordinary Wi-Fi to macOS until Low Data Mode is on for it. Data Saver: the server transcodes each track to at most 128 kbit/s, in a codec of its own choice. The cache keeps each quality apart.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "«Автоматически»: «Экономия трафика» на сети, которую система считает дорогой (раздача с iPhone), и в режиме экономии данных, иначе «Без ограничения». Раздача с другого телефона для macOS - обычный Wi-Fi, пока на этой сети не включён режим экономии данных. «Экономия трафика»: сервер перекодирует трек с битрейтом не выше 128 кбит/с, кодек выбирает сервер. Кэш хранит каждое качество отдельно."
+          }
+        }
+      }
+    },
+    "field.remove" : {
+      "comment" : "Remove Server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалить сервер"
+          }
+        }
+      }
+    },
+    "field.remove.confirm" : {
+      "comment" : "Remove the server %@?\nThe rows of its tracks stay in the playlists but no longer play.\nThe tracks downloaded from it are deleted from this Mac.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалить сервер «%@»?\nСтроки его треков останутся в плейлистах, но играть не будут.\nСкачанные с него треки будут удалены с этого Mac."
+          }
+        }
+      }
+    },
+    "field.scan" : {
+      "comment" : "Library",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Библиотека"
+          }
+        }
+      }
+    },
+    "field.scanFull" : {
+      "comment" : "Full Scan",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Полное сканирование"
+          }
+        }
+      }
+    },
+    "field.scanFull.confirm" : {
+      "comment" : "A full scan reads every file of the library again, which takes a long time on a large collection.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Полное сканирование перечитает все файлы библиотеки. На большой коллекции это займёт много времени."
+          }
+        }
+      }
+    },
+    "field.scanNow" : {
+      "comment" : "Scan",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сканировать"
+          }
+        }
+      }
+    },
+    "field.servers" : {
+      "comment" : "Servers",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Серверы"
+          }
+        }
+      }
+    },
+    "field.state" : {
+      "comment" : "Status",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Состояние"
+          }
+        }
+      }
+    },
+    "field.trust" : {
+      "comment" : "Trust This Certificate",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Доверять этому сертификату"
+          }
+        }
+      }
+    },
+    "field.used" : {
+      "comment" : "Downloaded",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Загружено"
+          }
+        }
+      }
+    },
+    "field.user" : {
+      "comment" : "User",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пользователь"
+          }
+        }
+      }
+    },
+    "grouping.album" : {
+      "comment" : "Album",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Альбом"
+          }
+        }
+      }
+    },
+    "grouping.all" : {
+      "comment" : "No Grouping",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Без группировки"
+          }
+        }
+      }
+    },
+    "grouping.artist" : {
+      "comment" : "Artist - Album",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Исполнитель - Альбом"
+          }
+        }
+      }
+    },
+    "grouping.folders" : {
+      "comment" : "Folders",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Папки"
+          }
+        }
+      }
+    },
+    "grouping.frequent" : {
+      "comment" : "Most Played",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Часто прослушиваемые"
+          }
+        }
+      }
+    },
+    "grouping.genre" : {
+      "comment" : "Genre - Album",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Жанр - Альбом"
+          }
+        }
+      }
+    },
+    "grouping.newest" : {
+      "comment" : "Recently Added",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Новые"
+          }
+        }
+      }
+    },
+    "grouping.offline" : {
+      "comment" : "Offline",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Офлайн"
+          }
+        }
+      }
+    },
+    "grouping.playlists" : {
+      "comment" : "Playlists",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Плейлисты"
+          }
+        }
+      }
+    },
+    "grouping.radio" : {
+      "comment" : "Radio",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Радио"
+          }
+        }
+      }
+    },
+    "grouping.random" : {
+      "comment" : "Random",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Случайные"
+          }
+        }
+      }
+    },
+    "grouping.recent" : {
+      "comment" : "Recently Played",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Недавно прослушанные"
+          }
+        }
+      }
+    },
+    "grouping.shares" : {
+      "comment" : "Links",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ссылки"
+          }
+        }
+      }
+    },
+    "grouping.starred" : {
+      "comment" : "Favourites",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Избранное"
+          }
+        }
+      }
+    },
+    "held.foreign" : {
+      "comment" : "Rows not of “%@” do not go into this playlist: it holds that server's tracks alone.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Строки не с сервера «%@» в этот плейлист не попадают: в нём только треки этого сервера."
+          }
+        }
+      }
+    },
+    "held.refused" : {
+      "comment" : "The server did not take the change: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сервер не принял правку: %@"
+          }
+        }
+      }
+    },
+    "list.choose" : {
+      "comment" : "Show",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показать"
+          }
+        }
+      }
+    },
+    "lock.readonly" : {
+      "comment" : "A read-only playlist",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Плейлист только для чтения"
+          }
+        }
+      }
+    },
+    "lock.server" : {
+      "comment" : "The playlist does not change without its server. %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Без сервера плейлист не меняется. %@"
+          }
+        }
+      }
+    },
+    "lock.smart" : {
+      "comment" : "A smart playlist of the server: its rules choose its tracks",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Смарт-плейлист сервера: его состав задают правила"
+          }
+        }
+      }
+    },
+    "lock.theirs" : {
+      "comment" : "A playlist of the user “%@”, read only",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Плейлист пользователя «%@», только для чтения"
+          }
+        }
+      }
+    },
+    "lock.unavailable" : {
+      "comment" : "The playlist is not available to the user “%@”",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Плейлист недоступен пользователю «%@»"
+          }
+        }
+      }
+    },
+    "menu.cancelDownload" : {
+      "comment" : "Cancel Download",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отменить загрузку"
+          }
+        }
+      }
+    },
+    "menu.deleteDownload" : {
+      "comment" : "Delete Download",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалить загрузку"
+          }
+        }
+      }
+    },
+    "menu.download" : {
+      "comment" : "Download",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скачать"
+          }
+        }
+      }
+    },
+    "menu.favourite.album" : {
+      "comment" : "Add Album to Favourites",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Альбом в избранное"
+          }
+        }
+      }
+    },
+    "menu.favourite.artist" : {
+      "comment" : "Add Artist to Favourites",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Исполнитель в избранное"
+          }
+        }
+      }
+    },
+    "menu.favourite.track" : {
+      "comment" : "Add to Favourites",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "В избранное"
+          }
+        }
+      }
+    },
+    "menu.playlist.delete" : {
+      "comment" : "Delete from the Server…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалить с сервера…"
+          }
+        }
+      }
+    },
+    "menu.playlist.describe" : {
+      "comment" : "Description…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Описание…"
+          }
+        }
+      }
+    },
+    "menu.playlist.new" : {
+      "comment" : "New Playlist on the Server…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Новый плейлист на сервере…"
+          }
+        }
+      }
+    },
+    "menu.playlist.open" : {
+      "comment" : "Open in a Tab",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть во вкладке"
+          }
+        }
+      }
+    },
+    "menu.playlist.refresh" : {
+      "comment" : "Reload from the Server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обновить с сервера"
+          }
+        }
+      }
+    },
+    "menu.playlist.rename" : {
+      "comment" : "Rename on the Server…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Переименовать на сервере…"
+          }
+        }
+      }
+    },
+    "menu.playlist.save" : {
+      "comment" : "Save to the Server…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сохранить на сервер…"
+          }
+        }
+      }
+    },
+    "menu.retryDownload" : {
+      "comment" : "Retry Download",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Повторить загрузку"
+          }
+        }
+      }
+    },
+    "menu.share" : {
+      "comment" : "Share",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Поделиться"
+          }
+        }
+      }
+    },
+    "menu.share.copy" : {
+      "comment" : "Copy Link",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скопировать ссылку"
+          }
+        }
+      }
+    },
+    "menu.share.life" : {
+      "comment" : "Validity…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Срок действия…"
+          }
+        }
+      }
+    },
+    "menu.startSync" : {
+      "comment" : "Keep Up to Date with the Server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обновлять по серверу"
+          }
+        }
+      }
+    },
+    "menu.station.edit" : {
+      "comment" : "Edit Station…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Изменить станцию…"
+          }
+        }
+      }
+    },
+    "menu.station.new" : {
+      "comment" : "New Station on the Server…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Новая станция на сервере…"
+          }
+        }
+      }
+    },
+    "menu.stopSync" : {
+      "comment" : "Stop Updating",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Больше не обновлять"
+          }
+        }
+      }
+    },
+    "menu.unfavourite.album" : {
+      "comment" : "Remove Album from Favourites",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Убрать альбом из избранного"
+          }
+        }
+      }
+    },
+    "menu.unfavourite.artist" : {
+      "comment" : "Remove Artist from Favourites",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Убрать исполнителя из избранного"
+          }
+        }
+      }
+    },
+    "menu.unfavourite.track" : {
+      "comment" : "Remove from Favourites",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Убрать из избранного"
+          }
+        }
+      }
+    },
+    "offline.albums" : {
+      "comment" : "Albums",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Альбомы"
+          }
+        }
+      }
+    },
+    "offline.count" : {
+      "comment" : "%1$d of %2$d",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$d из %2$d"
+          }
+        }
+      }
+    },
+    "offline.error.disk" : {
+      "comment" : "Not enough space on the disk",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Мало места на диске"
+          }
+        }
+      }
+    },
+    "offline.error.incomplete" : {
+      "comment" : "The file did not arrive whole",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Файл пришёл не целиком"
+          }
+        }
+      }
+    },
+    "offline.error.notAllowed" : {
+      "comment" : "The server does not allow downloads",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сервер не разрешает загрузки"
+          }
+        }
+      }
+    },
+    "offline.error.notFound" : {
+      "comment" : "The server no longer has it",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "На сервере этого больше нет"
+          }
+        }
+      }
+    },
+    "offline.error.other" : {
+      "comment" : "Could not be downloaded: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось скачать: %@"
+          }
+        }
+      }
+    },
+    "offline.gb" : {
+      "comment" : "%@ GB",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ ГБ"
+          }
+        }
+      }
+    },
+    "offline.mb" : {
+      "comment" : "%@ MB",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ МБ"
+          }
+        }
+      }
+    },
+    "offline.none" : {
+      "comment" : "Nothing yet",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пока ничего"
+          }
+        }
+      }
+    },
+    "offline.pending" : {
+      "comment" : "Waiting for the server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ждёт сервер"
+          }
+        }
+      }
+    },
+    "offline.playlists" : {
+      "comment" : "Playlists",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Плейлисты"
+          }
+        }
+      }
+    },
+    "offline.tracks" : {
+      "comment" : "Single Tracks",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отдельные треки"
+          }
+        }
+      }
+    },
+    "page.title" : {
+      "comment" : "Navidrome",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Navidrome"
+          }
+        }
+      }
+    },
+    "playlist.newName" : {
+      "comment" : "New Playlist",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Новый плейлист"
+          }
+        }
+      }
+    },
+    "row.noAnswer" : {
+      "comment" : "it did not answer for a minute",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "он молчал минуту"
+          }
+        }
+      }
+    },
+    "row.noServer" : {
+      "comment" : "This track's server was removed from the plugin's settings",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сервер этого трека удалён из настроек плагина"
+          }
+        }
+      }
+    },
+    "row.waitingBroken" : {
+      "comment" : "No connection to the server, waiting",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нет связи с сервером, ждём"
+          }
+        }
+      }
+    },
+    "row.waitingSlow" : {
+      "comment" : "The server is sending slowly, waiting",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сервер отдаёт медленно, ждём"
+          }
+        }
+      }
+    },
+    "save.mixed" : {
+      "comment" : "The tab holds files from the disk or tracks of another server, and a server keeps only its own tracks.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Во вкладке есть файлы с диска или треки другого сервера, а на сервер сохраняются только его собственные треки."
+          }
+        }
+      }
+    },
+    "save.mixed.title" : {
+      "comment" : "The playlist was not saved to the server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Плейлист не сохранён на сервер"
+          }
+        }
+      }
+    },
+    "save.title" : {
+      "comment" : "Save the playlist to “%@”",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сохранить плейлист на сервер «%@»"
+          }
+        }
+      }
+    },
+    "scan.done" : {
+      "comment" : "Scanned %1$@, songs: %2$d",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отсканирована %1$@, песен: %2$d"
+          }
+        }
+      }
+    },
+    "scan.never" : {
+      "comment" : "Not scanned yet",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ещё не сканировалась"
+          }
+        }
+      }
+    },
+    "scan.running" : {
+      "comment" : "Scanning…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Идёт сканирование…"
+          }
+        }
+      }
+    },
+    "scan.running.count" : {
+      "comment" : "Scanning… songs: %d",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Идёт сканирование… песен: %d"
+          }
+        }
+      }
+    },
+    "scan.unknown" : {
+      "comment" : "Unknown",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Неизвестно"
+          }
+        }
+      }
+    },
+    "search.albums" : {
+      "comment" : "Albums",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Альбомы"
+          }
+        }
+      }
+    },
+    "search.artists" : {
+      "comment" : "Artists",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Исполнители"
+          }
+        }
+      }
+    },
+    "section.downloads" : {
+      "comment" : "Downloads",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Загрузки"
+          }
+        }
+      }
+    },
+    "section.quality" : {
+      "comment" : "Quality",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Качество"
+          }
+        }
+      }
+    },
+    "section.server" : {
+      "comment" : "Server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сервер"
+          }
+        }
+      }
+    },
+    "section.servers" : {
+      "comment" : "Servers",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Серверы"
+          }
+        }
+      }
+    },
+    "server.untitled" : {
+      "comment" : "New Server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Новый сервер"
+          }
+        }
+      }
+    },
+    "share.copied" : {
+      "comment" : "Link copied",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ссылка скопирована"
+          }
+        }
+      }
+    },
+    "share.delete.message" : {
+      "comment" : "Whoever has it can no longer open it. The tracks themselves stay on the server.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кто её получил, больше не сможет её открыть. Сами треки останутся на сервере."
+          }
+        }
+      }
+    },
+    "share.delete.title" : {
+      "comment" : "Delete the link “%@”?",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалить ссылку «%@»?"
+          }
+        }
+      }
+    },
+    "share.describe.title" : {
+      "comment" : "Description of the link “%@”",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Описание ссылки «%@»"
+          }
+        }
+      }
+    },
+    "share.failed" : {
+      "comment" : "Could not create the link",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось создать ссылку"
+          }
+        }
+      }
+    },
+    "share.life.message" : {
+      "comment" : "Now: until %@. The new term starts today.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сейчас: до %@. Новый срок считается от сегодня."
+          }
+        }
+      }
+    },
+    "share.life.month" : {
+      "comment" : "A Month",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Месяц"
+          }
+        }
+      }
+    },
+    "share.life.title" : {
+      "comment" : "How long should the link “%@” work?",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сколько будет действовать ссылка «%@»?"
+          }
+        }
+      }
+    },
+    "share.life.week" : {
+      "comment" : "A Week",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Неделя"
+          }
+        }
+      }
+    },
+    "share.life.year" : {
+      "comment" : "A Year",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Год"
+          }
+        }
+      }
+    },
+    "share.node" : {
+      "comment" : "%1$@, until %2$@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, до %2$@"
+          }
+        }
+      }
+    },
+    "share.node.expired" : {
+      "comment" : "%@, expired",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, срок истёк"
+          }
+        }
+      }
+    },
+    "share.off" : {
+      "comment" : "Sharing is switched off on this server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "На этом сервере обмен ссылками выключен"
+          }
+        }
+      }
+    },
+    "share.until" : {
+      "comment" : "Valid until %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Действует до %@"
+          }
+        }
+      }
+    },
+    "starred.albums" : {
+      "comment" : "Albums",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Альбомы"
+          }
+        }
+      }
+    },
+    "starred.artists" : {
+      "comment" : "Artists",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Исполнители"
+          }
+        }
+      }
+    },
+    "starred.songs" : {
+      "comment" : "Tracks",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Треки"
+          }
+        }
+      }
+    },
+    "state.checking" : {
+      "comment" : "Checking…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Проверяю…"
+          }
+        }
+      }
+    },
+    "state.ok" : {
+      "comment" : "Connected: Navidrome %@, %d OpenSubsonic extensions",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подключено: Navidrome %@, расширений OpenSubsonic: %d"
+          }
+        }
+      }
+    },
+    "state.unchecked" : {
+      "comment" : "Not checked",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не проверено"
+          }
+        }
+      }
+    },
+    "station.delete.message" : {
+      "comment" : "It goes for every user of the server, and its rows in playlists stop playing.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Она исчезнет у всех пользователей сервера, а её строки в плейлистах перестанут играть."
+          }
+        }
+      }
+    },
+    "station.delete.title" : {
+      "comment" : "Delete the station “%@” from “%@”?",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалить станцию «%@» с сервера «%@»?"
+          }
+        }
+      }
+    },
+    "station.edit.title" : {
+      "comment" : "Station “%@”",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Станция «%@»"
+          }
+        }
+      }
+    },
+    "station.failed" : {
+      "comment" : "Could not change the station",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось изменить станцию"
+          }
+        }
+      }
+    },
+    "station.field.address" : {
+      "comment" : "Stream Address",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Адрес потока"
+          }
+        }
+      }
+    },
+    "station.field.homepage" : {
+      "comment" : "Website",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сайт"
+          }
+        }
+      }
+    },
+    "station.field.name" : {
+      "comment" : "Name",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Название"
+          }
+        }
+      }
+    },
+    "station.gone" : {
+      "comment" : "This station is no longer on the server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Этой станции больше нет на сервере"
+          }
+        }
+      }
+    },
+    "station.invalid.address" : {
+      "comment" : "The stream address has to start with http:// or https://",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Адрес потока должен начинаться с http:// или https://"
+          }
+        }
+      }
+    },
+    "station.invalid.homepage" : {
+      "comment" : "The website address has to start with http:// or https://",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Адрес сайта должен начинаться с http:// или https://"
+          }
+        }
+      }
+    },
+    "station.invalid.name" : {
+      "comment" : "Give the station a name",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Укажите название станции"
+          }
+        }
+      }
+    },
+    "station.new.title" : {
+      "comment" : "New station on “%@”",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Новая станция на сервере «%@»"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

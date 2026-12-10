@@ -1,0 +1,30 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "CFBundleName" : {
+      "comment" : "YouTube Support",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "YouTube Support"
+          }
+        }
+      }
+    },
+    "RGMPPluginDescription" : {
+      "comment" : "YouTube videos, playlists and channels by link - with covers, and new videos as they come out",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Видео, плейлисты и каналы YouTube по ссылке - с обложками и новыми видео, как только они выходят"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

@@ -1,0 +1,30 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "CFBundleName" : {
+      "comment" : "MCP Server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MCP サーバー"
+          }
+        }
+      }
+    },
+    "RGMPPluginDescription" : {
+      "comment" : "Lets AI assistants control the player",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI アシスタントからプレーヤーを操作できます"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

@@ -1,0 +1,162 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "interval.120" : {
+      "comment" : "Every 2 minutes",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle 2 Minuten"
+          }
+        }
+      }
+    },
+    "interval.15" : {
+      "comment" : "Every 15 s",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle 15 s"
+          }
+        }
+      }
+    },
+    "interval.30" : {
+      "comment" : "Every 30 s",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle 30 s"
+          }
+        }
+      }
+    },
+    "interval.60" : {
+      "comment" : "Every minute",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jede Minute"
+          }
+        }
+      }
+    },
+    "interval.never" : {
+      "comment" : "Never",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nie"
+          }
+        }
+      }
+    },
+    "interval.title" : {
+      "comment" : "Change the preset",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voreinstellung wechseln"
+          }
+        }
+      }
+    },
+    "shuffle.help" : {
+      "comment" : "A preset changed by time is picked at random from the themes ticked in the Visualization window's preset list. Unticked, it is the next one in the list.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eine zeitgesteuerte Voreinstellung wird zufällig aus den Themen gewählt, die in der Liste des Fensters „Visualisierung“ angekreuzt sind. Ohne Häkchen ist es die nächste in der Liste."
+          }
+        }
+      }
+    },
+    "shuffle.title" : {
+      "comment" : "Shuffle",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zufällig"
+          }
+        }
+      }
+    },
+    "transition.0" : {
+      "comment" : "Instant",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sofort"
+          }
+        }
+      }
+    },
+    "transition.1" : {
+      "comment" : "1 s",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 s"
+          }
+        }
+      }
+    },
+    "transition.3" : {
+      "comment" : "3 s",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3 s"
+          }
+        }
+      }
+    },
+    "transition.5" : {
+      "comment" : "5 s",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "5 s"
+          }
+        }
+      }
+    },
+    "transition.title" : {
+      "comment" : "Transition",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Übergang"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

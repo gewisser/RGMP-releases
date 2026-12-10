@@ -1,0 +1,162 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "interval.120" : {
+      "comment" : "Every 2 minutes",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toutes les 2 minutes"
+          }
+        }
+      }
+    },
+    "interval.15" : {
+      "comment" : "Every 15 s",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toutes les 15 s"
+          }
+        }
+      }
+    },
+    "interval.30" : {
+      "comment" : "Every 30 s",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toutes les 30 s"
+          }
+        }
+      }
+    },
+    "interval.60" : {
+      "comment" : "Every minute",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chaque minute"
+          }
+        }
+      }
+    },
+    "interval.never" : {
+      "comment" : "Never",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jamais"
+          }
+        }
+      }
+    },
+    "interval.title" : {
+      "comment" : "Change the preset",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Changer de préréglage"
+          }
+        }
+      }
+    },
+    "shuffle.help" : {
+      "comment" : "A preset changed by time is picked at random from the themes ticked in the Visualization window's preset list. Unticked, it is the next one in the list.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un préréglage changé avec le temps est choisi au hasard parmi les thèmes cochés dans la liste de la fenêtre « Visualisation ». Décoché, c’est le suivant de la liste."
+          }
+        }
+      }
+    },
+    "shuffle.title" : {
+      "comment" : "Shuffle",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aléatoire"
+          }
+        }
+      }
+    },
+    "transition.0" : {
+      "comment" : "Instant",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Immédiat"
+          }
+        }
+      }
+    },
+    "transition.1" : {
+      "comment" : "1 s",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 s"
+          }
+        }
+      }
+    },
+    "transition.3" : {
+      "comment" : "3 s",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3 s"
+          }
+        }
+      }
+    },
+    "transition.5" : {
+      "comment" : "5 s",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "5 s"
+          }
+        }
+      }
+    },
+    "transition.title" : {
+      "comment" : "Transition",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transition"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

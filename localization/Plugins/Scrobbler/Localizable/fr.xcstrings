@@ -1,0 +1,426 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "account.approve" : {
+      "comment" : "Allow access in the browser",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autorisez l'accès dans le navigateur"
+          }
+        }
+      }
+    },
+    "account.badToken" : {
+      "comment" : "The token was not accepted",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le jeton n'a pas été accepté"
+          }
+        }
+      }
+    },
+    "account.checking" : {
+      "comment" : "Checking the token…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vérification du jeton…"
+          }
+        }
+      }
+    },
+    "account.expired" : {
+      "comment" : "Access was not allowed in time - connect again",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Accès non autorisé à temps - reconnectez-vous"
+          }
+        }
+      }
+    },
+    "account.failed" : {
+      "comment" : "Could not connect - try again",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connexion impossible - réessayez"
+          }
+        }
+      }
+    },
+    "account.noKey" : {
+      "comment" : "This build has no Last.fm key",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cette version n'a pas de clé Last.fm"
+          }
+        }
+      }
+    },
+    "account.off" : {
+      "comment" : "Not connected",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Non connecté"
+          }
+        }
+      }
+    },
+    "account.pasteToken" : {
+      "comment" : "Paste the token from the page that opened and press Connect",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Collez le jeton de la page qui s'est ouverte et cliquez sur « Connecter »"
+          }
+        }
+      }
+    },
+    "account.revoked" : {
+      "comment" : "%@ - access revoked, connect again",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ - accès révoqué, reconnectez-vous"
+          }
+        }
+      }
+    },
+    "button.cancel" : {
+      "comment" : "Cancel",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Annuler"
+          }
+        }
+      }
+    },
+    "button.connect" : {
+      "comment" : "Connect",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connecter"
+          }
+        }
+      }
+    },
+    "button.disconnect" : {
+      "comment" : "Disconnect",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Déconnecter"
+          }
+        }
+      }
+    },
+    "button.profile" : {
+      "comment" : "Open profile",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir le profil"
+          }
+        }
+      }
+    },
+    "confirm.disconnect" : {
+      "comment" : "Disconnect %@?\nListens not sent yet will be deleted.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Déconnecter %@ ?\nLes écoutes non envoyées seront supprimées."
+          }
+        }
+      }
+    },
+    "field.account" : {
+      "comment" : "Account",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compte"
+          }
+        }
+      }
+    },
+    "field.nowPlaying" : {
+      "comment" : "Show what is playing now",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afficher le titre en cours"
+          }
+        }
+      }
+    },
+    "field.nowPlaying.help" : {
+      "comment" : "The service shows the track on your page while it plays. It enters your history once half of it, or four minutes, has been heard.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le service affiche le titre sur votre page pendant sa lecture. Il entre dans votre historique une fois la moitié, ou quatre minutes, écoutée."
+          }
+        }
+      }
+    },
+    "field.sending" : {
+      "comment" : "Sending",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Envoi"
+          }
+        }
+      }
+    },
+    "field.token" : {
+      "comment" : "Token",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jeton"
+          }
+        }
+      }
+    },
+    "field.token.help" : {
+      "comment" : "The user token from listenbrainz.org/settings. With it the plugin can add your listens.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le jeton d'utilisateur de listenbrainz.org/settings. Il permet au plugin d'ajouter vos écoutes."
+          }
+        }
+      }
+    },
+    "page.title" : {
+      "comment" : "Scrobbler",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scrobbler"
+          }
+        }
+      }
+    },
+    "reason.1" : {
+      "comment" : "the artist is filtered by the service",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "artiste filtré par le service"
+          }
+        }
+      }
+    },
+    "reason.2" : {
+      "comment" : "the track is filtered by the service",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "titre filtré par le service"
+          }
+        }
+      }
+    },
+    "reason.3" : {
+      "comment" : "listened too long ago",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "écouté il y a trop longtemps"
+          }
+        }
+      }
+    },
+    "reason.4" : {
+      "comment" : "dated in the future - check the clock",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "date dans le futur - vérifiez l'horloge"
+          }
+        }
+      }
+    },
+    "reason.5" : {
+      "comment" : "the service's daily limit is reached",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "limite quotidienne du service atteinte"
+          }
+        }
+      }
+    },
+    "reason.other" : {
+      "comment" : "refused by the service",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "refusé par le service"
+          }
+        }
+      }
+    },
+    "section.general" : {
+      "comment" : "General",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Général"
+          }
+        }
+      }
+    },
+    "state.appRefused" : {
+      "comment" : "%@ refuses the plugin - waiting for an update",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ refuse le plugin - en attente d'une mise à jour"
+          }
+        }
+      }
+    },
+    "state.last" : {
+      "comment" : "Last: %@, %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dernier : %@, %@"
+          }
+        }
+      }
+    },
+    "state.none" : {
+      "comment" : "Nothing sent yet",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rien n'a encore été envoyé"
+          }
+        }
+      }
+    },
+    "state.offline" : {
+      "comment" : "Waiting to be sent: %ld - no connection, will retry",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En attente d'envoi : %ld - pas de connexion, nouvel essai automatique"
+          }
+        }
+      }
+    },
+    "state.pending" : {
+      "comment" : "Waiting to be sent: %ld",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En attente d'envoi : %ld"
+          }
+        }
+      }
+    },
+    "state.refused" : {
+      "comment" : "The service refused a request - its listens were dropped",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le service a refusé une requête - ses écoutes ont été supprimées"
+          }
+        }
+      }
+    },
+    "state.rejected" : {
+      "comment" : "Not accepted: %@ - %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Refusé : %@ - %@"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

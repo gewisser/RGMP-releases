@@ -1,0 +1,30 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "CFBundleName" : {
+      "comment" : "MCP Server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Serveur MCP"
+          }
+        }
+      }
+    },
+    "RGMPPluginDescription" : {
+      "comment" : "Lets AI assistants control the player",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Permet aux assistants IA de piloter le lecteur"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

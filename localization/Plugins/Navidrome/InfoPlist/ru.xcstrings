@@ -1,0 +1,30 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "CFBundleName" : {
+      "comment" : "Navidrome",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Navidrome"
+          }
+        }
+      }
+    },
+    "RGMPPluginDescription" : {
+      "comment" : "Plays the music of your own Navidrome servers",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Играет музыку с ваших серверов Navidrome"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

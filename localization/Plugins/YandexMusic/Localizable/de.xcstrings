@@ -1,0 +1,330 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "account.checkFailed" : {
+      "comment" : "Could not check the sign-in",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Anmeldung konnte nicht geprüft werden"
+          }
+        }
+      }
+    },
+    "account.codeExpired" : {
+      "comment" : "The code expired - press Sign In again",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Code ist abgelaufen - klicken Sie erneut auf „Anmelden“"
+          }
+        }
+      }
+    },
+    "account.enterCode" : {
+      "comment" : "Enter the code %1$@ at %2$@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geben Sie den Code %1$@ auf %2$@ ein"
+          }
+        }
+      }
+    },
+    "account.noAnswer" : {
+      "comment" : "Yandex is not answering.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yandex antwortet nicht."
+          }
+        }
+      }
+    },
+    "account.noCode" : {
+      "comment" : "Could not get a code.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein Code erhalten."
+          }
+        }
+      }
+    },
+    "account.refused" : {
+      "comment" : "Could not sign in: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anmeldung fehlgeschlagen: %@"
+          }
+        }
+      }
+    },
+    "account.serviceDown" : {
+      "comment" : "Yandex is not working right now: %@.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yandex funktioniert gerade nicht: %@."
+          }
+        }
+      }
+    },
+    "account.signInFirst" : {
+      "comment" : "Sign in to Yandex Music first",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Melden Sie sich zuerst bei Yandex Music an"
+          }
+        }
+      }
+    },
+    "account.signedIn.noPlus" : {
+      "comment" : "Signed in: %@, without Plus",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Angemeldet: %@, ohne Plus"
+          }
+        }
+      }
+    },
+    "account.signedIn.plus" : {
+      "comment" : "Signed in: %@, with Plus",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Angemeldet: %@, mit Plus"
+          }
+        }
+      }
+    },
+    "account.signedOut" : {
+      "comment" : "Not signed in",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicht angemeldet"
+          }
+        }
+      }
+    },
+    "account.stillWaiting" : {
+      "comment" : "Waiting - the code is still valid.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wir warten - der Code ist noch gültig."
+          }
+        }
+      }
+    },
+    "choice.economy" : {
+      "comment" : "Data saver",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Datensparend"
+          }
+        }
+      }
+    },
+    "choice.high" : {
+      "comment" : "High",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoch"
+          }
+        }
+      }
+    },
+    "choice.lossless" : {
+      "comment" : "Lossless",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verlustfrei"
+          }
+        }
+      }
+    },
+    "field.account" : {
+      "comment" : "Account",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konto"
+          }
+        }
+      }
+    },
+    "field.code" : {
+      "comment" : "Code",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Code"
+          }
+        }
+      }
+    },
+    "field.now" : {
+      "comment" : "Now",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jetzt"
+          }
+        }
+      }
+    },
+    "field.quality" : {
+      "comment" : "Quality",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Qualität"
+          }
+        }
+      }
+    },
+    "field.quality.help" : {
+      "comment" : "Lossless - FLAC when the track has it, otherwise AAC 256 kbps. FLAC takes about 30 MB a track, five times as much as AAC. High - AAC 256 kbps. Data saver - AAC 64 kbps. A track downloaded in another quality is downloaded again.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verlustfrei - FLAC, wenn der Titel es hat, sonst AAC 256 kbit/s. FLAC belegt etwa 30 MB pro Titel, fünfmal so viel wie AAC. Hoch - AAC 256 kbit/s. Datensparend - AAC 64 kbit/s. Ein in anderer Qualität geladener Titel wird neu geladen."
+          }
+        }
+      }
+    },
+    "field.signIn" : {
+      "comment" : "Sign In",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anmelden"
+          }
+        }
+      }
+    },
+    "field.signOut" : {
+      "comment" : "Sign Out",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abmelden"
+          }
+        }
+      }
+    },
+    "menu.import" : {
+      "comment" : "Import from Yandex Music",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aus Yandex Music importieren"
+          }
+        }
+      }
+    },
+    "menu.openInBrowser" : {
+      "comment" : "Open in Browser",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Im Browser öffnen"
+          }
+        }
+      }
+    },
+    "page.title" : {
+      "comment" : "Yandex Music",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yandex Music"
+          }
+        }
+      }
+    },
+    "playlist.liked" : {
+      "comment" : "Liked",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gefällt mir"
+          }
+        }
+      }
+    },
+    "quality.mp3Only" : {
+      "comment" : "MP3: Yandex changed its web player, waiting for a plugin update",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MP3: Yandex hat seinen Webplayer geändert, ein Update des Plug-ins steht aus"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

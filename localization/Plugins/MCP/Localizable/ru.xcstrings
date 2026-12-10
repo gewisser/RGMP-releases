@@ -1,0 +1,210 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "button.copy" : {
+      "comment" : "Copy",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скопировать"
+          }
+        }
+      }
+    },
+    "field.status" : {
+      "comment" : "State",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Состояние"
+          }
+        }
+      }
+    },
+    "field.status.help" : {
+      "comment" : "An assistant starts the server itself when it needs the player. This line says whether one is connected now.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ассистент сам запускает сервер, когда ему нужен плеер. Эта строка говорит, подключён ли он сейчас."
+          }
+        }
+      }
+    },
+    "hint.claudeCode" : {
+      "comment" : "A command for Terminal",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Команда для Терминала"
+          }
+        }
+      }
+    },
+    "hint.claudeDesktop" : {
+      "comment" : "Into claude_desktop_config.json",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "В claude_desktop_config.json"
+          }
+        }
+      }
+    },
+    "hint.codex" : {
+      "comment" : "Into ~/.codex/config.toml",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "В ~/.codex/config.toml"
+          }
+        }
+      }
+    },
+    "hint.cursor" : {
+      "comment" : "Into ~/.cursor/mcp.json",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "В ~/.cursor/mcp.json"
+          }
+        }
+      }
+    },
+    "hint.vscode" : {
+      "comment" : "Into .vscode/mcp.json",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "В .vscode/mcp.json"
+          }
+        }
+      }
+    },
+    "page.title" : {
+      "comment" : "MCP Server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MCP-сервер"
+          }
+        }
+      }
+    },
+    "section.connect" : {
+      "comment" : "Connecting an assistant",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подключение ассистента"
+          }
+        }
+      }
+    },
+    "section.connect.help" : {
+      "comment" : "Copy the line for your assistant and paste it where it says. The assistant then starts the server itself, even while the player is closed.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скопируйте строку для своего ассистента и вставьте её туда, куда сказано. Дальше ассистент сам запускает сервер - даже когда плеер закрыт."
+          }
+        }
+      }
+    },
+    "section.server" : {
+      "comment" : "Server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сервер"
+          }
+        }
+      }
+    },
+    "status.busy" : {
+      "comment" : "Another copy of RGMP answers assistants",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ассистентам отвечает другая копия RGMP"
+          }
+        }
+      }
+    },
+    "status.connected" : {
+      "comment" : "Connected: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подключён: %@"
+          }
+        }
+      }
+    },
+    "status.failed" : {
+      "comment" : "Could not start: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не запустился: %@"
+          }
+        }
+      }
+    },
+    "status.off" : {
+      "comment" : "Off",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выключен"
+          }
+        }
+      }
+    },
+    "status.waiting" : {
+      "comment" : "Waiting for an assistant",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ждёт подключения"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

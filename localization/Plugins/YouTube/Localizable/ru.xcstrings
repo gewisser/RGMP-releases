@@ -1,0 +1,618 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "account.expired" : {
+      "comment" : "The sign-in has expired - sign in again",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вход устарел - войдите снова"
+          }
+        }
+      }
+    },
+    "account.signedIn" : {
+      "comment" : "Signed in",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вход выполнен"
+          }
+        }
+      }
+    },
+    "account.signedInAs" : {
+      "comment" : "Signed in: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вход выполнен: %@"
+          }
+        }
+      }
+    },
+    "account.signedOut" : {
+      "comment" : "Not signed in",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вход не выполнен"
+          }
+        }
+      }
+    },
+    "account.waiting" : {
+      "comment" : "Sign in in the window that opened",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Войдите в открывшемся окне"
+          }
+        }
+      }
+    },
+    "choice.12h" : {
+      "comment" : "Every 12 hours",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Каждые 12 часов"
+          }
+        }
+      }
+    },
+    "choice.1h" : {
+      "comment" : "Every hour",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Каждый час"
+          }
+        }
+      }
+    },
+    "choice.24h" : {
+      "comment" : "Every 24 hours",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Каждые 24 часа"
+          }
+        }
+      }
+    },
+    "choice.3h" : {
+      "comment" : "Every 3 hours",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Каждые 3 часа"
+          }
+        }
+      }
+    },
+    "choice.6h" : {
+      "comment" : "Every 6 hours",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Каждые 6 часов"
+          }
+        }
+      }
+    },
+    "choice.never" : {
+      "comment" : "Never",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не проверять"
+          }
+        }
+      }
+    },
+    "exclusions.addToPlaylist" : {
+      "comment" : "Add to Current Playlist",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Добавить в текущий плейлист"
+          }
+        }
+      }
+    },
+    "exclusions.clear" : {
+      "comment" : "Clear All",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Очистить всё"
+          }
+        }
+      }
+    },
+    "exclusions.clear.confirm" : {
+      "comment" : "Clear the exclusions?\nAny of these videos can arrive again by a link.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Очистить исключения?\nЛюбое из этих видео снова сможет прийти по ссылке."
+          }
+        }
+      }
+    },
+    "exclusions.help" : {
+      "comment" : "These videos never arrive, neither by a link nor among new videos.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Эти видео не приходят ни по ссылке, ни среди новых видео."
+          }
+        }
+      }
+    },
+    "exclusions.remove" : {
+      "comment" : "Remove",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалить"
+          }
+        }
+      }
+    },
+    "exclusions.title" : {
+      "comment" : "Exclusions",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Исключения"
+          }
+        }
+      }
+    },
+    "field.checkAtLaunch" : {
+      "comment" : "Check at launch",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Проверять при запуске"
+          }
+        }
+      }
+    },
+    "field.checkEvery" : {
+      "comment" : "Check",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Проверять"
+          }
+        }
+      }
+    },
+    "field.checkEvery.help" : {
+      "comment" : "For every link to a playlist or a channel: its new videos are added to the playlist the link was added to.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Для каждой ссылки на плейлист или канал: её новые видео дописываются в плейлист, куда ссылку добавили."
+          }
+        }
+      }
+    },
+    "field.checkNow" : {
+      "comment" : "Check Now",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Проверить сейчас"
+          }
+        }
+      }
+    },
+    "field.lastCheck" : {
+      "comment" : "Last check",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Последняя проверка"
+          }
+        }
+      }
+    },
+    "field.signIn" : {
+      "comment" : "Sign In",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Войти"
+          }
+        }
+      }
+    },
+    "field.signOut" : {
+      "comment" : "Sign Out",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выйти"
+          }
+        }
+      }
+    },
+    "field.state" : {
+      "comment" : "Status",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Состояние"
+          }
+        }
+      }
+    },
+    "field.state.help" : {
+      "comment" : "The plugin downloads from GitHub and runs on this Mac two open-source programs: yt-dlp, which reads YouTube, and QuickJS, which yt-dlp needs.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Плагин скачивает с GitHub и запускает на этом Mac две программы с открытым кодом: yt-dlp, которая читает YouTube, и нужный ей QuickJS."
+          }
+        }
+      }
+    },
+    "field.update" : {
+      "comment" : "Update yt-dlp",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обновить yt-dlp"
+          }
+        }
+      }
+    },
+    "following.help" : {
+      "comment" : "The plugin checks these links and adds their new videos to the playlist shown on the right.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Плагин проверяет эти ссылки и добавляет их новые видео в плейлист, указанный справа."
+          }
+        }
+      }
+    },
+    "following.stop" : {
+      "comment" : "Stop Following",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перестать следить"
+          }
+        }
+      }
+    },
+    "following.title" : {
+      "comment" : "Followed Links",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отслеживаемые ссылки"
+          }
+        }
+      }
+    },
+    "menu.checkNew" : {
+      "comment" : "Check for New YouTube Videos",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Проверить новые видео YouTube"
+          }
+        }
+      }
+    },
+    "menu.exclude" : {
+      "comment" : "Add to Exclusions",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Добавить в исключения"
+          }
+        }
+      }
+    },
+    "menu.openInBrowser" : {
+      "comment" : "Open in Browser",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть в браузере"
+          }
+        }
+      }
+    },
+    "page.title" : {
+      "comment" : "YouTube",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "YouTube"
+          }
+        }
+      }
+    },
+    "section.account" : {
+      "comment" : "Account",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Аккаунт"
+          }
+        }
+      }
+    },
+    "section.account.help" : {
+      "comment" : "Needed only when YouTube asks to confirm you are not a bot: the plugin then repeats the request on behalf of the account. YouTube may block an account used for downloading, for a while or for good, so a separate account is safer. Passkeys do not work in the sign-in window - choose another way to sign in.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нужен, только когда YouTube просит подтвердить, что вы не робот: тогда плагин повторяет запрос от имени аккаунта. YouTube может временно или навсегда заблокировать аккаунт, через который скачивают, - надёжнее войти в отдельный. Ключи доступа в окне входа не работают - выберите другой способ входа."
+          }
+        }
+      }
+    },
+    "section.components" : {
+      "comment" : "Components",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Компоненты"
+          }
+        }
+      }
+    },
+    "section.newVideos" : {
+      "comment" : "New Videos",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Новые видео"
+          }
+        }
+      }
+    },
+    "signIn.window" : {
+      "comment" : "Sign In to YouTube",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вход в YouTube"
+          }
+        }
+      }
+    },
+    "status.lastCheck.never" : {
+      "comment" : "Not yet",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ещё не было"
+          }
+        }
+      }
+    },
+    "status.lastCheck.result" : {
+      "comment" : "%1$@ - new videos: %2$lld",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ - новых видео: %2$lld"
+          }
+        }
+      }
+    },
+    "status.lastCheck.running" : {
+      "comment" : "Checking…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Идёт проверка…"
+          }
+        }
+      }
+    },
+    "status.row.bot" : {
+      "comment" : "YouTube asks to confirm you are not a bot. Try again later.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "YouTube просит подтвердить, что вы не робот. Попробуйте позже."
+          }
+        }
+      }
+    },
+    "status.row.bot.expired" : {
+      "comment" : "YouTube asks to confirm you are not a bot, and the sign-in has expired. Sign in again on the plugin's page.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "YouTube просит подтвердить, что вы не робот, а вход в аккаунт устарел. Войдите снова на странице плагина."
+          }
+        }
+      }
+    },
+    "status.row.bot.signIn" : {
+      "comment" : "YouTube asks to confirm you are not a bot. Sign in on the plugin's page, or try again later.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "YouTube просит подтвердить, что вы не робот. Войдите в аккаунт на странице плагина или попробуйте позже."
+          }
+        }
+      }
+    },
+    "status.row.unavailable" : {
+      "comment" : "The video is unavailable on YouTube",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Видео недоступно на YouTube"
+          }
+        }
+      }
+    },
+    "status.tools.checking" : {
+      "comment" : "Looking for the latest yt-dlp…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ищется последняя версия yt-dlp…"
+          }
+        }
+      }
+    },
+    "status.tools.checksum" : {
+      "comment" : "the file did not match its checksum",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "файл не совпал с контрольной суммой"
+          }
+        }
+      }
+    },
+    "status.tools.downloading" : {
+      "comment" : "Downloading %1$@: %2$@ of %3$@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скачивается %1$@: %2$@ из %3$@"
+          }
+        }
+      }
+    },
+    "status.tools.failed" : {
+      "comment" : "Could not download: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось скачать: %@"
+          }
+        }
+      }
+    },
+    "status.tools.ready" : {
+      "comment" : "yt-dlp %1$@ and QuickJS %2$@ are ready",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "yt-dlp %1$@ и QuickJS %2$@ готовы"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

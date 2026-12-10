@@ -1,0 +1,210 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "button.copy" : {
+      "comment" : "Copy",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コピー"
+          }
+        }
+      }
+    },
+    "field.status" : {
+      "comment" : "State",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "状態"
+          }
+        }
+      }
+    },
+    "field.status.help" : {
+      "comment" : "An assistant starts the server itself when it needs the player. This line says whether one is connected now.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アシスタントはプレーヤーが必要になるとサーバーを自動で起動します。この行は、いま接続中かどうかを示します。"
+          }
+        }
+      }
+    },
+    "hint.claudeCode" : {
+      "comment" : "A command for Terminal",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ターミナル用のコマンド"
+          }
+        }
+      }
+    },
+    "hint.claudeDesktop" : {
+      "comment" : "Into claude_desktop_config.json",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "claude_desktop_config.json に貼り付け"
+          }
+        }
+      }
+    },
+    "hint.codex" : {
+      "comment" : "Into ~/.codex/config.toml",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "~/.codex/config.toml に貼り付け"
+          }
+        }
+      }
+    },
+    "hint.cursor" : {
+      "comment" : "Into ~/.cursor/mcp.json",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "~/.cursor/mcp.json に貼り付け"
+          }
+        }
+      }
+    },
+    "hint.vscode" : {
+      "comment" : "Into .vscode/mcp.json",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ".vscode/mcp.json に貼り付け"
+          }
+        }
+      }
+    },
+    "page.title" : {
+      "comment" : "MCP Server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MCP サーバー"
+          }
+        }
+      }
+    },
+    "section.connect" : {
+      "comment" : "Connecting an assistant",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アシスタントの接続"
+          }
+        }
+      }
+    },
+    "section.connect.help" : {
+      "comment" : "Copy the line for your assistant and paste it where it says. The assistant then starts the server itself, even while the player is closed.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "お使いのアシスタントの行をコピーし、示された場所に貼り付けてください。以後はプレーヤーが閉じていても、アシスタントがサーバーを自動で起動します。"
+          }
+        }
+      }
+    },
+    "section.server" : {
+      "comment" : "Server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サーバー"
+          }
+        }
+      }
+    },
+    "status.busy" : {
+      "comment" : "Another copy of RGMP answers assistants",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "別の RGMP がアシスタントに応答しています"
+          }
+        }
+      }
+    },
+    "status.connected" : {
+      "comment" : "Connected: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "接続中: %@"
+          }
+        }
+      }
+    },
+    "status.failed" : {
+      "comment" : "Could not start: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "起動できませんでした: %@"
+          }
+        }
+      }
+    },
+    "status.off" : {
+      "comment" : "Off",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オフ"
+          }
+        }
+      }
+    },
+    "status.waiting" : {
+      "comment" : "Waiting for an assistant",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アシスタントの接続を待っています"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

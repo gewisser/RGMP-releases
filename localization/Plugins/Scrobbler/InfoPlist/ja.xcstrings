@@ -1,0 +1,30 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "CFBundleName" : {
+      "comment" : "Scrobbler",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スクロブラー"
+          }
+        }
+      }
+    },
+    "RGMPPluginDescription" : {
+      "comment" : "Sends the tracks you listen to to Last.fm and ListenBrainz",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "聴いた曲を Last.fm と ListenBrainz に送信します"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

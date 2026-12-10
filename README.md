@@ -16,6 +16,8 @@
   <a href="#the-first-launch">First launch</a>
   &nbsp;&middot;&nbsp;
   <a href="https://forum.rgmp.app/new-topic?category=rgmp/bugs">Report a problem</a>
+  &nbsp;&middot;&nbsp;
+  <a href="#translations">Translate</a>
 </p>
 
 <p align="center">
@@ -228,7 +230,15 @@ report usually saves a round of questions.
 
 If you would rather stay on GitHub, [issues](https://github.com/gewisser/RGMP-releases/issues/new/choose) are read as well.
 
+## Translations
+
+Every string of the player and its plugins is in [localization](localization), one file per
+language. RGMP speaks English, Russian, German, French and Japanese; a wrong word in any of them
+can be fixed, and a new language can be added, with a pull request. The next version of the player
+ships it, and a partial translation is welcome: what is not translated yet shows in English.
+[localization/README.md](localization/README.md) says how.
+
 ---
 
-This repository carries the downloads and the update feed of RGMP; the player's source code is not
-here.
+This repository carries the downloads, the update feed and the interface's strings of RGMP; the
+player's source code is not here.

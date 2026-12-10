@@ -1,0 +1,618 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "account.expired" : {
+      "comment" : "The sign-in has expired - sign in again",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サインインの有効期限が切れました - もう一度サインインしてください"
+          }
+        }
+      }
+    },
+    "account.signedIn" : {
+      "comment" : "Signed in",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サインイン済み"
+          }
+        }
+      }
+    },
+    "account.signedInAs" : {
+      "comment" : "Signed in: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サインイン済み: %@"
+          }
+        }
+      }
+    },
+    "account.signedOut" : {
+      "comment" : "Not signed in",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サインインしていません"
+          }
+        }
+      }
+    },
+    "account.waiting" : {
+      "comment" : "Sign in in the window that opened",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "開いたウィンドウでサインインしてください"
+          }
+        }
+      }
+    },
+    "choice.12h" : {
+      "comment" : "Every 12 hours",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "12時間ごと"
+          }
+        }
+      }
+    },
+    "choice.1h" : {
+      "comment" : "Every hour",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1時間ごと"
+          }
+        }
+      }
+    },
+    "choice.24h" : {
+      "comment" : "Every 24 hours",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "24時間ごと"
+          }
+        }
+      }
+    },
+    "choice.3h" : {
+      "comment" : "Every 3 hours",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3時間ごと"
+          }
+        }
+      }
+    },
+    "choice.6h" : {
+      "comment" : "Every 6 hours",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "6時間ごと"
+          }
+        }
+      }
+    },
+    "choice.never" : {
+      "comment" : "Never",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "確認しない"
+          }
+        }
+      }
+    },
+    "exclusions.addToPlaylist" : {
+      "comment" : "Add to Current Playlist",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "現在のプレイリストに追加"
+          }
+        }
+      }
+    },
+    "exclusions.clear" : {
+      "comment" : "Clear All",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべて消去"
+          }
+        }
+      }
+    },
+    "exclusions.clear.confirm" : {
+      "comment" : "Clear the exclusions?\nAny of these videos can arrive again by a link.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "除外リストを消去しますか？\nこれらの動画は再びリンクから追加されるようになります。"
+          }
+        }
+      }
+    },
+    "exclusions.help" : {
+      "comment" : "These videos never arrive, neither by a link nor among new videos.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "これらの動画は、リンクからも新しい動画としても追加されません。"
+          }
+        }
+      }
+    },
+    "exclusions.remove" : {
+      "comment" : "Remove",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "削除"
+          }
+        }
+      }
+    },
+    "exclusions.title" : {
+      "comment" : "Exclusions",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "除外リスト"
+          }
+        }
+      }
+    },
+    "field.checkAtLaunch" : {
+      "comment" : "Check at launch",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "起動時に確認"
+          }
+        }
+      }
+    },
+    "field.checkEvery" : {
+      "comment" : "Check",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "確認"
+          }
+        }
+      }
+    },
+    "field.checkEvery.help" : {
+      "comment" : "For every link to a playlist or a channel: its new videos are added to the playlist the link was added to.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プレイリストやチャンネルへのリンクごとに、新しい動画をそのリンクを追加したプレイリストに追加します。"
+          }
+        }
+      }
+    },
+    "field.checkNow" : {
+      "comment" : "Check Now",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "今すぐ確認"
+          }
+        }
+      }
+    },
+    "field.lastCheck" : {
+      "comment" : "Last check",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "前回の確認"
+          }
+        }
+      }
+    },
+    "field.signIn" : {
+      "comment" : "Sign In",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サインイン"
+          }
+        }
+      }
+    },
+    "field.signOut" : {
+      "comment" : "Sign Out",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サインアウト"
+          }
+        }
+      }
+    },
+    "field.state" : {
+      "comment" : "Status",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "状態"
+          }
+        }
+      }
+    },
+    "field.state.help" : {
+      "comment" : "The plugin downloads from GitHub and runs on this Mac two open-source programs: yt-dlp, which reads YouTube, and QuickJS, which yt-dlp needs.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このプラグインはGitHubから2つのオープンソースプログラムをダウンロードし、このMacで実行します。YouTubeを読み込むyt-dlpと、yt-dlpが必要とするQuickJSです。"
+          }
+        }
+      }
+    },
+    "field.update" : {
+      "comment" : "Update yt-dlp",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "yt-dlpをアップデート"
+          }
+        }
+      }
+    },
+    "following.help" : {
+      "comment" : "The plugin checks these links and adds their new videos to the playlist shown on the right.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プラグインはこれらのリンクを確認し、新しい動画を右に表示されたプレイリストに追加します。"
+          }
+        }
+      }
+    },
+    "following.stop" : {
+      "comment" : "Stop Following",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フォローをやめる"
+          }
+        }
+      }
+    },
+    "following.title" : {
+      "comment" : "Followed Links",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フォロー中のリンク"
+          }
+        }
+      }
+    },
+    "menu.checkNew" : {
+      "comment" : "Check for New YouTube Videos",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "YouTubeの新しい動画を確認"
+          }
+        }
+      }
+    },
+    "menu.exclude" : {
+      "comment" : "Add to Exclusions",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "除外リストに追加"
+          }
+        }
+      }
+    },
+    "menu.openInBrowser" : {
+      "comment" : "Open in Browser",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ブラウザで開く"
+          }
+        }
+      }
+    },
+    "page.title" : {
+      "comment" : "YouTube",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "YouTube"
+          }
+        }
+      }
+    },
+    "section.account" : {
+      "comment" : "Account",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アカウント"
+          }
+        }
+      }
+    },
+    "section.account.help" : {
+      "comment" : "Needed only when YouTube asks to confirm you are not a bot: the plugin then repeats the request on behalf of the account. YouTube may block an account used for downloading, for a while or for good, so a separate account is safer. Passkeys do not work in the sign-in window - choose another way to sign in.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "YouTube からボットでないことの確認を求められたときだけ使います。そのときプラグインはアカウントとしてリクエストをやり直します。ダウンロードに使われたアカウントは YouTube によって一時的または永久に停止されることがあるため、別のアカウントのほうが安全です。サインインウィンドウではパスキーは使えません - 別の方法でサインインしてください。"
+          }
+        }
+      }
+    },
+    "section.components" : {
+      "comment" : "Components",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コンポーネント"
+          }
+        }
+      }
+    },
+    "section.newVideos" : {
+      "comment" : "New Videos",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新しい動画"
+          }
+        }
+      }
+    },
+    "signIn.window" : {
+      "comment" : "Sign In to YouTube",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "YouTube にサインイン"
+          }
+        }
+      }
+    },
+    "status.lastCheck.never" : {
+      "comment" : "Not yet",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "まだありません"
+          }
+        }
+      }
+    },
+    "status.lastCheck.result" : {
+      "comment" : "%1$@ - new videos: %2$lld",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ - 新しい動画: %2$lld"
+          }
+        }
+      }
+    },
+    "status.lastCheck.running" : {
+      "comment" : "Checking…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "確認中…"
+          }
+        }
+      }
+    },
+    "status.row.bot" : {
+      "comment" : "YouTube asks to confirm you are not a bot. Try again later.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "YouTubeがボットでないことの確認を求めています。しばらくしてからもう一度お試しください。"
+          }
+        }
+      }
+    },
+    "status.row.bot.expired" : {
+      "comment" : "YouTube asks to confirm you are not a bot, and the sign-in has expired. Sign in again on the plugin's page.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "YouTubeがボットでないことの確認を求めていますが、サインインの有効期限が切れています。プラグインのページでもう一度サインインしてください。"
+          }
+        }
+      }
+    },
+    "status.row.bot.signIn" : {
+      "comment" : "YouTube asks to confirm you are not a bot. Sign in on the plugin's page, or try again later.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "YouTubeがボットでないことの確認を求めています。プラグインのページでサインインするか、しばらくしてからもう一度お試しください。"
+          }
+        }
+      }
+    },
+    "status.row.unavailable" : {
+      "comment" : "The video is unavailable on YouTube",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "この動画はYouTubeで利用できません"
+          }
+        }
+      }
+    },
+    "status.tools.checking" : {
+      "comment" : "Looking for the latest yt-dlp…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "yt-dlpの最新版を確認中…"
+          }
+        }
+      }
+    },
+    "status.tools.checksum" : {
+      "comment" : "the file did not match its checksum",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ファイルがチェックサムと一致しません"
+          }
+        }
+      }
+    },
+    "status.tools.downloading" : {
+      "comment" : "Downloading %1$@: %2$@ of %3$@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ をダウンロード中: %3$@ 中 %2$@"
+          }
+        }
+      }
+    },
+    "status.tools.failed" : {
+      "comment" : "Could not download: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ダウンロードできませんでした: %@"
+          }
+        }
+      }
+    },
+    "status.tools.ready" : {
+      "comment" : "yt-dlp %1$@ and QuickJS %2$@ are ready",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "yt-dlp %1$@ と QuickJS %2$@ の準備ができました"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

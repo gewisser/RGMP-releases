@@ -1,0 +1,30 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "CFBundleName" : {
+      "comment" : "projectM",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "projectM"
+          }
+        }
+      }
+    },
+    "RGMPPluginDescription" : {
+      "comment" : "Milkdrop visualization: thousands of presets in the Visualization window",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Milkdrop-Visualisierung: Tausende Voreinstellungen im Visualisierungsfenster"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

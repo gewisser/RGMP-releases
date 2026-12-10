@@ -1,0 +1,2214 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "ask.delete.message" : {
+      "comment" : "It goes on every device, and its tab closes. The tracks themselves stay on the server.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sie verschwindet auf allen Geräten, ihr Tab wird geschlossen. Die Titel selbst bleiben auf dem Server."
+          }
+        }
+      }
+    },
+    "ask.delete.ok" : {
+      "comment" : "Delete",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Löschen"
+          }
+        }
+      }
+    },
+    "ask.delete.title" : {
+      "comment" : "Delete the playlist “%@” from “%@”?",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Playlist „%@“ von „%@“ löschen?"
+          }
+        }
+      }
+    },
+    "ask.describe.message" : {
+      "comment" : "It shows on the server and on other devices.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sie ist auf dem Server und auf anderen Geräten zu sehen."
+          }
+        }
+      }
+    },
+    "ask.describe.title" : {
+      "comment" : "Description of the playlist “%@”",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beschreibung der Playlist „%@“"
+          }
+        }
+      }
+    },
+    "ask.new.ok" : {
+      "comment" : "Create",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erstellen"
+          }
+        }
+      }
+    },
+    "ask.new.title" : {
+      "comment" : "New playlist on “%@”",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neue Playlist auf „%@“"
+          }
+        }
+      }
+    },
+    "ask.ok" : {
+      "comment" : "OK",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        }
+      }
+    },
+    "ask.rename.ok" : {
+      "comment" : "Rename",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Umbenennen"
+          }
+        }
+      }
+    },
+    "ask.rename.title" : {
+      "comment" : "Rename the playlist “%@”",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Playlist „%@“ umbenennen"
+          }
+        }
+      }
+    },
+    "ask.save.ok" : {
+      "comment" : "Save",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speichern"
+          }
+        }
+      }
+    },
+    "choice.automatic" : {
+      "comment" : "Automatic",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatisch"
+          }
+        }
+      }
+    },
+    "choice.economy" : {
+      "comment" : "Data Saver",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Datensparmodus"
+          }
+        }
+      }
+    },
+    "choice.file" : {
+      "comment" : "Original",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Original"
+          }
+        }
+      }
+    },
+    "choice.original" : {
+      "comment" : "No Limit",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ohne Begrenzung"
+          }
+        }
+      }
+    },
+    "conflict.copyName" : {
+      "comment" : "%@ (copy)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ (Kopie)"
+          }
+        }
+      }
+    },
+    "conflict.keep" : {
+      "comment" : "Keep Mine as a Copy",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meine als Kopie behalten"
+          }
+        }
+      }
+    },
+    "conflict.load" : {
+      "comment" : "Load from the Server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vom Server laden"
+          }
+        }
+      }
+    },
+    "conflict.message" : {
+      "comment" : "Your change is not on the server yet. Load its version, or keep yours as a playlist of its own.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ihre Änderung ist noch nicht auf dem Server. Laden Sie seine Version oder behalten Sie Ihre als eigene Playlist."
+          }
+        }
+      }
+    },
+    "conflict.title" : {
+      "comment" : "The playlist “%@” was changed on another device",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Playlist „%@“ wurde auf einem anderen Gerät geändert"
+          }
+        }
+      }
+    },
+    "deleted.message" : {
+      "comment" : "Its tab stays as an ordinary playlist.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ihr Tab bleibt als gewöhnliche Playlist."
+          }
+        }
+      }
+    },
+    "deleted.title" : {
+      "comment" : "The playlist “%@” was deleted on the server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Playlist „%@“ wurde auf dem Server gelöscht"
+          }
+        }
+      }
+    },
+    "details.automatic" : {
+      "comment" : "Automatic: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatisch: %@"
+          }
+        }
+      }
+    },
+    "details.cached" : {
+      "comment" : "from the cache",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "aus dem Cache"
+          }
+        }
+      }
+    },
+    "details.kept" : {
+      "comment" : "kept on this Mac",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "auf diesem Mac geladen"
+          }
+        }
+      }
+    },
+    "fail.address" : {
+      "comment" : "The address must begin with https:// or http://",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Adresse muss mit https:// oder http:// beginnen"
+          }
+        }
+      }
+    },
+    "fail.cancelled" : {
+      "comment" : "Stopped",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abgebrochen"
+          }
+        }
+      }
+    },
+    "fail.certificate" : {
+      "comment" : "The system does not trust the server's certificate. SHA-256: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das System vertraut dem Zertifikat des Servers nicht. SHA-256: %@"
+          }
+        }
+      }
+    },
+    "fail.certificateUnknown" : {
+      "comment" : "The system does not trust the server's certificate",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das System vertraut dem Zertifikat des Servers nicht"
+          }
+        }
+      }
+    },
+    "fail.credentials" : {
+      "comment" : "Wrong user or password. Nothing more is asked of the server until you change them.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Falscher Benutzer oder falsches Passwort. Bis Sie sie ändern, wird der Server nicht mehr angefragt."
+          }
+        }
+      }
+    },
+    "fail.network" : {
+      "comment" : "The server does not answer: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Server antwortet nicht: %@"
+          }
+        }
+      }
+    },
+    "fail.notAllowed" : {
+      "comment" : "This user may not do that on the server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieser Benutzer darf das auf dem Server nicht"
+          }
+        }
+      }
+    },
+    "fail.notFound" : {
+      "comment" : "The server has no such track, album, playlist or share",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auf dem Server gibt es diesen Titel, dieses Album, diese Playlist oder Freigabe nicht"
+          }
+        }
+      }
+    },
+    "fail.notNavidrome" : {
+      "comment" : "This is not Navidrome but %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das ist nicht Navidrome, sondern %@"
+          }
+        }
+      }
+    },
+    "fail.plainHTTP" : {
+      "comment" : "The server is reached over unencrypted HTTP. To connect, turn on Allow unencrypted HTTP.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Server ist nur über unverschlüsseltes HTTP erreichbar. Zum Verbinden „Unverschlüsseltes HTTP erlauben“ einschalten."
+          }
+        }
+      }
+    },
+    "fail.redirected" : {
+      "comment" : "The server sent the request on to another address. RGMP does not hand the sign-in to another server.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Server hat die Anfrage an eine andere Adresse weitergeleitet. RGMP gibt die Anmeldung nicht an einen fremden Server weiter."
+          }
+        }
+      }
+    },
+    "fail.resting" : {
+      "comment" : "it did not answer a moment ago, the next try is in a few seconds",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "er hat eben nicht geantwortet, der nächste Versuch folgt in einigen Sekunden"
+          }
+        }
+      }
+    },
+    "fail.server" : {
+      "comment" : "The server answered with error %d: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Server antwortete mit Fehler %d: %@"
+          }
+        }
+      }
+    },
+    "fail.status" : {
+      "comment" : "The server answered HTTP %d",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Server antwortete mit HTTP %d"
+          }
+        }
+      }
+    },
+    "fail.tooOld" : {
+      "comment" : "Navidrome %@ is too old: version 0.64.2 or later is needed",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Navidrome %@ ist zu alt: Version 0.64.2 oder neuer wird benötigt"
+          }
+        }
+      }
+    },
+    "fail.unreadable" : {
+      "comment" : "The server did not answer the way Navidrome does",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Server hat nicht so geantwortet, wie Navidrome antwortet"
+          }
+        }
+      }
+    },
+    "favourite.refused.add" : {
+      "comment" : "Could not add to Favourites: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konnte nicht zu Favoriten hinzugefügt werden: %@"
+          }
+        }
+      }
+    },
+    "favourite.refused.remove" : {
+      "comment" : "Could not remove from Favourites: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konnte nicht aus Favoriten entfernt werden: %@"
+          }
+        }
+      }
+    },
+    "field.add" : {
+      "comment" : "Add Server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Server hinzufügen"
+          }
+        }
+      }
+    },
+    "field.address" : {
+      "comment" : "Address",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adresse"
+          }
+        }
+      }
+    },
+    "field.address.help" : {
+      "comment" : "The address the Navidrome web interface opens at, for example https://music.example.com or http://192.168.1.10:4533/music",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Adresse, unter der sich die Weboberfläche von Navidrome öffnet, zum Beispiel https://music.example.com oder http://192.168.1.10:4533/music"
+          }
+        }
+      }
+    },
+    "field.certificate" : {
+      "comment" : "Certificate",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zertifikat"
+          }
+        }
+      }
+    },
+    "field.check" : {
+      "comment" : "Check",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prüfen"
+          }
+        }
+      }
+    },
+    "field.deleteAll" : {
+      "comment" : "Delete All",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alles löschen"
+          }
+        }
+      }
+    },
+    "field.deleteAll.confirm" : {
+      "comment" : "Delete every downloaded track from this Mac?\nThey will play from the server again, with the network.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle heruntergeladenen Titel von diesem Mac löschen?\nSie spielen wieder vom Server, wenn das Netzwerk da ist."
+          }
+        }
+      }
+    },
+    "field.downloadQuality" : {
+      "comment" : "Download Quality",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download-Qualität"
+          }
+        }
+      }
+    },
+    "field.downloadQuality.help" : {
+      "comment" : "What Download keeps on this Mac. A downloaded track plays from the Mac whatever Quality above says, even with the network gone.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Was «Herunterladen» auf diesem Mac behält. Ein heruntergeladener Titel spielt vom Mac, was «Qualität» oben auch sagt, und auch ohne Netzwerk."
+          }
+        }
+      }
+    },
+    "field.http" : {
+      "comment" : "Allow unencrypted HTTP",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unverschlüsseltes HTTP erlauben"
+          }
+        }
+      }
+    },
+    "field.http.help" : {
+      "comment" : "The password still never travels, but the sign-in token and the music go in the clear. Only for a server on your home network.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Passwort wird weiterhin nie gesendet, aber das Anmeldetoken und die Musik gehen unverschlüsselt. Nur für einen Server im Heimnetz."
+          }
+        }
+      }
+    },
+    "field.listens" : {
+      "comment" : "The server sends listens to Last.fm and ListenBrainz itself",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Server sendet Wiedergaben selbst an Last.fm und ListenBrainz"
+          }
+        }
+      }
+    },
+    "field.listens.help" : {
+      "comment" : "Navidrome can pass the listens on itself. Then the RGMP Scrobbler does not send the listens of this server's tracks a second time.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Navidrome kann die Wiedergaben selbst weitergeben. Dann sendet der RGMP-Scrobbler die Wiedergaben der Titel dieses Servers kein zweites Mal."
+          }
+        }
+      }
+    },
+    "field.name" : {
+      "comment" : "Name",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Name"
+          }
+        }
+      }
+    },
+    "field.password" : {
+      "comment" : "Password",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Passwort"
+          }
+        }
+      }
+    },
+    "field.password.help" : {
+      "comment" : "Kept in the macOS Keychain and never sent: each request carries a token made from it. Press Return to save it.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wird im macOS-Schlüsselbund aufbewahrt und nie gesendet: Jede Anfrage trägt ein daraus erzeugtes Token. Zum Speichern Return drücken."
+          }
+        }
+      }
+    },
+    "field.quality" : {
+      "comment" : "Quality",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Qualität"
+          }
+        }
+      }
+    },
+    "field.quality.help" : {
+      "comment" : "Automatic: Data Saver on a network the system calls expensive (sharing from an iPhone) or with Low Data Mode on, No Limit otherwise. Sharing from another phone is an ordinary Wi-Fi to macOS until Low Data Mode is on for it. Data Saver: the server transcodes each track to at most 128 kbit/s, in a codec of its own choice. The cache keeps each quality apart.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatisch: Datensparmodus in einem Netz, das das System als teuer einstuft (Teilen vom iPhone), oder bei aktivem Modus für niedrige Datennutzung, sonst keine Begrenzung. Teilen von einem anderen Telefon ist für macOS ein gewöhnliches WLAN, bis dort der Modus für niedrige Datennutzung aktiv ist. Datensparmodus: Der Server wandelt jeden Titel in höchstens 128 kbit/s um, den Codec wählt er selbst. Der Cache hält jede Qualität getrennt."
+          }
+        }
+      }
+    },
+    "field.remove" : {
+      "comment" : "Remove Server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Server entfernen"
+          }
+        }
+      }
+    },
+    "field.remove.confirm" : {
+      "comment" : "Remove the server %@?\nThe rows of its tracks stay in the playlists but no longer play.\nThe tracks downloaded from it are deleted from this Mac.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Server „%@“ entfernen?\nDie Zeilen seiner Titel bleiben in den Playlists, werden aber nicht mehr abgespielt.\nDie von ihm heruntergeladenen Titel werden von diesem Mac gelöscht."
+          }
+        }
+      }
+    },
+    "field.scan" : {
+      "comment" : "Library",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bibliothek"
+          }
+        }
+      }
+    },
+    "field.scanFull" : {
+      "comment" : "Full Scan",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vollständiger Scan"
+          }
+        }
+      }
+    },
+    "field.scanFull.confirm" : {
+      "comment" : "A full scan reads every file of the library again, which takes a long time on a large collection.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein vollständiger Scan liest alle Dateien der Bibliothek neu ein. Bei einer großen Sammlung dauert das lange."
+          }
+        }
+      }
+    },
+    "field.scanNow" : {
+      "comment" : "Scan",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scannen"
+          }
+        }
+      }
+    },
+    "field.servers" : {
+      "comment" : "Servers",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Server"
+          }
+        }
+      }
+    },
+    "field.state" : {
+      "comment" : "Status",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Status"
+          }
+        }
+      }
+    },
+    "field.trust" : {
+      "comment" : "Trust This Certificate",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diesem Zertifikat vertrauen"
+          }
+        }
+      }
+    },
+    "field.used" : {
+      "comment" : "Downloaded",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heruntergeladen"
+          }
+        }
+      }
+    },
+    "field.user" : {
+      "comment" : "User",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Benutzer"
+          }
+        }
+      }
+    },
+    "grouping.album" : {
+      "comment" : "Album",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Album"
+          }
+        }
+      }
+    },
+    "grouping.all" : {
+      "comment" : "No Grouping",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ohne Gruppierung"
+          }
+        }
+      }
+    },
+    "grouping.artist" : {
+      "comment" : "Artist - Album",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interpret - Album"
+          }
+        }
+      }
+    },
+    "grouping.folders" : {
+      "comment" : "Folders",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ordner"
+          }
+        }
+      }
+    },
+    "grouping.frequent" : {
+      "comment" : "Most Played",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Am häufigsten gespielt"
+          }
+        }
+      }
+    },
+    "grouping.genre" : {
+      "comment" : "Genre - Album",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Genre - Album"
+          }
+        }
+      }
+    },
+    "grouping.newest" : {
+      "comment" : "Recently Added",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neu hinzugefügt"
+          }
+        }
+      }
+    },
+    "grouping.offline" : {
+      "comment" : "Offline",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Offline"
+          }
+        }
+      }
+    },
+    "grouping.playlists" : {
+      "comment" : "Playlists",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Playlists"
+          }
+        }
+      }
+    },
+    "grouping.radio" : {
+      "comment" : "Radio",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Radio"
+          }
+        }
+      }
+    },
+    "grouping.random" : {
+      "comment" : "Random",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zufällig"
+          }
+        }
+      }
+    },
+    "grouping.recent" : {
+      "comment" : "Recently Played",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zuletzt gespielt"
+          }
+        }
+      }
+    },
+    "grouping.shares" : {
+      "comment" : "Links",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Links"
+          }
+        }
+      }
+    },
+    "grouping.starred" : {
+      "comment" : "Favourites",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Favoriten"
+          }
+        }
+      }
+    },
+    "held.foreign" : {
+      "comment" : "Rows not of “%@” do not go into this playlist: it holds that server's tracks alone.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zeilen, die nicht von „%@“ stammen, kommen nicht in diese Playlist: Sie enthält nur Titel dieses Servers."
+          }
+        }
+      }
+    },
+    "held.refused" : {
+      "comment" : "The server did not take the change: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Server hat die Änderung nicht angenommen: %@"
+          }
+        }
+      }
+    },
+    "list.choose" : {
+      "comment" : "Show",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anzeigen"
+          }
+        }
+      }
+    },
+    "lock.readonly" : {
+      "comment" : "A read-only playlist",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schreibgeschützte Playlist"
+          }
+        }
+      }
+    },
+    "lock.server" : {
+      "comment" : "The playlist does not change without its server. %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ohne ihren Server ändert sich die Playlist nicht. %@"
+          }
+        }
+      }
+    },
+    "lock.smart" : {
+      "comment" : "A smart playlist of the server: its rules choose its tracks",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eine intelligente Playlist des Servers: Ihre Regeln wählen die Titel"
+          }
+        }
+      }
+    },
+    "lock.theirs" : {
+      "comment" : "A playlist of the user “%@”, read only",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Playlist des Benutzers „%@“, nur lesbar"
+          }
+        }
+      }
+    },
+    "lock.unavailable" : {
+      "comment" : "The playlist is not available to the user “%@”",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Playlist ist für den Benutzer „%@“ nicht verfügbar"
+          }
+        }
+      }
+    },
+    "menu.cancelDownload" : {
+      "comment" : "Cancel Download",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download abbrechen"
+          }
+        }
+      }
+    },
+    "menu.deleteDownload" : {
+      "comment" : "Delete Download",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download löschen"
+          }
+        }
+      }
+    },
+    "menu.download" : {
+      "comment" : "Download",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Herunterladen"
+          }
+        }
+      }
+    },
+    "menu.favourite.album" : {
+      "comment" : "Add Album to Favourites",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Album zu Favoriten hinzufügen"
+          }
+        }
+      }
+    },
+    "menu.favourite.artist" : {
+      "comment" : "Add Artist to Favourites",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interpreten zu Favoriten hinzufügen"
+          }
+        }
+      }
+    },
+    "menu.favourite.track" : {
+      "comment" : "Add to Favourites",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zu Favoriten hinzufügen"
+          }
+        }
+      }
+    },
+    "menu.playlist.delete" : {
+      "comment" : "Delete from the Server…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vom Server löschen…"
+          }
+        }
+      }
+    },
+    "menu.playlist.describe" : {
+      "comment" : "Description…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beschreibung…"
+          }
+        }
+      }
+    },
+    "menu.playlist.new" : {
+      "comment" : "New Playlist on the Server…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neue Playlist auf dem Server…"
+          }
+        }
+      }
+    },
+    "menu.playlist.open" : {
+      "comment" : "Open in a Tab",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In einem Tab öffnen"
+          }
+        }
+      }
+    },
+    "menu.playlist.refresh" : {
+      "comment" : "Reload from the Server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vom Server neu laden"
+          }
+        }
+      }
+    },
+    "menu.playlist.rename" : {
+      "comment" : "Rename on the Server…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auf dem Server umbenennen…"
+          }
+        }
+      }
+    },
+    "menu.playlist.save" : {
+      "comment" : "Save to the Server…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auf dem Server speichern…"
+          }
+        }
+      }
+    },
+    "menu.retryDownload" : {
+      "comment" : "Retry Download",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download wiederholen"
+          }
+        }
+      }
+    },
+    "menu.share" : {
+      "comment" : "Share",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Teilen"
+          }
+        }
+      }
+    },
+    "menu.share.copy" : {
+      "comment" : "Copy Link",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Link kopieren"
+          }
+        }
+      }
+    },
+    "menu.share.life" : {
+      "comment" : "Validity…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gültigkeit…"
+          }
+        }
+      }
+    },
+    "menu.startSync" : {
+      "comment" : "Keep Up to Date with the Server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mit dem Server aktuell halten"
+          }
+        }
+      }
+    },
+    "menu.station.edit" : {
+      "comment" : "Edit Station…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sender bearbeiten…"
+          }
+        }
+      }
+    },
+    "menu.station.new" : {
+      "comment" : "New Station on the Server…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neuer Sender auf dem Server…"
+          }
+        }
+      }
+    },
+    "menu.stopSync" : {
+      "comment" : "Stop Updating",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicht mehr aktualisieren"
+          }
+        }
+      }
+    },
+    "menu.unfavourite.album" : {
+      "comment" : "Remove Album from Favourites",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Album aus Favoriten entfernen"
+          }
+        }
+      }
+    },
+    "menu.unfavourite.artist" : {
+      "comment" : "Remove Artist from Favourites",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interpreten aus Favoriten entfernen"
+          }
+        }
+      }
+    },
+    "menu.unfavourite.track" : {
+      "comment" : "Remove from Favourites",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aus Favoriten entfernen"
+          }
+        }
+      }
+    },
+    "offline.albums" : {
+      "comment" : "Albums",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alben"
+          }
+        }
+      }
+    },
+    "offline.count" : {
+      "comment" : "%1$d of %2$d",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$d von %2$d"
+          }
+        }
+      }
+    },
+    "offline.error.disk" : {
+      "comment" : "Not enough space on the disk",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zu wenig Speicherplatz"
+          }
+        }
+      }
+    },
+    "offline.error.incomplete" : {
+      "comment" : "The file did not arrive whole",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Datei kam nicht vollständig an"
+          }
+        }
+      }
+    },
+    "offline.error.notAllowed" : {
+      "comment" : "The server does not allow downloads",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Server erlaubt keine Downloads"
+          }
+        }
+      }
+    },
+    "offline.error.notFound" : {
+      "comment" : "The server no longer has it",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Server hat es nicht mehr"
+          }
+        }
+      }
+    },
+    "offline.error.other" : {
+      "comment" : "Could not be downloaded: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konnte nicht heruntergeladen werden: %@"
+          }
+        }
+      }
+    },
+    "offline.gb" : {
+      "comment" : "%@ GB",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ GB"
+          }
+        }
+      }
+    },
+    "offline.mb" : {
+      "comment" : "%@ MB",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ MB"
+          }
+        }
+      }
+    },
+    "offline.none" : {
+      "comment" : "Nothing yet",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch nichts"
+          }
+        }
+      }
+    },
+    "offline.pending" : {
+      "comment" : "Waiting for the server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wartet auf den Server"
+          }
+        }
+      }
+    },
+    "offline.playlists" : {
+      "comment" : "Playlists",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Playlists"
+          }
+        }
+      }
+    },
+    "offline.tracks" : {
+      "comment" : "Single Tracks",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einzelne Titel"
+          }
+        }
+      }
+    },
+    "page.title" : {
+      "comment" : "Navidrome",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Navidrome"
+          }
+        }
+      }
+    },
+    "playlist.newName" : {
+      "comment" : "New Playlist",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neue Playlist"
+          }
+        }
+      }
+    },
+    "row.noAnswer" : {
+      "comment" : "it did not answer for a minute",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "er hat eine Minute lang nicht geantwortet"
+          }
+        }
+      }
+    },
+    "row.noServer" : {
+      "comment" : "This track's server was removed from the plugin's settings",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Server dieses Titels wurde aus den Einstellungen des Plugins entfernt"
+          }
+        }
+      }
+    },
+    "row.waitingBroken" : {
+      "comment" : "No connection to the server, waiting",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Verbindung zum Server, warte"
+          }
+        }
+      }
+    },
+    "row.waitingSlow" : {
+      "comment" : "The server is sending slowly, waiting",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Server sendet langsam, warte"
+          }
+        }
+      }
+    },
+    "save.mixed" : {
+      "comment" : "The tab holds files from the disk or tracks of another server, and a server keeps only its own tracks.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Tab enthält Dateien von der Festplatte oder Titel eines anderen Servers, und ein Server speichert nur seine eigenen Titel."
+          }
+        }
+      }
+    },
+    "save.mixed.title" : {
+      "comment" : "The playlist was not saved to the server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Playlist wurde nicht auf dem Server gespeichert"
+          }
+        }
+      }
+    },
+    "save.title" : {
+      "comment" : "Save the playlist to “%@”",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Playlist auf „%@“ speichern"
+          }
+        }
+      }
+    },
+    "scan.done" : {
+      "comment" : "Scanned %1$@, songs: %2$d",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gescannt am %1$@, Titel: %2$d"
+          }
+        }
+      }
+    },
+    "scan.never" : {
+      "comment" : "Not scanned yet",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch nicht gescannt"
+          }
+        }
+      }
+    },
+    "scan.running" : {
+      "comment" : "Scanning…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scan läuft…"
+          }
+        }
+      }
+    },
+    "scan.running.count" : {
+      "comment" : "Scanning… songs: %d",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scan läuft… Titel: %d"
+          }
+        }
+      }
+    },
+    "scan.unknown" : {
+      "comment" : "Unknown",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unbekannt"
+          }
+        }
+      }
+    },
+    "search.albums" : {
+      "comment" : "Albums",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alben"
+          }
+        }
+      }
+    },
+    "search.artists" : {
+      "comment" : "Artists",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interpreten"
+          }
+        }
+      }
+    },
+    "section.downloads" : {
+      "comment" : "Downloads",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Downloads"
+          }
+        }
+      }
+    },
+    "section.quality" : {
+      "comment" : "Quality",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Qualität"
+          }
+        }
+      }
+    },
+    "section.server" : {
+      "comment" : "Server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Server"
+          }
+        }
+      }
+    },
+    "section.servers" : {
+      "comment" : "Servers",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Server"
+          }
+        }
+      }
+    },
+    "server.untitled" : {
+      "comment" : "New Server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neuer Server"
+          }
+        }
+      }
+    },
+    "share.copied" : {
+      "comment" : "Link copied",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Link kopiert"
+          }
+        }
+      }
+    },
+    "share.delete.message" : {
+      "comment" : "Whoever has it can no longer open it. The tracks themselves stay on the server.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wer ihn erhalten hat, kann ihn nicht mehr öffnen. Die Titel selbst bleiben auf dem Server."
+          }
+        }
+      }
+    },
+    "share.delete.title" : {
+      "comment" : "Delete the link “%@”?",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Link „%@“ löschen?"
+          }
+        }
+      }
+    },
+    "share.describe.title" : {
+      "comment" : "Description of the link “%@”",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beschreibung des Links „%@“"
+          }
+        }
+      }
+    },
+    "share.failed" : {
+      "comment" : "Could not create the link",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Link konnte nicht erstellt werden"
+          }
+        }
+      }
+    },
+    "share.life.message" : {
+      "comment" : "Now: until %@. The new term starts today.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Derzeit: bis %@. Die neue Frist beginnt heute."
+          }
+        }
+      }
+    },
+    "share.life.month" : {
+      "comment" : "A Month",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Monat"
+          }
+        }
+      }
+    },
+    "share.life.title" : {
+      "comment" : "How long should the link “%@” work?",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wie lange soll der Link „%@“ gelten?"
+          }
+        }
+      }
+    },
+    "share.life.week" : {
+      "comment" : "A Week",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eine Woche"
+          }
+        }
+      }
+    },
+    "share.life.year" : {
+      "comment" : "A Year",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Jahr"
+          }
+        }
+      }
+    },
+    "share.node" : {
+      "comment" : "%1$@, until %2$@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, bis %2$@"
+          }
+        }
+      }
+    },
+    "share.node.expired" : {
+      "comment" : "%@, expired",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, abgelaufen"
+          }
+        }
+      }
+    },
+    "share.off" : {
+      "comment" : "Sharing is switched off on this server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Teilen ist auf diesem Server ausgeschaltet"
+          }
+        }
+      }
+    },
+    "share.until" : {
+      "comment" : "Valid until %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gültig bis %@"
+          }
+        }
+      }
+    },
+    "starred.albums" : {
+      "comment" : "Albums",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alben"
+          }
+        }
+      }
+    },
+    "starred.artists" : {
+      "comment" : "Artists",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interpreten"
+          }
+        }
+      }
+    },
+    "starred.songs" : {
+      "comment" : "Tracks",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Titel"
+          }
+        }
+      }
+    },
+    "state.checking" : {
+      "comment" : "Checking…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wird geprüft…"
+          }
+        }
+      }
+    },
+    "state.ok" : {
+      "comment" : "Connected: Navidrome %@, %d OpenSubsonic extensions",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbunden: Navidrome %@, %d OpenSubsonic-Erweiterungen"
+          }
+        }
+      }
+    },
+    "state.unchecked" : {
+      "comment" : "Not checked",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicht geprüft"
+          }
+        }
+      }
+    },
+    "station.delete.message" : {
+      "comment" : "It goes for every user of the server, and its rows in playlists stop playing.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Er verschwindet für alle Benutzer des Servers, und seine Zeilen in Playlists spielen nicht mehr."
+          }
+        }
+      }
+    },
+    "station.delete.title" : {
+      "comment" : "Delete the station “%@” from “%@”?",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sender „%@“ von „%@“ löschen?"
+          }
+        }
+      }
+    },
+    "station.edit.title" : {
+      "comment" : "Station “%@”",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sender „%@“"
+          }
+        }
+      }
+    },
+    "station.failed" : {
+      "comment" : "Could not change the station",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Sender konnte nicht geändert werden"
+          }
+        }
+      }
+    },
+    "station.field.address" : {
+      "comment" : "Stream Address",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stream-Adresse"
+          }
+        }
+      }
+    },
+    "station.field.homepage" : {
+      "comment" : "Website",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Website"
+          }
+        }
+      }
+    },
+    "station.field.name" : {
+      "comment" : "Name",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Name"
+          }
+        }
+      }
+    },
+    "station.gone" : {
+      "comment" : "This station is no longer on the server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieser Sender ist nicht mehr auf dem Server"
+          }
+        }
+      }
+    },
+    "station.invalid.address" : {
+      "comment" : "The stream address has to start with http:// or https://",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Stream-Adresse muss mit http:// oder https:// beginnen"
+          }
+        }
+      }
+    },
+    "station.invalid.homepage" : {
+      "comment" : "The website address has to start with http:// or https://",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Website-Adresse muss mit http:// oder https:// beginnen"
+          }
+        }
+      }
+    },
+    "station.invalid.name" : {
+      "comment" : "Give the station a name",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geben Sie dem Sender einen Namen"
+          }
+        }
+      }
+    },
+    "station.new.title" : {
+      "comment" : "New station on “%@”",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neuer Sender auf „%@“"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

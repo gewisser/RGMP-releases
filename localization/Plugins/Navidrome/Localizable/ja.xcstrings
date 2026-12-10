@@ -1,0 +1,2214 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "ask.delete.message" : {
+      "comment" : "It goes on every device, and its tab closes. The tracks themselves stay on the server.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべてのデバイスから消え、タブは閉じます。トラック自体はサーバーに残ります。"
+          }
+        }
+      }
+    },
+    "ask.delete.ok" : {
+      "comment" : "Delete",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "削除"
+          }
+        }
+      }
+    },
+    "ask.delete.title" : {
+      "comment" : "Delete the playlist “%@” from “%@”?",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プレイリスト「%@」を「%@」から削除しますか?"
+          }
+        }
+      }
+    },
+    "ask.describe.message" : {
+      "comment" : "It shows on the server and on other devices.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サーバーとほかのデバイスに表示されます。"
+          }
+        }
+      }
+    },
+    "ask.describe.title" : {
+      "comment" : "Description of the playlist “%@”",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プレイリスト「%@」の説明"
+          }
+        }
+      }
+    },
+    "ask.new.ok" : {
+      "comment" : "Create",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "作成"
+          }
+        }
+      }
+    },
+    "ask.new.title" : {
+      "comment" : "New playlist on “%@”",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「%@」に新規プレイリスト"
+          }
+        }
+      }
+    },
+    "ask.ok" : {
+      "comment" : "OK",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        }
+      }
+    },
+    "ask.rename.ok" : {
+      "comment" : "Rename",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "名称変更"
+          }
+        }
+      }
+    },
+    "ask.rename.title" : {
+      "comment" : "Rename the playlist “%@”",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プレイリスト「%@」の名称変更"
+          }
+        }
+      }
+    },
+    "ask.save.ok" : {
+      "comment" : "Save",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存"
+          }
+        }
+      }
+    },
+    "choice.automatic" : {
+      "comment" : "Automatic",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自動"
+          }
+        }
+      }
+    },
+    "choice.economy" : {
+      "comment" : "Data Saver",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "データ節約"
+          }
+        }
+      }
+    },
+    "choice.file" : {
+      "comment" : "Original",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オリジナル"
+          }
+        }
+      }
+    },
+    "choice.original" : {
+      "comment" : "No Limit",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "制限なし"
+          }
+        }
+      }
+    },
+    "conflict.copyName" : {
+      "comment" : "%@ (copy)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ (コピー)"
+          }
+        }
+      }
+    },
+    "conflict.keep" : {
+      "comment" : "Keep Mine as a Copy",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自分の版をコピーとして保存"
+          }
+        }
+      }
+    },
+    "conflict.load" : {
+      "comment" : "Load from the Server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サーバーから読み込む"
+          }
+        }
+      }
+    },
+    "conflict.message" : {
+      "comment" : "Your change is not on the server yet. Load its version, or keep yours as a playlist of its own.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "あなたの変更はまだサーバーにありません。サーバーの版を読み込むか、自分の版を別のプレイリストとして保存してください。"
+          }
+        }
+      }
+    },
+    "conflict.title" : {
+      "comment" : "The playlist “%@” was changed on another device",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プレイリスト「%@」は別のデバイスで変更されました"
+          }
+        }
+      }
+    },
+    "deleted.message" : {
+      "comment" : "Its tab stays as an ordinary playlist.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "タブは通常のプレイリストとして残ります。"
+          }
+        }
+      }
+    },
+    "deleted.title" : {
+      "comment" : "The playlist “%@” was deleted on the server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プレイリスト「%@」はサーバーで削除されました"
+          }
+        }
+      }
+    },
+    "details.automatic" : {
+      "comment" : "Automatic: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自動: %@"
+          }
+        }
+      }
+    },
+    "details.cached" : {
+      "comment" : "from the cache",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キャッシュから"
+          }
+        }
+      }
+    },
+    "details.kept" : {
+      "comment" : "kept on this Mac",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ダウンロード済みのコピー"
+          }
+        }
+      }
+    },
+    "fail.address" : {
+      "comment" : "The address must begin with https:// or http://",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アドレスは https:// または http:// で始まる必要があります"
+          }
+        }
+      }
+    },
+    "fail.cancelled" : {
+      "comment" : "Stopped",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "中止しました"
+          }
+        }
+      }
+    },
+    "fail.certificate" : {
+      "comment" : "The system does not trust the server's certificate. SHA-256: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "システムはサーバーの証明書を信頼していません。SHA-256: %@"
+          }
+        }
+      }
+    },
+    "fail.certificateUnknown" : {
+      "comment" : "The system does not trust the server's certificate",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "システムはサーバーの証明書を信頼していません"
+          }
+        }
+      }
+    },
+    "fail.credentials" : {
+      "comment" : "Wrong user or password. Nothing more is asked of the server until you change them.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ユーザーまたはパスワードが正しくありません。変更するまでサーバーには問い合わせません。"
+          }
+        }
+      }
+    },
+    "fail.network" : {
+      "comment" : "The server does not answer: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サーバーが応答しません: %@"
+          }
+        }
+      }
+    },
+    "fail.notAllowed" : {
+      "comment" : "This user may not do that on the server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このユーザーにはサーバー上でその権限がありません"
+          }
+        }
+      }
+    },
+    "fail.notFound" : {
+      "comment" : "The server has no such track, album, playlist or share",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サーバーにその曲、アルバム、プレイリスト、または共有はありません"
+          }
+        }
+      }
+    },
+    "fail.notNavidrome" : {
+      "comment" : "This is not Navidrome but %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "これは Navidrome ではなく %@ です"
+          }
+        }
+      }
+    },
+    "fail.plainHTTP" : {
+      "comment" : "The server is reached over unencrypted HTTP. To connect, turn on Allow unencrypted HTTP.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サーバーは暗号化されていない HTTP で接続されます。接続するには「暗号化されていない HTTP を許可」をオンにしてください。"
+          }
+        }
+      }
+    },
+    "fail.redirected" : {
+      "comment" : "The server sent the request on to another address. RGMP does not hand the sign-in to another server.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サーバーがリクエストを別のアドレスに転送しました。RGMP はサインイン情報を他のサーバーに渡しません。"
+          }
+        }
+      }
+    },
+    "fail.resting" : {
+      "comment" : "it did not answer a moment ago, the next try is in a few seconds",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "直前に応答がありませんでした。数秒後に再試行します"
+          }
+        }
+      }
+    },
+    "fail.server" : {
+      "comment" : "The server answered with error %d: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サーバーがエラー %d を返しました: %@"
+          }
+        }
+      }
+    },
+    "fail.status" : {
+      "comment" : "The server answered HTTP %d",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サーバーが HTTP %d を返しました"
+          }
+        }
+      }
+    },
+    "fail.tooOld" : {
+      "comment" : "Navidrome %@ is too old: version 0.64.2 or later is needed",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Navidrome %@ は古すぎます。バージョン 0.64.2 以降が必要です"
+          }
+        }
+      }
+    },
+    "fail.unreadable" : {
+      "comment" : "The server did not answer the way Navidrome does",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サーバーの応答が Navidrome の形式ではありません"
+          }
+        }
+      }
+    },
+    "favourite.refused.add" : {
+      "comment" : "Could not add to Favourites: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "お気に入りに追加できませんでした: %@"
+          }
+        }
+      }
+    },
+    "favourite.refused.remove" : {
+      "comment" : "Could not remove from Favourites: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "お気に入りから削除できませんでした: %@"
+          }
+        }
+      }
+    },
+    "field.add" : {
+      "comment" : "Add Server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サーバーを追加"
+          }
+        }
+      }
+    },
+    "field.address" : {
+      "comment" : "Address",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アドレス"
+          }
+        }
+      }
+    },
+    "field.address.help" : {
+      "comment" : "The address the Navidrome web interface opens at, for example https://music.example.com or http://192.168.1.10:4533/music",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Navidrome のウェブインターフェースを開くアドレス。例: https://music.example.com、http://192.168.1.10:4533/music"
+          }
+        }
+      }
+    },
+    "field.certificate" : {
+      "comment" : "Certificate",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "証明書"
+          }
+        }
+      }
+    },
+    "field.check" : {
+      "comment" : "Check",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "確認"
+          }
+        }
+      }
+    },
+    "field.deleteAll" : {
+      "comment" : "Delete All",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべて削除"
+          }
+        }
+      }
+    },
+    "field.deleteAll.confirm" : {
+      "comment" : "Delete every downloaded track from this Mac?\nThey will play from the server again, with the network.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ダウンロードしたすべてのトラックをこの Mac から削除しますか?\nネットワークがあれば、再びサーバーから再生されます。"
+          }
+        }
+      }
+    },
+    "field.downloadQuality" : {
+      "comment" : "Download Quality",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ダウンロードの品質"
+          }
+        }
+      }
+    },
+    "field.downloadQuality.help" : {
+      "comment" : "What Download keeps on this Mac. A downloaded track plays from the Mac whatever Quality above says, even with the network gone.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「ダウンロード」がこの Mac に保存する品質です。ダウンロードしたトラックは、上の「品質」に関係なく、ネットワークがなくても Mac から再生されます。"
+          }
+        }
+      }
+    },
+    "field.http" : {
+      "comment" : "Allow unencrypted HTTP",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "暗号化されていない HTTP を許可"
+          }
+        }
+      }
+    },
+    "field.http.help" : {
+      "comment" : "The password still never travels, but the sign-in token and the music go in the clear. Only for a server on your home network.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "パスワードは引き続き送信されませんが、サインイン用トークンと音楽は暗号化されずに送られます。ホームネットワーク内のサーバーにのみ使用してください。"
+          }
+        }
+      }
+    },
+    "field.listens" : {
+      "comment" : "The server sends listens to Last.fm and ListenBrainz itself",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サーバー自身が Last.fm と ListenBrainz に再生履歴を送信"
+          }
+        }
+      }
+    },
+    "field.listens.help" : {
+      "comment" : "Navidrome can pass the listens on itself. Then the RGMP Scrobbler does not send the listens of this server's tracks a second time.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Navidrome は再生履歴を自ら転送できます。その場合、RGMP のスクロブラーはこのサーバーの曲の再生履歴を二重に送信しません。"
+          }
+        }
+      }
+    },
+    "field.name" : {
+      "comment" : "Name",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "名前"
+          }
+        }
+      }
+    },
+    "field.password" : {
+      "comment" : "Password",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "パスワード"
+          }
+        }
+      }
+    },
+    "field.password.help" : {
+      "comment" : "Kept in the macOS Keychain and never sent: each request carries a token made from it. Press Return to save it.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS のキーチェーンに保存され、送信されることはありません。各リクエストにはこれから作ったトークンが付きます。保存するには Return を押してください。"
+          }
+        }
+      }
+    },
+    "field.quality" : {
+      "comment" : "Quality",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "音質"
+          }
+        }
+      }
+    },
+    "field.quality.help" : {
+      "comment" : "Automatic: Data Saver on a network the system calls expensive (sharing from an iPhone) or with Low Data Mode on, No Limit otherwise. Sharing from another phone is an ordinary Wi-Fi to macOS until Low Data Mode is on for it. Data Saver: the server transcodes each track to at most 128 kbit/s, in a codec of its own choice. The cache keeps each quality apart.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自動: システムが高コストと判断するネットワーク (iPhone のインターネット共有) や省データモードではデータ節約、それ以外は制限なし。他の電話からの共有は、そのネットワークで省データモードをオンにするまで macOS には通常の Wi-Fi に見えます。データ節約: サーバーが各曲を最大 128 kbit/s に変換します。コーデックはサーバーが選びます。キャッシュは音質ごとに分けて保存されます。"
+          }
+        }
+      }
+    },
+    "field.remove" : {
+      "comment" : "Remove Server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サーバーを削除"
+          }
+        }
+      }
+    },
+    "field.remove.confirm" : {
+      "comment" : "Remove the server %@?\nThe rows of its tracks stay in the playlists but no longer play.\nThe tracks downloaded from it are deleted from this Mac.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サーバー「%@」を削除しますか?\nその曲の行はプレイリストに残りますが、再生されなくなります。\nこのサーバーからダウンロードしたトラックはこの Mac から削除されます。"
+          }
+        }
+      }
+    },
+    "field.scan" : {
+      "comment" : "Library",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ライブラリ"
+          }
+        }
+      }
+    },
+    "field.scanFull" : {
+      "comment" : "Full Scan",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フルスキャン"
+          }
+        }
+      }
+    },
+    "field.scanFull.confirm" : {
+      "comment" : "A full scan reads every file of the library again, which takes a long time on a large collection.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フルスキャンはライブラリのすべてのファイルを読み直します。大きなコレクションでは時間がかかります。"
+          }
+        }
+      }
+    },
+    "field.scanNow" : {
+      "comment" : "Scan",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スキャン"
+          }
+        }
+      }
+    },
+    "field.servers" : {
+      "comment" : "Servers",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サーバー"
+          }
+        }
+      }
+    },
+    "field.state" : {
+      "comment" : "Status",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "状態"
+          }
+        }
+      }
+    },
+    "field.trust" : {
+      "comment" : "Trust This Certificate",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "この証明書を信頼"
+          }
+        }
+      }
+    },
+    "field.used" : {
+      "comment" : "Downloaded",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ダウンロード済み"
+          }
+        }
+      }
+    },
+    "field.user" : {
+      "comment" : "User",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ユーザー"
+          }
+        }
+      }
+    },
+    "grouping.album" : {
+      "comment" : "Album",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルバム"
+          }
+        }
+      }
+    },
+    "grouping.all" : {
+      "comment" : "No Grouping",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "グループ化なし"
+          }
+        }
+      }
+    },
+    "grouping.artist" : {
+      "comment" : "Artist - Album",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アーティスト - アルバム"
+          }
+        }
+      }
+    },
+    "grouping.folders" : {
+      "comment" : "Folders",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フォルダ"
+          }
+        }
+      }
+    },
+    "grouping.frequent" : {
+      "comment" : "Most Played",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "よく再生"
+          }
+        }
+      }
+    },
+    "grouping.genre" : {
+      "comment" : "Genre - Album",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ジャンル - アルバム"
+          }
+        }
+      }
+    },
+    "grouping.newest" : {
+      "comment" : "Recently Added",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最近追加"
+          }
+        }
+      }
+    },
+    "grouping.offline" : {
+      "comment" : "Offline",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オフライン"
+          }
+        }
+      }
+    },
+    "grouping.playlists" : {
+      "comment" : "Playlists",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プレイリスト"
+          }
+        }
+      }
+    },
+    "grouping.radio" : {
+      "comment" : "Radio",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ラジオ"
+          }
+        }
+      }
+    },
+    "grouping.random" : {
+      "comment" : "Random",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ランダム"
+          }
+        }
+      }
+    },
+    "grouping.recent" : {
+      "comment" : "Recently Played",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最近再生"
+          }
+        }
+      }
+    },
+    "grouping.shares" : {
+      "comment" : "Links",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リンク"
+          }
+        }
+      }
+    },
+    "grouping.starred" : {
+      "comment" : "Favourites",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "お気に入り"
+          }
+        }
+      }
+    },
+    "held.foreign" : {
+      "comment" : "Rows not of “%@” do not go into this playlist: it holds that server's tracks alone.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「%@」以外の行はこのプレイリストに入りません。このサーバーのトラックだけが入ります。"
+          }
+        }
+      }
+    },
+    "held.refused" : {
+      "comment" : "The server did not take the change: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サーバーは変更を受け付けませんでした: %@"
+          }
+        }
+      }
+    },
+    "list.choose" : {
+      "comment" : "Show",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "表示"
+          }
+        }
+      }
+    },
+    "lock.readonly" : {
+      "comment" : "A read-only playlist",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "読み取り専用のプレイリストです"
+          }
+        }
+      }
+    },
+    "lock.server" : {
+      "comment" : "The playlist does not change without its server. %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サーバーがないとプレイリストは変更できません。%@"
+          }
+        }
+      }
+    },
+    "lock.smart" : {
+      "comment" : "A smart playlist of the server: its rules choose its tracks",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サーバーのスマートプレイリストです。トラックはルールで選ばれます"
+          }
+        }
+      }
+    },
+    "lock.theirs" : {
+      "comment" : "A playlist of the user “%@”, read only",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ユーザー「%@」のプレイリストです (読み取り専用)"
+          }
+        }
+      }
+    },
+    "lock.unavailable" : {
+      "comment" : "The playlist is not available to the user “%@”",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このプレイリストはユーザー「%@」には利用できません"
+          }
+        }
+      }
+    },
+    "menu.cancelDownload" : {
+      "comment" : "Cancel Download",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ダウンロードをキャンセル"
+          }
+        }
+      }
+    },
+    "menu.deleteDownload" : {
+      "comment" : "Delete Download",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ダウンロードを削除"
+          }
+        }
+      }
+    },
+    "menu.download" : {
+      "comment" : "Download",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ダウンロード"
+          }
+        }
+      }
+    },
+    "menu.favourite.album" : {
+      "comment" : "Add Album to Favourites",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルバムをお気に入りに追加"
+          }
+        }
+      }
+    },
+    "menu.favourite.artist" : {
+      "comment" : "Add Artist to Favourites",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アーティストをお気に入りに追加"
+          }
+        }
+      }
+    },
+    "menu.favourite.track" : {
+      "comment" : "Add to Favourites",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "お気に入りに追加"
+          }
+        }
+      }
+    },
+    "menu.playlist.delete" : {
+      "comment" : "Delete from the Server…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サーバーから削除…"
+          }
+        }
+      }
+    },
+    "menu.playlist.describe" : {
+      "comment" : "Description…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "説明…"
+          }
+        }
+      }
+    },
+    "menu.playlist.new" : {
+      "comment" : "New Playlist on the Server…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サーバーに新規プレイリスト…"
+          }
+        }
+      }
+    },
+    "menu.playlist.open" : {
+      "comment" : "Open in a Tab",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "タブで開く"
+          }
+        }
+      }
+    },
+    "menu.playlist.refresh" : {
+      "comment" : "Reload from the Server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サーバーから再読み込み"
+          }
+        }
+      }
+    },
+    "menu.playlist.rename" : {
+      "comment" : "Rename on the Server…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サーバー上で名称変更…"
+          }
+        }
+      }
+    },
+    "menu.playlist.save" : {
+      "comment" : "Save to the Server…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サーバーに保存…"
+          }
+        }
+      }
+    },
+    "menu.retryDownload" : {
+      "comment" : "Retry Download",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ダウンロードを再試行"
+          }
+        }
+      }
+    },
+    "menu.share" : {
+      "comment" : "Share",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "共有"
+          }
+        }
+      }
+    },
+    "menu.share.copy" : {
+      "comment" : "Copy Link",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リンクをコピー"
+          }
+        }
+      }
+    },
+    "menu.share.life" : {
+      "comment" : "Validity…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "有効期限…"
+          }
+        }
+      }
+    },
+    "menu.startSync" : {
+      "comment" : "Keep Up to Date with the Server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サーバーに合わせて更新"
+          }
+        }
+      }
+    },
+    "menu.station.edit" : {
+      "comment" : "Edit Station…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "局を編集…"
+          }
+        }
+      }
+    },
+    "menu.station.new" : {
+      "comment" : "New Station on the Server…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サーバーに新しい局を追加…"
+          }
+        }
+      }
+    },
+    "menu.stopSync" : {
+      "comment" : "Stop Updating",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "更新を停止"
+          }
+        }
+      }
+    },
+    "menu.unfavourite.album" : {
+      "comment" : "Remove Album from Favourites",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルバムをお気に入りから削除"
+          }
+        }
+      }
+    },
+    "menu.unfavourite.artist" : {
+      "comment" : "Remove Artist from Favourites",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アーティストをお気に入りから削除"
+          }
+        }
+      }
+    },
+    "menu.unfavourite.track" : {
+      "comment" : "Remove from Favourites",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "お気に入りから削除"
+          }
+        }
+      }
+    },
+    "offline.albums" : {
+      "comment" : "Albums",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルバム"
+          }
+        }
+      }
+    },
+    "offline.count" : {
+      "comment" : "%1$d of %2$d",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%2$d 曲中 %1$d"
+          }
+        }
+      }
+    },
+    "offline.error.disk" : {
+      "comment" : "Not enough space on the disk",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ディスクの空き容量が足りません"
+          }
+        }
+      }
+    },
+    "offline.error.incomplete" : {
+      "comment" : "The file did not arrive whole",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ファイルが完全に届きませんでした"
+          }
+        }
+      }
+    },
+    "offline.error.notAllowed" : {
+      "comment" : "The server does not allow downloads",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サーバーがダウンロードを許可していません"
+          }
+        }
+      }
+    },
+    "offline.error.notFound" : {
+      "comment" : "The server no longer has it",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サーバーにもうありません"
+          }
+        }
+      }
+    },
+    "offline.error.other" : {
+      "comment" : "Could not be downloaded: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ダウンロードできませんでした: %@"
+          }
+        }
+      }
+    },
+    "offline.gb" : {
+      "comment" : "%@ GB",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ GB"
+          }
+        }
+      }
+    },
+    "offline.mb" : {
+      "comment" : "%@ MB",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ MB"
+          }
+        }
+      }
+    },
+    "offline.none" : {
+      "comment" : "Nothing yet",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "まだありません"
+          }
+        }
+      }
+    },
+    "offline.pending" : {
+      "comment" : "Waiting for the server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サーバーを待っています"
+          }
+        }
+      }
+    },
+    "offline.playlists" : {
+      "comment" : "Playlists",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プレイリスト"
+          }
+        }
+      }
+    },
+    "offline.tracks" : {
+      "comment" : "Single Tracks",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "個別のトラック"
+          }
+        }
+      }
+    },
+    "page.title" : {
+      "comment" : "Navidrome",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Navidrome"
+          }
+        }
+      }
+    },
+    "playlist.newName" : {
+      "comment" : "New Playlist",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新規プレイリスト"
+          }
+        }
+      }
+    },
+    "row.noAnswer" : {
+      "comment" : "it did not answer for a minute",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 分間応答がありませんでした"
+          }
+        }
+      }
+    },
+    "row.noServer" : {
+      "comment" : "This track's server was removed from the plugin's settings",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "この曲のサーバーはプラグインの設定から削除されました"
+          }
+        }
+      }
+    },
+    "row.waitingBroken" : {
+      "comment" : "No connection to the server, waiting",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サーバーに接続できません。待機中"
+          }
+        }
+      }
+    },
+    "row.waitingSlow" : {
+      "comment" : "The server is sending slowly, waiting",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サーバーの送信が遅いため待機中"
+          }
+        }
+      }
+    },
+    "save.mixed" : {
+      "comment" : "The tab holds files from the disk or tracks of another server, and a server keeps only its own tracks.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "タブにはディスクのファイルや別のサーバーのトラックが含まれていますが、サーバーに保存できるのはそのサーバーのトラックだけです。"
+          }
+        }
+      }
+    },
+    "save.mixed.title" : {
+      "comment" : "The playlist was not saved to the server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プレイリストはサーバーに保存されませんでした"
+          }
+        }
+      }
+    },
+    "save.title" : {
+      "comment" : "Save the playlist to “%@”",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プレイリストを「%@」に保存"
+          }
+        }
+      }
+    },
+    "scan.done" : {
+      "comment" : "Scanned %1$@, songs: %2$d",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ にスキャン、曲数: %2$d"
+          }
+        }
+      }
+    },
+    "scan.never" : {
+      "comment" : "Not scanned yet",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未スキャン"
+          }
+        }
+      }
+    },
+    "scan.running" : {
+      "comment" : "Scanning…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スキャン中…"
+          }
+        }
+      }
+    },
+    "scan.running.count" : {
+      "comment" : "Scanning… songs: %d",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スキャン中… 曲数: %d"
+          }
+        }
+      }
+    },
+    "scan.unknown" : {
+      "comment" : "Unknown",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不明"
+          }
+        }
+      }
+    },
+    "search.albums" : {
+      "comment" : "Albums",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルバム"
+          }
+        }
+      }
+    },
+    "search.artists" : {
+      "comment" : "Artists",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アーティスト"
+          }
+        }
+      }
+    },
+    "section.downloads" : {
+      "comment" : "Downloads",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ダウンロード"
+          }
+        }
+      }
+    },
+    "section.quality" : {
+      "comment" : "Quality",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "音質"
+          }
+        }
+      }
+    },
+    "section.server" : {
+      "comment" : "Server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サーバー"
+          }
+        }
+      }
+    },
+    "section.servers" : {
+      "comment" : "Servers",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サーバー"
+          }
+        }
+      }
+    },
+    "server.untitled" : {
+      "comment" : "New Server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新しいサーバー"
+          }
+        }
+      }
+    },
+    "share.copied" : {
+      "comment" : "Link copied",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リンクをコピーしました"
+          }
+        }
+      }
+    },
+    "share.delete.message" : {
+      "comment" : "Whoever has it can no longer open it. The tracks themselves stay on the server.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "受け取った人は開けなくなります。トラック自体はサーバーに残ります。"
+          }
+        }
+      }
+    },
+    "share.delete.title" : {
+      "comment" : "Delete the link “%@”?",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リンク「%@」を削除しますか?"
+          }
+        }
+      }
+    },
+    "share.describe.title" : {
+      "comment" : "Description of the link “%@”",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リンク「%@」の説明"
+          }
+        }
+      }
+    },
+    "share.failed" : {
+      "comment" : "Could not create the link",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リンクを作成できませんでした"
+          }
+        }
+      }
+    },
+    "share.life.message" : {
+      "comment" : "Now: until %@. The new term starts today.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "現在: %@ まで。新しい期間は今日から数えます。"
+          }
+        }
+      }
+    },
+    "share.life.month" : {
+      "comment" : "A Month",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1か月"
+          }
+        }
+      }
+    },
+    "share.life.title" : {
+      "comment" : "How long should the link “%@” work?",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リンク「%@」の有効期間は?"
+          }
+        }
+      }
+    },
+    "share.life.week" : {
+      "comment" : "A Week",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1週間"
+          }
+        }
+      }
+    },
+    "share.life.year" : {
+      "comment" : "A Year",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1年"
+          }
+        }
+      }
+    },
+    "share.node" : {
+      "comment" : "%1$@, until %2$@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@、%2$@ まで"
+          }
+        }
+      }
+    },
+    "share.node.expired" : {
+      "comment" : "%@, expired",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@、期限切れ"
+          }
+        }
+      }
+    },
+    "share.off" : {
+      "comment" : "Sharing is switched off on this server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このサーバーでは共有がオフになっています"
+          }
+        }
+      }
+    },
+    "share.until" : {
+      "comment" : "Valid until %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ まで有効"
+          }
+        }
+      }
+    },
+    "starred.albums" : {
+      "comment" : "Albums",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルバム"
+          }
+        }
+      }
+    },
+    "starred.artists" : {
+      "comment" : "Artists",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アーティスト"
+          }
+        }
+      }
+    },
+    "starred.songs" : {
+      "comment" : "Tracks",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "トラック"
+          }
+        }
+      }
+    },
+    "state.checking" : {
+      "comment" : "Checking…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "確認中…"
+          }
+        }
+      }
+    },
+    "state.ok" : {
+      "comment" : "Connected: Navidrome %@, %d OpenSubsonic extensions",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "接続済み: Navidrome %@、OpenSubsonic 拡張 %d 個"
+          }
+        }
+      }
+    },
+    "state.unchecked" : {
+      "comment" : "Not checked",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未確認"
+          }
+        }
+      }
+    },
+    "station.delete.message" : {
+      "comment" : "It goes for every user of the server, and its rows in playlists stop playing.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サーバーのすべてのユーザーから消え、プレイリストの行も再生されなくなります。"
+          }
+        }
+      }
+    },
+    "station.delete.title" : {
+      "comment" : "Delete the station “%@” from “%@”?",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "局「%@」を「%@」から削除しますか?"
+          }
+        }
+      }
+    },
+    "station.edit.title" : {
+      "comment" : "Station “%@”",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "局「%@」"
+          }
+        }
+      }
+    },
+    "station.failed" : {
+      "comment" : "Could not change the station",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "局を変更できませんでした"
+          }
+        }
+      }
+    },
+    "station.field.address" : {
+      "comment" : "Stream Address",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ストリームのアドレス"
+          }
+        }
+      }
+    },
+    "station.field.homepage" : {
+      "comment" : "Website",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウェブサイト"
+          }
+        }
+      }
+    },
+    "station.field.name" : {
+      "comment" : "Name",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "名前"
+          }
+        }
+      }
+    },
+    "station.gone" : {
+      "comment" : "This station is no longer on the server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "この局はサーバーにもうありません"
+          }
+        }
+      }
+    },
+    "station.invalid.address" : {
+      "comment" : "The stream address has to start with http:// or https://",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ストリームのアドレスは http:// または https:// で始めてください"
+          }
+        }
+      }
+    },
+    "station.invalid.homepage" : {
+      "comment" : "The website address has to start with http:// or https://",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウェブサイトのアドレスは http:// または https:// で始めてください"
+          }
+        }
+      }
+    },
+    "station.invalid.name" : {
+      "comment" : "Give the station a name",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "局の名前を入力してください"
+          }
+        }
+      }
+    },
+    "station.new.title" : {
+      "comment" : "New station on “%@”",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「%@」の新しい局"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

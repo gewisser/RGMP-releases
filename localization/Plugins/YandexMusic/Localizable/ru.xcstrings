@@ -1,0 +1,330 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "account.checkFailed" : {
+      "comment" : "Could not check the sign-in",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось проверить вход"
+          }
+        }
+      }
+    },
+    "account.codeExpired" : {
+      "comment" : "The code expired - press Sign In again",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Код истёк - нажмите «Войти» ещё раз"
+          }
+        }
+      }
+    },
+    "account.enterCode" : {
+      "comment" : "Enter the code %1$@ at %2$@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Введите код %1$@ на %2$@"
+          }
+        }
+      }
+    },
+    "account.noAnswer" : {
+      "comment" : "Yandex is not answering.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Яндекс не отвечает."
+          }
+        }
+      }
+    },
+    "account.noCode" : {
+      "comment" : "Could not get a code.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось получить код."
+          }
+        }
+      }
+    },
+    "account.refused" : {
+      "comment" : "Could not sign in: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось войти: %@"
+          }
+        }
+      }
+    },
+    "account.serviceDown" : {
+      "comment" : "Yandex is not working right now: %@.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Яндекс сейчас не работает: %@."
+          }
+        }
+      }
+    },
+    "account.signInFirst" : {
+      "comment" : "Sign in to Yandex Music first",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сначала войдите в Яндекс Музыку"
+          }
+        }
+      }
+    },
+    "account.signedIn.noPlus" : {
+      "comment" : "Signed in: %@, without Plus",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вход выполнен: %@, без Плюса"
+          }
+        }
+      }
+    },
+    "account.signedIn.plus" : {
+      "comment" : "Signed in: %@, with Plus",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вход выполнен: %@, с Плюсом"
+          }
+        }
+      }
+    },
+    "account.signedOut" : {
+      "comment" : "Not signed in",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вход не выполнен"
+          }
+        }
+      }
+    },
+    "account.stillWaiting" : {
+      "comment" : "Waiting - the code is still valid.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ждём, код действует."
+          }
+        }
+      }
+    },
+    "choice.economy" : {
+      "comment" : "Data saver",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Экономное"
+          }
+        }
+      }
+    },
+    "choice.high" : {
+      "comment" : "High",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Высокое"
+          }
+        }
+      }
+    },
+    "choice.lossless" : {
+      "comment" : "Lossless",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Без потерь"
+          }
+        }
+      }
+    },
+    "field.account" : {
+      "comment" : "Account",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Аккаунт"
+          }
+        }
+      }
+    },
+    "field.code" : {
+      "comment" : "Code",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Код"
+          }
+        }
+      }
+    },
+    "field.now" : {
+      "comment" : "Now",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сейчас"
+          }
+        }
+      }
+    },
+    "field.quality" : {
+      "comment" : "Quality",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Качество"
+          }
+        }
+      }
+    },
+    "field.quality.help" : {
+      "comment" : "Lossless - FLAC when the track has it, otherwise AAC 256 kbps. FLAC takes about 30 MB a track, five times as much as AAC. High - AAC 256 kbps. Data saver - AAC 64 kbps. A track downloaded in another quality is downloaded again.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Без потерь - FLAC, если он есть у трека, иначе AAC 256 кбит/с. FLAC весит около 30 МБ на трек, в пять раз больше AAC. Высокое - AAC 256 кбит/с. Экономное - AAC 64 кбит/с. Трек, скачанный в другом качестве, скачается заново."
+          }
+        }
+      }
+    },
+    "field.signIn" : {
+      "comment" : "Sign In",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Войти"
+          }
+        }
+      }
+    },
+    "field.signOut" : {
+      "comment" : "Sign Out",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выйти"
+          }
+        }
+      }
+    },
+    "menu.import" : {
+      "comment" : "Import from Yandex Music",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Импорт из Яндекс Музыки"
+          }
+        }
+      }
+    },
+    "menu.openInBrowser" : {
+      "comment" : "Open in Browser",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть в браузере"
+          }
+        }
+      }
+    },
+    "page.title" : {
+      "comment" : "Yandex Music",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Яндекс Музыка"
+          }
+        }
+      }
+    },
+    "playlist.liked" : {
+      "comment" : "Liked",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Мне нравится"
+          }
+        }
+      }
+    },
+    "quality.mp3Only" : {
+      "comment" : "MP3: Yandex changed its web player, waiting for a plugin update",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MP3: Яндекс изменил веб-плеер, ждём обновления плагина"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

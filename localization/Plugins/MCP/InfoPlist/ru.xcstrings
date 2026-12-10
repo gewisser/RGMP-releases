@@ -1,0 +1,30 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "CFBundleName" : {
+      "comment" : "MCP Server",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MCP-сервер"
+          }
+        }
+      }
+    },
+    "RGMPPluginDescription" : {
+      "comment" : "Lets AI assistants control the player",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Управление плеером из AI-ассистентов"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

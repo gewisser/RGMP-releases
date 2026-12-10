@@ -1,0 +1,30 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "CFBundleName" : {
+      "comment" : "Yandex Music",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yandex Music"
+          }
+        }
+      }
+    },
+    "RGMPPluginDescription" : {
+      "comment" : "Yandex Music tracks, albums and playlists - by link or imported from your account",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Titres, albums et playlists de Yandex Music - par lien ou importés depuis votre compte"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
