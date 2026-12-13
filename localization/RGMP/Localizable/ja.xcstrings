@@ -1015,6 +1015,18 @@
         }
       }
     },
+    "headphones.pluginBusy" : {
+      "comment" : "The plugin cannot play two tracks at once",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このプラグインは2曲を同時に再生できません"
+          }
+        }
+      }
+    },
     "library.column.added" : {
       "comment" : "Added",
       "extractionState" : "manual",
@@ -2191,6 +2203,18 @@
         }
       }
     },
+    "link.report.openPage" : {
+      "comment" : "Open Plugin Page",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プラグインのページを開く"
+          }
+        }
+      }
+    },
     "link.report.title" : {
       "comment" : "Link not added",
       "extractionState" : "manual",
@@ -2995,6 +3019,18 @@
         }
       }
     },
+    "menu.track.sendToSearching" : {
+      "comment" : "Searching for Applications…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリケーションを検索中…"
+          }
+        }
+      }
+    },
     "menu.track.toNewPlaylist" : {
       "comment" : "To a New Playlist",
       "extractionState" : "manual",
@@ -3075,6 +3111,30 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "慣性"
+          }
+        }
+      }
+    },
+    "option.djOverlap.eight" : {
+      "comment" : "8 bars",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "8小節"
+          }
+        }
+      }
+    },
+    "option.djOverlap.sixteen" : {
+      "comment" : "16 bars",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "16小節"
           }
         }
       }
@@ -3403,6 +3463,18 @@
         }
       }
     },
+    "player.djSync" : {
+      "comment" : "DJ SYNC",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "DJ SYNC"
+          }
+        }
+      }
+    },
     "player.equalizer" : {
       "comment" : "Equalizer",
       "extractionState" : "manual",
@@ -3639,6 +3711,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "「%@」の変更を保存できませんでした"
+          }
+        }
+      }
+    },
+    "playlist.imageTrack" : {
+      "comment" : "Track %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "トラック %@"
           }
         }
       }
@@ -4935,6 +5019,54 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "特性"
+          }
+        }
+      }
+    },
+    "settings.crossfade.dj" : {
+      "comment" : "DJ mix",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "DJミックス"
+          }
+        }
+      }
+    },
+    "settings.crossfade.djOverlap" : {
+      "comment" : "Overlap",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重ねる長さ"
+          }
+        }
+      }
+    },
+    "settings.crossfade.djSync" : {
+      "comment" : "Tempo sync limit",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "テンポ同期の上限"
+          }
+        }
+      }
+    },
+    "settings.crossfade.djTail" : {
+      "comment" : "Outgoing track's level",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "前の曲の音量"
           }
         }
       }
@@ -10695,6 +10827,54 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "画像を別名で保存…"
+          }
+        }
+      }
+    },
+    "tagEditor.cue.note" : {
+      "comment" : "Kept in the CUE sheet. The album, album artist, genre, year, comment and disc are shared by every track of the sheet.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "これらの項目はCUEシートに保存されます。アルバム、アルバムアーティスト、ジャンル、年、コメント、ディスクはシートのすべてのトラックに共通です。"
+          }
+        }
+      }
+    },
+    "tagEditor.cue.sheet" : {
+      "comment" : "CUE sheet",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CUEシート"
+          }
+        }
+      }
+    },
+    "tagEditor.cue.sheetEmbedded" : {
+      "comment" : "in the image’s tags",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "イメージのタグ内"
+          }
+        }
+      }
+    },
+    "tagEditor.cue.start" : {
+      "comment" : "Starts in image",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "イメージ内の開始位置"
           }
         }
       }

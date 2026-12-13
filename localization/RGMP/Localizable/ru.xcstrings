@@ -1033,6 +1033,18 @@
         }
       }
     },
+    "headphones.pluginBusy" : {
+      "comment" : "The plugin cannot play two tracks at once",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Плагин не может играть два трека сразу"
+          }
+        }
+      }
+    },
     "library.column.added" : {
       "comment" : "Added",
       "extractionState" : "manual",
@@ -2209,6 +2221,18 @@
         }
       }
     },
+    "link.report.openPage" : {
+      "comment" : "Open Plugin Page",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть страницу плагина"
+          }
+        }
+      }
+    },
     "link.report.title" : {
       "comment" : "Link not added",
       "extractionState" : "manual",
@@ -3013,6 +3037,18 @@
         }
       }
     },
+    "menu.track.sendToSearching" : {
+      "comment" : "Searching for Applications…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Поиск программ…"
+          }
+        }
+      }
+    },
     "menu.track.toNewPlaylist" : {
       "comment" : "To a New Playlist",
       "extractionState" : "manual",
@@ -3093,6 +3129,30 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Инерция диска"
+          }
+        }
+      }
+    },
+    "option.djOverlap.eight" : {
+      "comment" : "8 bars",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "8 тактов"
+          }
+        }
+      }
+    },
+    "option.djOverlap.sixteen" : {
+      "comment" : "16 bars",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "16 тактов"
           }
         }
       }
@@ -3421,6 +3481,18 @@
         }
       }
     },
+    "player.djSync" : {
+      "comment" : "DJ SYNC",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "DJ SYNC"
+          }
+        }
+      }
+    },
     "player.equalizer" : {
       "comment" : "Equalizer",
       "extractionState" : "manual",
@@ -3657,6 +3729,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Изменение плейлиста «%@» не сохранено"
+          }
+        }
+      }
+    },
+    "playlist.imageTrack" : {
+      "comment" : "Track %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Трек %@"
           }
         }
       }
@@ -5025,6 +5109,54 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Характер"
+          }
+        }
+      }
+    },
+    "settings.crossfade.dj" : {
+      "comment" : "DJ mix",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "DJ-сведение"
+          }
+        }
+      }
+    },
+    "settings.crossfade.djOverlap" : {
+      "comment" : "Overlap",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Наложение"
+          }
+        }
+      }
+    },
+    "settings.crossfade.djSync" : {
+      "comment" : "Tempo sync limit",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Порог синхронизации темпа"
+          }
+        }
+      }
+    },
+    "settings.crossfade.djTail" : {
+      "comment" : "Outgoing track's level",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Громкость уходящего трека"
           }
         }
       }
@@ -10785,6 +10917,54 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Сохранить изображение как…"
+          }
+        }
+      }
+    },
+    "tagEditor.cue.note" : {
+      "comment" : "Kept in the CUE sheet. The album, album artist, genre, year, comment and disc are shared by every track of the sheet.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Поля хранятся в листе CUE. Альбом, исполнитель альбома, жанр, год, комментарий и диск общие для всех треков листа."
+          }
+        }
+      }
+    },
+    "tagEditor.cue.sheet" : {
+      "comment" : "CUE sheet",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Лист CUE"
+          }
+        }
+      }
+    },
+    "tagEditor.cue.sheetEmbedded" : {
+      "comment" : "in the image’s tags",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "в тегах образа"
+          }
+        }
+      }
+    },
+    "tagEditor.cue.start" : {
+      "comment" : "Starts in image",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Начало в образе"
           }
         }
       }

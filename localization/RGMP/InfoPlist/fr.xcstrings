@@ -1,0 +1,18 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "NSAudioCaptureUsageDescription" : {
+      "comment" : "RGMP records system audio for plugins that play music from other apps. The audio is not sent anywhere.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RGMP enregistre le son du système pour les plug-ins qui lisent de la musique d'autres apps. Le son n'est envoyé nulle part."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.1"
+}

@@ -1021,6 +1021,18 @@
         }
       }
     },
+    "headphones.pluginBusy" : {
+      "comment" : "The plugin cannot play two tracks at once",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le plug-in ne peut pas lire deux morceaux à la fois"
+          }
+        }
+      }
+    },
     "library.column.added" : {
       "comment" : "Added",
       "extractionState" : "manual",
@@ -2197,6 +2209,18 @@
         }
       }
     },
+    "link.report.openPage" : {
+      "comment" : "Open Plugin Page",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir la page du plug-in"
+          }
+        }
+      }
+    },
     "link.report.title" : {
       "comment" : "Link not added",
       "extractionState" : "manual",
@@ -3001,6 +3025,18 @@
         }
       }
     },
+    "menu.track.sendToSearching" : {
+      "comment" : "Searching for Applications…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recherche des applications…"
+          }
+        }
+      }
+    },
     "menu.track.toNewPlaylist" : {
       "comment" : "To a New Playlist",
       "extractionState" : "manual",
@@ -3081,6 +3117,30 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Inertie"
+          }
+        }
+      }
+    },
+    "option.djOverlap.eight" : {
+      "comment" : "8 bars",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "8 mesures"
+          }
+        }
+      }
+    },
+    "option.djOverlap.sixteen" : {
+      "comment" : "16 bars",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "16 mesures"
           }
         }
       }
@@ -3409,6 +3469,18 @@
         }
       }
     },
+    "player.djSync" : {
+      "comment" : "DJ SYNC",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "DJ SYNC"
+          }
+        }
+      }
+    },
     "player.equalizer" : {
       "comment" : "Equalizer",
       "extractionState" : "manual",
@@ -3645,6 +3717,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "La modification de « %@ » n’a pas été enregistrée"
+          }
+        }
+      }
+    },
+    "playlist.imageTrack" : {
+      "comment" : "Track %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Piste %@"
           }
         }
       }
@@ -4965,6 +5049,54 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Caractère"
+          }
+        }
+      }
+    },
+    "settings.crossfade.dj" : {
+      "comment" : "DJ mix",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mix DJ"
+          }
+        }
+      }
+    },
+    "settings.crossfade.djOverlap" : {
+      "comment" : "Overlap",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chevauchement"
+          }
+        }
+      }
+    },
+    "settings.crossfade.djSync" : {
+      "comment" : "Tempo sync limit",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Limite de synchronisation du tempo"
+          }
+        }
+      }
+    },
+    "settings.crossfade.djTail" : {
+      "comment" : "Outgoing track's level",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niveau du morceau sortant"
           }
         }
       }
@@ -10725,6 +10857,54 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Enregistrer l’image sous…"
+          }
+        }
+      }
+    },
+    "tagEditor.cue.note" : {
+      "comment" : "Kept in the CUE sheet. The album, album artist, genre, year, comment and disc are shared by every track of the sheet.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enregistrés dans la feuille CUE. L’album, l’artiste de l’album, le genre, l’année, le commentaire et le disque sont communs à toutes les pistes de la feuille."
+          }
+        }
+      }
+    },
+    "tagEditor.cue.sheet" : {
+      "comment" : "CUE sheet",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Feuille CUE"
+          }
+        }
+      }
+    },
+    "tagEditor.cue.sheetEmbedded" : {
+      "comment" : "in the image’s tags",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "dans les tags de l’image"
+          }
+        }
+      }
+    },
+    "tagEditor.cue.start" : {
+      "comment" : "Starts in image",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Début dans l’image"
           }
         }
       }

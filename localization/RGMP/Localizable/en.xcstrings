@@ -937,6 +937,17 @@
         }
       }
     },
+    "headphones.pluginBusy" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The plugin cannot play two tracks at once"
+          }
+        }
+      }
+    },
     "library.column.added" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -2015,6 +2026,17 @@
         }
       }
     },
+    "link.report.openPage" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open Plugin Page"
+          }
+        }
+      }
+    },
     "link.report.title" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -2752,6 +2774,17 @@
         }
       }
     },
+    "menu.track.sendToSearching" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Searching for Applications…"
+          }
+        }
+      }
+    },
     "menu.track.toNewPlaylist" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -2825,6 +2858,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Inertia"
+          }
+        }
+      }
+    },
+    "option.djOverlap.eight" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "8 bars"
+          }
+        }
+      }
+    },
+    "option.djOverlap.sixteen" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "16 bars"
           }
         }
       }
@@ -3126,6 +3181,17 @@
         }
       }
     },
+    "player.djSync" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "DJ SYNC"
+          }
+        }
+      }
+    },
     "player.equalizer" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -3342,6 +3408,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "The change to “%@” was not saved"
+          }
+        }
+      }
+    },
+    "playlist.imageTrack" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Track %@"
           }
         }
       }
@@ -4556,6 +4633,50 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Character"
+          }
+        }
+      }
+    },
+    "settings.crossfade.dj" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "DJ mix"
+          }
+        }
+      }
+    },
+    "settings.crossfade.djOverlap" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Overlap"
+          }
+        }
+      }
+    },
+    "settings.crossfade.djSync" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tempo sync limit"
+          }
+        }
+      }
+    },
+    "settings.crossfade.djTail" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Outgoing track's level"
           }
         }
       }
@@ -9836,6 +9957,50 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Save Image As…"
+          }
+        }
+      }
+    },
+    "tagEditor.cue.note" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kept in the CUE sheet. The album, album artist, genre, year, comment and disc are shared by every track of the sheet."
+          }
+        }
+      }
+    },
+    "tagEditor.cue.sheet" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CUE sheet"
+          }
+        }
+      }
+    },
+    "tagEditor.cue.sheetEmbedded" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "in the image’s tags"
+          }
+        }
+      }
+    },
+    "tagEditor.cue.start" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Starts in image"
           }
         }
       }
