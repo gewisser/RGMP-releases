@@ -3043,6 +3043,30 @@
         }
       }
     },
+    "option.airPlayLost.pause" : {
+      "comment" : "Pause",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一時停止"
+          }
+        }
+      }
+    },
+    "option.airPlayLost.playOn" : {
+      "comment" : "Play on the output device",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "出力デバイスで再生"
+          }
+        }
+      }
+    },
     "option.autoTransition.blend" : {
       "comment" : "Blend the previous file with the next",
       "extractionState" : "manual",
@@ -3463,14 +3487,26 @@
         }
       }
     },
-    "player.djSync" : {
-      "comment" : "DJ SYNC",
+    "player.airplay" : {
+      "comment" : "AirPlay",
       "extractionState" : "manual",
       "localizations" : {
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "DJ SYNC"
+            "value" : "AirPlay"
+          }
+        }
+      }
+    },
+    "player.airplayNoReceiver" : {
+      "comment" : "AirPlay - no receiver selected",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AirPlay - レシーバーが選択されていません"
           }
         }
       }
@@ -4611,6 +4647,30 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ファイルの追加"
+          }
+        }
+      }
+    },
+    "settings.airPlay.lost" : {
+      "comment" : "If the AirPlay receiver is lost",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AirPlay レシーバーが見つからなくなったとき"
+          }
+        }
+      }
+    },
+    "settings.airPlay.lostNote" : {
+      "comment" : "macOS does not report a lost receiver at once: if its power or network goes, the player learns of it a minute or two later and stays silent all that time; if the receiver refuses right after it is chosen, a few seconds later. AirPlay then turns off, and the player pauses the track or plays on through the device chosen under “Output”.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS はレシーバーが見つからなくなったことをすぐには知らせません。電源やネットワークが切れた場合、プレーヤーがそれを知るのは 1〜2 分後で、その間は音が出ません。選択した直後にレシーバーが拒否した場合は数秒後です。そのあと AirPlay はオフになり、プレーヤーは曲を一時停止するか、「出力」で選んだデバイスで再生を続けます。"
           }
         }
       }
@@ -6931,6 +6991,42 @@
         }
       }
     },
+    "settings.output.exclusive" : {
+      "comment" : "Exclusive mode",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "排他モード"
+          }
+        }
+      }
+    },
+    "settings.output.exclusiveBusy" : {
+      "comment" : "The device is held by another program, so the sound plays without exclusive mode",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "デバイスが別のプログラムに使用されているため、排他モードなしで再生しています"
+          }
+        }
+      }
+    },
+    "settings.output.exclusiveNote" : {
+      "comment" : "The player takes the chosen device for itself: programs playing through it when the mode is turned on, when the player starts or when the device is chosen fall silent while the mode is on. Sounds that start later are still mixed with the player's by macOS. Works with a chosen device only, not with “System Default”. The mode does not change the device's sample rate - “Sample rate” sets it.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プレーヤーが選択したデバイスを専有します。モードをオンにしたとき、プレーヤーの起動時、またはデバイスを選択したときにそのデバイスで再生しているプログラムは、モードがオンの間は音が出なくなります。その後に始まった音は、macOS がプレーヤーの音と混ぜて再生します。選択したデバイスでのみ機能し、「システム標準」では使えません。このモードはデバイスのサンプリング周波数を変更しません。設定は「サンプリング周波数」で行います。"
+          }
+        }
+      }
+    },
     "settings.output.logarithmicVolume" : {
       "comment" : "Logarithmic volume control",
       "extractionState" : "manual",
@@ -7880,13 +7976,13 @@
       }
     },
     "settings.privacy.sendsList" : {
-      "comment" : "The player version and the macOS version.\nWhich features are switched on and which were used, what format the files were in, and why playback stopped.\nWhich plugins and effects are installed and switched on, with their names and makers, which plugin a track played through, and which ones failed to start.\nThe kind of output device (built-in speakers, USB, Bluetooth, AirPlay and the like) and the sample rate it runs at - without its name.\nDurations and counts as ranges, not as exact numbers.\nA random installation identifier: it counts how many copies are running and cannot be traced back to a person.\nWhen the player crashes or freezes: the call stack, the sequence of actions that led up to it, what the player was doing at that moment, and the names of the plugins that were running.\nHow long the launch took.\nThe path the player itself is installed at, with your account name taken out of it.",
+      "comment" : "The player version and the macOS version.\nWhich features are switched on and which were used, what format the files were in, and why playback stopped.\nWhich plugins and effects are installed and switched on, with their names and makers, which plugin a track played through, and which ones failed to start.\nThe kind of output device (built-in speakers, USB, Bluetooth, AirPlay and the like) and the sample rate it runs at - without its name.\nDurations and counts as ranges, not as exact numbers.\nA random installation identifier: it counts how many copies are running and cannot be traced back to a person.\nWhen the player crashes or freezes: the call stack, the sequence of actions that led up to it, what the player was doing at that moment, and the names of the plugins that were running.\nWhen the player crashes in code that belongs to no library: the size and kind of that memory, the file it came from, and the file names of the other libraries in the player that are neither Apple's, nor the player's own, nor plugins - without their folders.\nHow long the launch took.\nThe path the player itself is installed at, with your account name taken out of it.",
       "extractionState" : "manual",
       "localizations" : {
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "プレーヤーのバージョンと macOS のバージョン。\nどの機能が有効になっていて、どの機能が使われたか、ファイルの形式、再生が止まった理由。\nインストールされ有効になっているプラグインとエフェクト（名前と製造元を含む）、曲の再生に使われたプラグイン、および起動しなかったプラグイン。\n出力デバイスの種類（内蔵スピーカー、USB、Bluetooth、AirPlay など）と、動作しているサンプリングレート。デバイス名は含みません。\n長さや個数は正確な数値ではなく範囲として。\nランダムなインストール識別子。稼働中のコピー数を数えるためのもので、個人を特定することはできません。\nクラッシュや停止が起きたとき、コールスタック、そこに至るまでの操作の流れ、そのときプレーヤーが何をしていたか、動作していたプラグインの名前。\n起動にかかった時間。\nプレーヤー自身がインストールされている場所。アカウント名は取り除かれます。"
+            "value" : "プレーヤーのバージョンと macOS のバージョン。\nどの機能が有効になっていて、どの機能が使われたか、ファイルの形式、再生が止まった理由。\nインストールされ有効になっているプラグインとエフェクト（名前と製造元を含む）、曲の再生に使われたプラグイン、および起動しなかったプラグイン。\n出力デバイスの種類（内蔵スピーカー、USB、Bluetooth、AirPlay など）と、動作しているサンプリングレート。デバイス名は含みません。\n長さや個数は正確な数値ではなく範囲として。\nランダムなインストール識別子。稼働中のコピー数を数えるためのもので、個人を特定することはできません。\nクラッシュや停止が起きたとき、コールスタック、そこに至るまでの操作の流れ、そのときプレーヤーが何をしていたか、動作していたプラグインの名前。\nどのライブラリにも属さないコードでクラッシュしたとき、そのメモリ領域の大きさと種類、その元になったファイル、プレーヤー内のほかのライブラリ（Apple のもの、プレーヤー自身のもの、プラグインを除く）のファイル名。フォルダは除かれます。\n起動にかかった時間。\nプレーヤー自身がインストールされている場所。アカウント名は取り除かれます。"
           }
         }
       }

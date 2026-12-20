@@ -2796,6 +2796,28 @@
         }
       }
     },
+    "option.airPlayLost.pause" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pause"
+          }
+        }
+      }
+    },
+    "option.airPlayLost.playOn" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Play on the output device"
+          }
+        }
+      }
+    },
     "option.autoTransition.blend" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -3181,13 +3203,24 @@
         }
       }
     },
-    "player.djSync" : {
+    "player.airplay" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "DJ SYNC"
+            "value" : "AirPlay"
+          }
+        }
+      }
+    },
+    "player.airplayNoReceiver" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AirPlay - no receiver selected"
           }
         }
       }
@@ -4259,6 +4292,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Adding Files"
+          }
+        }
+      }
+    },
+    "settings.airPlay.lost" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "If the AirPlay receiver is lost"
+          }
+        }
+      }
+    },
+    "settings.airPlay.lostNote" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS does not report a lost receiver at once: if its power or network goes, the player learns of it a minute or two later and stays silent all that time; if the receiver refuses right after it is chosen, a few seconds later. AirPlay then turns off, and the player pauses the track or plays on through the device chosen under “Output”."
           }
         }
       }
@@ -6386,6 +6441,39 @@
         }
       }
     },
+    "settings.output.exclusive" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exclusive mode"
+          }
+        }
+      }
+    },
+    "settings.output.exclusiveBusy" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The device is held by another program, so the sound plays without exclusive mode"
+          }
+        }
+      }
+    },
+    "settings.output.exclusiveNote" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The player takes the chosen device for itself: programs playing through it when the mode is turned on, when the player starts or when the device is chosen fall silent while the mode is on. Sounds that start later are still mixed with the player's by macOS. Works with a chosen device only, not with “System Default”. The mode does not change the device's sample rate - “Sample rate” sets it."
+          }
+        }
+      }
+    },
     "settings.output.logarithmicVolume" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -7261,7 +7349,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The player version and the macOS version.\nWhich features are switched on and which were used, what format the files were in, and why playback stopped.\nWhich plugins and effects are installed and switched on, with their names and makers, which plugin a track played through, and which ones failed to start.\nThe kind of output device (built-in speakers, USB, Bluetooth, AirPlay and the like) and the sample rate it runs at - without its name.\nDurations and counts as ranges, not as exact numbers.\nA random installation identifier: it counts how many copies are running and cannot be traced back to a person.\nWhen the player crashes or freezes: the call stack, the sequence of actions that led up to it, what the player was doing at that moment, and the names of the plugins that were running.\nHow long the launch took.\nThe path the player itself is installed at, with your account name taken out of it."
+            "value" : "The player version and the macOS version.\nWhich features are switched on and which were used, what format the files were in, and why playback stopped.\nWhich plugins and effects are installed and switched on, with their names and makers, which plugin a track played through, and which ones failed to start.\nThe kind of output device (built-in speakers, USB, Bluetooth, AirPlay and the like) and the sample rate it runs at - without its name.\nDurations and counts as ranges, not as exact numbers.\nA random installation identifier: it counts how many copies are running and cannot be traced back to a person.\nWhen the player crashes or freezes: the call stack, the sequence of actions that led up to it, what the player was doing at that moment, and the names of the plugins that were running.\nWhen the player crashes in code that belongs to no library: the size and kind of that memory, the file it came from, and the file names of the other libraries in the player that are neither Apple's, nor the player's own, nor plugins - without their folders.\nHow long the launch took.\nThe path the player itself is installed at, with your account name taken out of it."
           }
         }
       }

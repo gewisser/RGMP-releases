@@ -3049,6 +3049,30 @@
         }
       }
     },
+    "option.airPlayLost.pause" : {
+      "comment" : "Pause",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pause"
+          }
+        }
+      }
+    },
+    "option.airPlayLost.playOn" : {
+      "comment" : "Play on the output device",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lire sur le périphérique de sortie"
+          }
+        }
+      }
+    },
     "option.autoTransition.blend" : {
       "comment" : "Blend the previous file with the next",
       "extractionState" : "manual",
@@ -3469,14 +3493,26 @@
         }
       }
     },
-    "player.djSync" : {
-      "comment" : "DJ SYNC",
+    "player.airplay" : {
+      "comment" : "AirPlay",
       "extractionState" : "manual",
       "localizations" : {
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "DJ SYNC"
+            "value" : "AirPlay"
+          }
+        }
+      }
+    },
+    "player.airplayNoReceiver" : {
+      "comment" : "AirPlay - no receiver selected",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AirPlay - aucun récepteur sélectionné"
           }
         }
       }
@@ -4641,6 +4677,30 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ajout de fichiers"
+          }
+        }
+      }
+    },
+    "settings.airPlay.lost" : {
+      "comment" : "If the AirPlay receiver is lost",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Si le récepteur AirPlay disparaît"
+          }
+        }
+      }
+    },
+    "settings.airPlay.lostNote" : {
+      "comment" : "macOS does not report a lost receiver at once: if its power or network goes, the player learns of it a minute or two later and stays silent all that time; if the receiver refuses right after it is chosen, a few seconds later. AirPlay then turns off, and the player pauses the track or plays on through the device chosen under “Output”.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS ne signale pas tout de suite la perte d'un récepteur : s'il perd son alimentation ou son réseau, le lecteur ne l'apprend qu'au bout d'une à deux minutes et reste muet pendant tout ce temps ; si le récepteur refuse juste après avoir été choisi, au bout de quelques secondes. AirPlay se désactive alors, et le lecteur met le morceau en pause ou continue sur le périphérique choisi dans « Sortie »."
           }
         }
       }
@@ -6961,6 +7021,42 @@
         }
       }
     },
+    "settings.output.exclusive" : {
+      "comment" : "Exclusive mode",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mode exclusif"
+          }
+        }
+      }
+    },
+    "settings.output.exclusiveBusy" : {
+      "comment" : "The device is held by another program, so the sound plays without exclusive mode",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L'appareil est occupé par un autre programme : le son passe sans le mode exclusif"
+          }
+        }
+      }
+    },
+    "settings.output.exclusiveNote" : {
+      "comment" : "The player takes the chosen device for itself: programs playing through it when the mode is turned on, when the player starts or when the device is chosen fall silent while the mode is on. Sounds that start later are still mixed with the player's by macOS. Works with a chosen device only, not with “System Default”. The mode does not change the device's sample rate - “Sample rate” sets it.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le lecteur prend l'appareil choisi pour lui seul : les programmes qui jouent à travers lui quand le mode est activé, quand le lecteur démarre ou quand l'appareil est choisi se taisent tant que le mode est actif. Les sons qui commencent plus tard sont tout de même mélangés à ceux du lecteur par macOS. Fonctionne uniquement avec un appareil choisi, pas avec « Réglage du système ». Le mode ne change pas la fréquence de l'appareil : elle se règle dans « Fréquence d'échantillonnage »."
+          }
+        }
+      }
+    },
     "settings.output.logarithmicVolume" : {
       "comment" : "Logarithmic volume control",
       "extractionState" : "manual",
@@ -7910,13 +8006,13 @@
       }
     },
     "settings.privacy.sendsList" : {
-      "comment" : "The player version and the macOS version.\nWhich features are switched on and which were used, what format the files were in, and why playback stopped.\nWhich plugins and effects are installed and switched on, with their names and makers, which plugin a track played through, and which ones failed to start.\nThe kind of output device (built-in speakers, USB, Bluetooth, AirPlay and the like) and the sample rate it runs at - without its name.\nDurations and counts as ranges, not as exact numbers.\nA random installation identifier: it counts how many copies are running and cannot be traced back to a person.\nWhen the player crashes or freezes: the call stack, the sequence of actions that led up to it, what the player was doing at that moment, and the names of the plugins that were running.\nHow long the launch took.\nThe path the player itself is installed at, with your account name taken out of it.",
+      "comment" : "The player version and the macOS version.\nWhich features are switched on and which were used, what format the files were in, and why playback stopped.\nWhich plugins and effects are installed and switched on, with their names and makers, which plugin a track played through, and which ones failed to start.\nThe kind of output device (built-in speakers, USB, Bluetooth, AirPlay and the like) and the sample rate it runs at - without its name.\nDurations and counts as ranges, not as exact numbers.\nA random installation identifier: it counts how many copies are running and cannot be traced back to a person.\nWhen the player crashes or freezes: the call stack, the sequence of actions that led up to it, what the player was doing at that moment, and the names of the plugins that were running.\nWhen the player crashes in code that belongs to no library: the size and kind of that memory, the file it came from, and the file names of the other libraries in the player that are neither Apple's, nor the player's own, nor plugins - without their folders.\nHow long the launch took.\nThe path the player itself is installed at, with your account name taken out of it.",
       "extractionState" : "manual",
       "localizations" : {
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "La version du lecteur et celle de macOS.\nQuelles fonctions sont activées et lesquelles ont servi, dans quel format étaient les fichiers et pourquoi la lecture s'est arrêtée.\nQuels plugins et effets sont installés et activés, avec leurs noms et leurs éditeurs, par quel plugin un morceau a été lu et lesquels n'ont pas démarré.\nLe type de périphérique de sortie (haut-parleurs intégrés, USB, Bluetooth, AirPlay, etc.) et la fréquence d'échantillonnage à laquelle il fonctionne - sans son nom.\nLes durées et les quantités sous forme de plages, pas de chiffres exacts.\nUn identifiant d'installation aléatoire : il sert à compter les copies actives et ne permet pas de remonter à une personne.\nEn cas de plantage ou de blocage : la pile d'appels, la suite des actions qui y ont mené, ce que faisait le lecteur à ce moment-là et les noms des plugins en marche.\nLe temps qu'a pris le démarrage.\nLe chemin où le lecteur lui-même est installé, sans le nom de votre compte."
+            "value" : "La version du lecteur et celle de macOS.\nQuelles fonctions sont activées et lesquelles ont servi, dans quel format étaient les fichiers et pourquoi la lecture s'est arrêtée.\nQuels plugins et effets sont installés et activés, avec leurs noms et leurs éditeurs, par quel plugin un morceau a été lu et lesquels n'ont pas démarré.\nLe type de périphérique de sortie (haut-parleurs intégrés, USB, Bluetooth, AirPlay, etc.) et la fréquence d'échantillonnage à laquelle il fonctionne - sans son nom.\nLes durées et les quantités sous forme de plages, pas de chiffres exacts.\nUn identifiant d'installation aléatoire : il sert à compter les copies actives et ne permet pas de remonter à une personne.\nEn cas de plantage ou de blocage : la pile d'appels, la suite des actions qui y ont mené, ce que faisait le lecteur à ce moment-là et les noms des plugins en marche.\nEn cas de plantage dans du code qui n'appartient à aucune bibliothèque : la taille et la nature de cette zone de mémoire, le fichier dont elle provient et les noms de fichier des autres bibliothèques du lecteur, ni d'Apple, ni du lecteur lui-même, ni des plugins, sans leurs dossiers.\nLe temps qu'a pris le démarrage.\nLe chemin où le lecteur lui-même est installé, sans le nom de votre compte."
           }
         }
       }

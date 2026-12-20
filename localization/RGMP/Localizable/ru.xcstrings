@@ -3061,6 +3061,30 @@
         }
       }
     },
+    "option.airPlayLost.pause" : {
+      "comment" : "Pause",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пауза"
+          }
+        }
+      }
+    },
+    "option.airPlayLost.playOn" : {
+      "comment" : "Play on the output device",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Играть на устройстве вывода"
+          }
+        }
+      }
+    },
     "option.autoTransition.blend" : {
       "comment" : "Blend the previous file with the next",
       "extractionState" : "manual",
@@ -3481,14 +3505,26 @@
         }
       }
     },
-    "player.djSync" : {
-      "comment" : "DJ SYNC",
+    "player.airplay" : {
+      "comment" : "AirPlay",
       "extractionState" : "manual",
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "DJ SYNC"
+            "value" : "AirPlay"
+          }
+        }
+      }
+    },
+    "player.airplayNoReceiver" : {
+      "comment" : "AirPlay - no receiver selected",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AirPlay - приёмник не выбран"
           }
         }
       }
@@ -4701,6 +4737,30 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Добавление файлов"
+          }
+        }
+      }
+    },
+    "settings.airPlay.lost" : {
+      "comment" : "If the AirPlay receiver is lost",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Если приёмник AirPlay пропал"
+          }
+        }
+      }
+    },
+    "settings.airPlay.lostNote" : {
+      "comment" : "macOS does not report a lost receiver at once: if its power or network goes, the player learns of it a minute or two later and stays silent all that time; if the receiver refuses right after it is chosen, a few seconds later. AirPlay then turns off, and the player pauses the track or plays on through the device chosen under “Output”.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS сообщает о пропаже приёмника не сразу: если у него пропало питание или он ушёл из сети, плеер узнаёт об этом через одну-две минуты и всё это время молчит, а если приёмник отказал сразу после выбора - через несколько секунд. Тогда AirPlay выключается, и плеер ставит трек на паузу или играет дальше на устройстве из раздела «Выход»."
           }
         }
       }
@@ -7021,6 +7081,42 @@
         }
       }
     },
+    "settings.output.exclusive" : {
+      "comment" : "Exclusive mode",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Эксклюзивный режим"
+          }
+        }
+      }
+    },
+    "settings.output.exclusiveBusy" : {
+      "comment" : "The device is held by another program, so the sound plays without exclusive mode",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Устройство занято другой программой, звук идёт без эксклюзивного режима"
+          }
+        }
+      }
+    },
+    "settings.output.exclusiveNote" : {
+      "comment" : "The player takes the chosen device for itself: programs playing through it when the mode is turned on, when the player starts or when the device is chosen fall silent while the mode is on. Sounds that start later are still mixed with the player's by macOS. Works with a chosen device only, not with “System Default”. The mode does not change the device's sample rate - “Sample rate” sets it.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Плеер забирает выбранное устройство себе: программы, которые звучат через него в момент включения режима, запуска плеера или выбора устройства, замолкают, пока режим включён. Звуки, начавшиеся позже, macOS всё равно смешивает со звуком плеера. Работает только с выбранным устройством, не с «Системное». Частоту устройства режим не меняет - её задаёт «Частота дискретизации»."
+          }
+        }
+      }
+    },
     "settings.output.logarithmicVolume" : {
       "comment" : "Logarithmic volume control",
       "extractionState" : "manual",
@@ -7970,13 +8066,13 @@
       }
     },
     "settings.privacy.sendsList" : {
-      "comment" : "The player version and the macOS version.\nWhich features are switched on and which were used, what format the files were in, and why playback stopped.\nWhich plugins and effects are installed and switched on, with their names and makers, which plugin a track played through, and which ones failed to start.\nThe kind of output device (built-in speakers, USB, Bluetooth, AirPlay and the like) and the sample rate it runs at - without its name.\nDurations and counts as ranges, not as exact numbers.\nA random installation identifier: it counts how many copies are running and cannot be traced back to a person.\nWhen the player crashes or freezes: the call stack, the sequence of actions that led up to it, what the player was doing at that moment, and the names of the plugins that were running.\nHow long the launch took.\nThe path the player itself is installed at, with your account name taken out of it.",
+      "comment" : "The player version and the macOS version.\nWhich features are switched on and which were used, what format the files were in, and why playback stopped.\nWhich plugins and effects are installed and switched on, with their names and makers, which plugin a track played through, and which ones failed to start.\nThe kind of output device (built-in speakers, USB, Bluetooth, AirPlay and the like) and the sample rate it runs at - without its name.\nDurations and counts as ranges, not as exact numbers.\nA random installation identifier: it counts how many copies are running and cannot be traced back to a person.\nWhen the player crashes or freezes: the call stack, the sequence of actions that led up to it, what the player was doing at that moment, and the names of the plugins that were running.\nWhen the player crashes in code that belongs to no library: the size and kind of that memory, the file it came from, and the file names of the other libraries in the player that are neither Apple's, nor the player's own, nor plugins - without their folders.\nHow long the launch took.\nThe path the player itself is installed at, with your account name taken out of it.",
       "extractionState" : "manual",
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Версия плеера и версия macOS.\nКакие возможности включены и какими пользовались, в каком формате играли файлы и почему воспроизведение остановилось.\nКакие плагины и эффекты установлены и включены, с их названиями и производителями, через какой плагин играл трек и какие не запустились.\nТип устройства вывода звука (встроенные динамики, USB, Bluetooth, AirPlay и т. п.) и частота, на которой оно работает, - без его названия.\nДлительности и количества - диапазонами, а не точными числами.\nСлучайный идентификатор установки: по нему считают, сколько копий работает, и узнать по нему человека нельзя.\nПри сбое или зависании: стек вызовов, последовательность действий перед ним, что плеер делал в этот момент и названия работавших плагинов.\nСколько времени занял запуск.\nПуть, по которому установлен сам плеер, - с вырезанным именем вашей учётной записи."
+            "value" : "Версия плеера и версия macOS.\nКакие возможности включены и какими пользовались, в каком формате играли файлы и почему воспроизведение остановилось.\nКакие плагины и эффекты установлены и включены, с их названиями и производителями, через какой плагин играл трек и какие не запустились.\nТип устройства вывода звука (встроенные динамики, USB, Bluetooth, AirPlay и т. п.) и частота, на которой оно работает, - без его названия.\nДлительности и количества - диапазонами, а не точными числами.\nСлучайный идентификатор установки: по нему считают, сколько копий работает, и узнать по нему человека нельзя.\nПри сбое или зависании: стек вызовов, последовательность действий перед ним, что плеер делал в этот момент и названия работавших плагинов.\nПри сбое в коде, который не принадлежит ни одной библиотеке: размер и вид этой области памяти, файл, из которого она взята, и имена файлов остальных библиотек в плеере - не от Apple, не самого плеера и не плагинов, без их папок.\nСколько времени занял запуск.\nПуть, по которому установлен сам плеер, - с вырезанным именем вашей учётной записи."
           }
         }
       }
