@@ -67,8 +67,9 @@ Two things to know:
 
 ## Yandex Music
 
-[YandexMusic-1.6.zip](https://github.com/gewisser/RGMP-releases/raw/main/plugins/YandexMusic-1.6.zip), needs
-RGMP 2.6. On RGMP 1.9 to 2.5 it's [YandexMusic-1.5.zip](https://github.com/gewisser/RGMP-releases/raw/main/plugins/YandexMusic-1.5.zip).
+[YandexMusic-1.8.zip](https://github.com/gewisser/RGMP-releases/raw/main/plugins/YandexMusic-1.8.zip), needs
+RGMP 2.10. On RGMP 2.6 to 2.9 it's [YandexMusic-1.7.zip](https://github.com/gewisser/RGMP-releases/raw/main/plugins/YandexMusic-1.7.zip),
+on RGMP 1.9 to 2.5 [YandexMusic-1.5.zip](https://github.com/gewisser/RGMP-releases/raw/main/plugins/YandexMusic-1.5.zip).
 
 Tracks, albums and playlists from music.yandex.ru.
 
@@ -77,7 +78,8 @@ plugin shows a code and opens the browser, you type the code in there, and that'
 is remembered. After that, paste a link to a track, an album or a playlist, or drag it from the
 browser straight into a playlist. It turns into an ordinary row with the title, the artist and the
 cover. "Import from Yandex Music" brings in "Liked" and all of your playlists, each into a tab of its
-own.
+own. Import again and each list is brought up to date in its own tab: new tracks land in their
+places, the ones taken off it go, and the selection and the playing track stay.
 
 These tracks play like files do: seeking, crossfading, the waveform. Format and bitrate show up after
 a track has played once.
