@@ -5023,6 +5023,30 @@
         }
       }
     },
+    "settings.crossfade.advancePerPlaylist" : {
+      "comment" : "Separately for each playlist",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プレイリストごとに個別"
+          }
+        }
+      }
+    },
+    "settings.crossfade.advancePerPlaylist.help" : {
+      "comment" : "Turned on and off for each playlist in the menu of its tab - right-click the tab. A playlist where it was never changed follows the common checkbox.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "各プレイリストのタブを右クリックし、メニューでオン・オフを切り替えます。一度も変更していないプレイリストは、共通の設定に従います。"
+          }
+        }
+      }
+    },
     "settings.crossfade.allowBlending" : {
       "comment" : "Allow crossfading",
       "extractionState" : "manual",
@@ -5103,6 +5127,30 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "重ねる長さ"
+          }
+        }
+      }
+    },
+    "settings.crossfade.djPerPlaylist" : {
+      "comment" : "Separately for each playlist",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プレイリストごとに個別"
+          }
+        }
+      }
+    },
+    "settings.crossfade.djPerPlaylist.help" : {
+      "comment" : "DJ mix is turned on with the DJ SYNC button on each playlist.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "DJミックスは、各プレイリストでDJ SYNCボタンを押してオンにします。"
           }
         }
       }

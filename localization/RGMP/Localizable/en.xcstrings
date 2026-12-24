@@ -4637,6 +4637,28 @@
         }
       }
     },
+    "settings.crossfade.advancePerPlaylist" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Separately for each playlist"
+          }
+        }
+      }
+    },
+    "settings.crossfade.advancePerPlaylist.help" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Turned on and off for each playlist in the menu of its tab - right-click the tab. A playlist where it was never changed follows the common checkbox."
+          }
+        }
+      }
+    },
     "settings.crossfade.allowBlending" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -4710,6 +4732,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Overlap"
+          }
+        }
+      }
+    },
+    "settings.crossfade.djPerPlaylist" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Separately for each playlist"
+          }
+        }
+      }
+    },
+    "settings.crossfade.djPerPlaylist.help" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "DJ mix is turned on with the DJ SYNC button on each playlist."
           }
         }
       }
