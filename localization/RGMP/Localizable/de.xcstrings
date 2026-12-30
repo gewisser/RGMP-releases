@@ -673,6 +673,18 @@
         }
       }
     },
+    "common.create" : {
+      "comment" : "Create",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erstellen"
+          }
+        }
+      }
+    },
     "common.default" : {
       "comment" : "Defaults",
       "extractionState" : "manual",
@@ -729,6 +741,234 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Sichern"
+          }
+        }
+      }
+    },
+    "convert.done" : {
+      "comment" : "Done: %lld",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fertig: %lld"
+          }
+        }
+      }
+    },
+    "convert.failed" : {
+      "comment" : "Failed: %lld",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fehlgeschlagen: %lld"
+          }
+        }
+      }
+    },
+    "convert.fault.folder" : {
+      "comment" : "The folder cannot be written to",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In den Ordner kann nicht geschrieben werden"
+          }
+        }
+      }
+    },
+    "convert.fault.incomplete" : {
+      "comment" : "The file came out incomplete and was not saved",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Datei war unvollständig und wurde nicht gespeichert"
+          }
+        }
+      }
+    },
+    "convert.fault.server" : {
+      "comment" : "The server is out of reach",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Server ist nicht erreichbar"
+          }
+        }
+      }
+    },
+    "convert.fault.write" : {
+      "comment" : "The file could not be written",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Datei konnte nicht geschrieben werden"
+          }
+        }
+      }
+    },
+    "convert.folder" : {
+      "comment" : "Folder for tracks from a server:",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ordner für Titel vom Server:"
+          }
+        }
+      }
+    },
+    "convert.format" : {
+      "comment" : "Format:",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Format:"
+          }
+        }
+      }
+    },
+    "convert.noTags" : {
+      "comment" : "%@ files are saved without tags and cover.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@-Dateien werden ohne Tags und Cover gespeichert."
+          }
+        }
+      }
+    },
+    "convert.place" : {
+      "comment" : "New files are saved beside the originals and added to the end of the playlist. The originals are not changed.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neue Dateien werden neben den Originalen gespeichert und am Ende der Wiedergabeliste hinzugefügt. Die Originale bleiben unverändert."
+          }
+        }
+      }
+    },
+    "convert.progress" : {
+      "comment" : "Track %1$lld of %2$lld",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Titel %1$lld von %2$lld"
+          }
+        }
+      }
+    },
+    "convert.skipped" : {
+      "comment" : "Not converted: %lld. Stations and tracks of music services are not saved as files.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicht konvertiert: %lld. Sender und Titel von Musikdiensten werden nicht als Dateien gespeichert."
+          }
+        }
+      }
+    },
+    "convert.start" : {
+      "comment" : "Convert",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konvertieren"
+          }
+        }
+      }
+    },
+    "convert.stop" : {
+      "comment" : "Stop",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anhalten"
+          }
+        }
+      }
+    },
+    "convert.stopped" : {
+      "comment" : "The conversion was stopped.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Konvertierung wurde angehalten."
+          }
+        }
+      }
+    },
+    "convert.title" : {
+      "comment" : "Convert",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konvertierung"
+          }
+        }
+      }
+    },
+    "convert.tracks" : {
+      "comment" : "Tracks: %lld",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Titel: %lld"
+          }
+        }
+      }
+    },
+    "convert.unlisted" : {
+      "comment" : "Not added to the playlist: %lld. It was closed or cannot be changed.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicht zur Wiedergabeliste hinzugefügt: %lld. Sie wurde geschlossen oder kann nicht geändert werden."
+          }
+        }
+      }
+    },
+    "convert.untagged" : {
+      "comment" : "Saved without tags: %lld",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ohne Tags gespeichert: %lld"
           }
         }
       }
@@ -2545,6 +2785,30 @@
         }
       }
     },
+    "menu.playlists.hotkey" : {
+      "comment" : "Keyboard Shortcut…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tastaturkurzbefehl …"
+          }
+        }
+      }
+    },
+    "menu.playlists.hotkeyBound" : {
+      "comment" : "Keyboard Shortcut: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tastaturkurzbefehl: %@"
+          }
+        }
+      }
+    },
     "menu.playlists.importList" : {
       "comment" : "Import Playlist",
       "extractionState" : "manual",
@@ -2877,6 +3141,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Sortierung"
+          }
+        }
+      }
+    },
+    "menu.track.convert" : {
+      "comment" : "Convert…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konvertieren…"
           }
         }
       }
@@ -3757,6 +4033,30 @@
         }
       }
     },
+    "playlist.hotkey.note" : {
+      "comment" : "Shows the playlist while the player's window is in front. Can be a single letter. Esc cancels, ⌫ clears.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zeigt die Wiedergabeliste, solange das Playerfenster vorn ist. Ein einzelner Buchstabe genügt. Esc bricht ab, ⌫ löscht."
+          }
+        }
+      }
+    },
+    "playlist.hotkey.title" : {
+      "comment" : "Playlist Keyboard Shortcut",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tastaturkurzbefehl der Wiedergabeliste"
+          }
+        }
+      }
+    },
     "playlist.imageTrack" : {
       "comment" : "Track %@",
       "extractionState" : "manual",
@@ -4525,6 +4825,30 @@
         }
       }
     },
+    "settings.adding.asksName" : {
+      "comment" : "Ask for the new playlist’s name",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nach dem Namen der neuen Wiedergabeliste fragen"
+          }
+        }
+      }
+    },
+    "settings.adding.asksNameNote" : {
+      "comment" : "When added files open a new playlist, the player asks for its name first. Cancel, and the files are not added.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wenn für hinzugefügte Dateien eine neue Wiedergabeliste geöffnet wird, fragt der Player zuerst nach ihrem Namen. Beim Abbrechen werden die Dateien nicht hinzugefügt."
+          }
+        }
+      }
+    },
     "settings.adding.common" : {
       "comment" : "General",
       "extractionState" : "manual",
@@ -5277,6 +5601,30 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ton bei Pause und Fortsetzen blenden"
+          }
+        }
+      }
+    },
+    "settings.crossfade.playsOut" : {
+      "comment" : "Always play the previous track to its end",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Den vorherigen Titel immer zu Ende spielen"
+          }
+        }
+      }
+    },
+    "settings.crossfade.playsOut.help" : {
+      "comment" : "Works when the new track is started from another playlist: it sounds at once, and the previous one plays to its end. Inside one playlist the change of track is the usual one.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wirkt, wenn der neue Titel aus einer anderen Wiedergabeliste gestartet wird: Er erklingt sofort, und der vorherige spielt bis zu seinem Ende. Innerhalb einer Wiedergabeliste bleibt der Wechsel wie gewohnt."
           }
         }
       }
@@ -6685,6 +7033,18 @@
         }
       }
     },
+    "settings.hotkeys.refused.playlist" : {
+      "comment" : "Used by playlist: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Von Wiedergabeliste belegt: %@"
+          }
+        }
+      }
+    },
     "settings.hotkeys.refused.system" : {
       "comment" : "Used by the system",
       "extractionState" : "manual",
@@ -7233,6 +7593,30 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Dieser Bereich ist noch in Arbeit"
+          }
+        }
+      }
+    },
+    "settings.playlists.asksName" : {
+      "comment" : "Ask for a name when creating a playlist",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beim Erstellen einer Wiedergabeliste nach dem Namen fragen"
+          }
+        }
+      }
+    },
+    "settings.playlists.asksNameNote" : {
+      "comment" : "Applies to the “+” button by the tabs, to the New Playlist command and to sending tracks to a new playlist.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gilt für die Taste „+“ neben den Tabs, für den Befehl „Neue Wiedergabeliste“ und für das Senden von Titeln in eine neue Wiedergabeliste."
           }
         }
       }

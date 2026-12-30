@@ -673,6 +673,18 @@
         }
       }
     },
+    "common.create" : {
+      "comment" : "Create",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Создать"
+          }
+        }
+      }
+    },
     "common.default" : {
       "comment" : "Defaults",
       "extractionState" : "manual",
@@ -729,6 +741,234 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Сохранить"
+          }
+        }
+      }
+    },
+    "convert.done" : {
+      "comment" : "Done: %lld",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Готово: %lld"
+          }
+        }
+      }
+    },
+    "convert.failed" : {
+      "comment" : "Failed: %lld",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось: %lld"
+          }
+        }
+      }
+    },
+    "convert.fault.folder" : {
+      "comment" : "The folder cannot be written to",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "В папку нельзя писать"
+          }
+        }
+      }
+    },
+    "convert.fault.incomplete" : {
+      "comment" : "The file came out incomplete and was not saved",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Файл получился неполным и не сохранён"
+          }
+        }
+      }
+    },
+    "convert.fault.server" : {
+      "comment" : "The server is out of reach",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сервер недоступен"
+          }
+        }
+      }
+    },
+    "convert.fault.write" : {
+      "comment" : "The file could not be written",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось записать файл"
+          }
+        }
+      }
+    },
+    "convert.folder" : {
+      "comment" : "Folder for tracks from a server:",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Папка для треков с сервера:"
+          }
+        }
+      }
+    },
+    "convert.format" : {
+      "comment" : "Format:",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Формат:"
+          }
+        }
+      }
+    },
+    "convert.noTags" : {
+      "comment" : "%@ files are saved without tags and cover.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "В %@ теги и обложка не записываются."
+          }
+        }
+      }
+    },
+    "convert.place" : {
+      "comment" : "New files are saved beside the originals and added to the end of the playlist. The originals are not changed.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Новые файлы сохраняются рядом с исходными и добавляются в конец плейлиста. Исходные файлы не меняются."
+          }
+        }
+      }
+    },
+    "convert.progress" : {
+      "comment" : "Track %1$lld of %2$lld",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Трек %1$lld из %2$lld"
+          }
+        }
+      }
+    },
+    "convert.skipped" : {
+      "comment" : "Not converted: %lld. Stations and tracks of music services are not saved as files.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не конвертируются: %lld. Станции и треки музыкальных сервисов файлами не сохраняются."
+          }
+        }
+      }
+    },
+    "convert.start" : {
+      "comment" : "Convert",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Конвертировать"
+          }
+        }
+      }
+    },
+    "convert.stop" : {
+      "comment" : "Stop",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Остановить"
+          }
+        }
+      }
+    },
+    "convert.stopped" : {
+      "comment" : "The conversion was stopped.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Конвертация остановлена."
+          }
+        }
+      }
+    },
+    "convert.title" : {
+      "comment" : "Convert",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Конвертация"
+          }
+        }
+      }
+    },
+    "convert.tracks" : {
+      "comment" : "Tracks: %lld",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Треков: %lld"
+          }
+        }
+      }
+    },
+    "convert.unlisted" : {
+      "comment" : "Not added to the playlist: %lld. It was closed or cannot be changed.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не добавлены в плейлист: %lld. Этот плейлист закрыт или его нельзя менять."
+          }
+        }
+      }
+    },
+    "convert.untagged" : {
+      "comment" : "Saved without tags: %lld",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сохранены без тегов: %lld"
           }
         }
       }
@@ -2557,6 +2797,30 @@
         }
       }
     },
+    "menu.playlists.hotkey" : {
+      "comment" : "Keyboard Shortcut…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Горячая клавиша…"
+          }
+        }
+      }
+    },
+    "menu.playlists.hotkeyBound" : {
+      "comment" : "Keyboard Shortcut: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Горячая клавиша: %@"
+          }
+        }
+      }
+    },
     "menu.playlists.importList" : {
       "comment" : "Import Playlist",
       "extractionState" : "manual",
@@ -2889,6 +3153,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Сортировка"
+          }
+        }
+      }
+    },
+    "menu.track.convert" : {
+      "comment" : "Convert…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Конвертировать…"
           }
         }
       }
@@ -3769,6 +4045,30 @@
         }
       }
     },
+    "playlist.hotkey.note" : {
+      "comment" : "Shows the playlist while the player's window is in front. Can be a single letter. Esc cancels, ⌫ clears.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показывает плейлист, пока впереди окно плеера. Можно одну букву. Esc - отмена, ⌫ - очистить."
+          }
+        }
+      }
+    },
+    "playlist.hotkey.title" : {
+      "comment" : "Playlist Keyboard Shortcut",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Горячая клавиша плейлиста"
+          }
+        }
+      }
+    },
     "playlist.imageTrack" : {
       "comment" : "Track %@",
       "extractionState" : "manual",
@@ -4585,6 +4885,30 @@
         }
       }
     },
+    "settings.adding.asksName" : {
+      "comment" : "Ask for the new playlist’s name",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Спрашивать название нового плейлиста"
+          }
+        }
+      }
+    },
+    "settings.adding.asksNameNote" : {
+      "comment" : "When added files open a new playlist, the player asks for its name first. Cancel, and the files are not added.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Когда для добавляемых файлов открывается новый плейлист, плеер сначала спросит его название. Отмена - файлы не добавляются."
+          }
+        }
+      }
+    },
     "settings.adding.common" : {
       "comment" : "General",
       "extractionState" : "manual",
@@ -5337,6 +5661,30 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Затухание звука при паузе / продолжении"
+          }
+        }
+      }
+    },
+    "settings.crossfade.playsOut" : {
+      "comment" : "Always play the previous track to its end",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Всегда доигрывать предыдущий трек"
+          }
+        }
+      }
+    },
+    "settings.crossfade.playsOut.help" : {
+      "comment" : "Works when the new track is started from another playlist: it sounds at once, and the previous one plays to its end. Inside one playlist the change of track is the usual one.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Работает, когда новый трек включён из другого плейлиста: он звучит сразу, а предыдущий доигрывает до конца. Внутри одного плейлиста переход обычный."
           }
         }
       }
@@ -6745,6 +7093,18 @@
         }
       }
     },
+    "settings.hotkeys.refused.playlist" : {
+      "comment" : "Used by playlist: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Занято плейлистом: %@"
+          }
+        }
+      }
+    },
     "settings.hotkeys.refused.system" : {
       "comment" : "Used by the system",
       "extractionState" : "manual",
@@ -7293,6 +7653,30 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Настройки этого раздела в разработке"
+          }
+        }
+      }
+    },
+    "settings.playlists.asksName" : {
+      "comment" : "Ask for a name when creating a playlist",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Спрашивать название при создании плейлиста"
+          }
+        }
+      }
+    },
+    "settings.playlists.asksNameNote" : {
+      "comment" : "Applies to the “+” button by the tabs, to the New Playlist command and to sending tracks to a new playlist.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Относится к кнопке «+» у вкладок, к команде «Новый плейлист» и к отправке треков в новый плейлист."
           }
         }
       }

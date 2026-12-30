@@ -673,6 +673,18 @@
         }
       }
     },
+    "common.create" : {
+      "comment" : "Create",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "作成"
+          }
+        }
+      }
+    },
     "common.default" : {
       "comment" : "Defaults",
       "extractionState" : "manual",
@@ -729,6 +741,234 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "保存"
+          }
+        }
+      }
+    },
+    "convert.done" : {
+      "comment" : "Done: %lld",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "完了: %lld"
+          }
+        }
+      }
+    },
+    "convert.failed" : {
+      "comment" : "Failed: %lld",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "失敗: %lld"
+          }
+        }
+      }
+    },
+    "convert.fault.folder" : {
+      "comment" : "The folder cannot be written to",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フォルダに書き込めません"
+          }
+        }
+      }
+    },
+    "convert.fault.incomplete" : {
+      "comment" : "The file came out incomplete and was not saved",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ファイルが不完全なため保存されませんでした"
+          }
+        }
+      }
+    },
+    "convert.fault.server" : {
+      "comment" : "The server is out of reach",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サーバーに接続できません"
+          }
+        }
+      }
+    },
+    "convert.fault.write" : {
+      "comment" : "The file could not be written",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ファイルを書き込めませんでした"
+          }
+        }
+      }
+    },
+    "convert.folder" : {
+      "comment" : "Folder for tracks from a server:",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サーバーのトラックの保存先:"
+          }
+        }
+      }
+    },
+    "convert.format" : {
+      "comment" : "Format:",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フォーマット:"
+          }
+        }
+      }
+    },
+    "convert.noTags" : {
+      "comment" : "%@ files are saved without tags and cover.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ではタグとカバーは保存されません。"
+          }
+        }
+      }
+    },
+    "convert.place" : {
+      "comment" : "New files are saved beside the originals and added to the end of the playlist. The originals are not changed.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新しいファイルは元のファイルと同じ場所に保存され、プレイリストの末尾に追加されます。元のファイルは変更されません。"
+          }
+        }
+      }
+    },
+    "convert.progress" : {
+      "comment" : "Track %1$lld of %2$lld",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "トラック %1$lld / %2$lld"
+          }
+        }
+      }
+    },
+    "convert.skipped" : {
+      "comment" : "Not converted: %lld. Stations and tracks of music services are not saved as files.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "変換されない項目: %lld。ラジオ局と音楽サービスのトラックはファイルとして保存されません。"
+          }
+        }
+      }
+    },
+    "convert.start" : {
+      "comment" : "Convert",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "変換"
+          }
+        }
+      }
+    },
+    "convert.stop" : {
+      "comment" : "Stop",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "停止"
+          }
+        }
+      }
+    },
+    "convert.stopped" : {
+      "comment" : "The conversion was stopped.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "変換を停止しました。"
+          }
+        }
+      }
+    },
+    "convert.title" : {
+      "comment" : "Convert",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "変換"
+          }
+        }
+      }
+    },
+    "convert.tracks" : {
+      "comment" : "Tracks: %lld",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "トラック数: %lld"
+          }
+        }
+      }
+    },
+    "convert.unlisted" : {
+      "comment" : "Not added to the playlist: %lld. It was closed or cannot be changed.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プレイリストに追加されなかった項目: %lld。プレイリストが閉じられたか、変更できません。"
+          }
+        }
+      }
+    },
+    "convert.untagged" : {
+      "comment" : "Saved without tags: %lld",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "タグなしで保存: %lld"
           }
         }
       }
@@ -2539,6 +2779,30 @@
         }
       }
     },
+    "menu.playlists.hotkey" : {
+      "comment" : "Keyboard Shortcut…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キーボードショートカット…"
+          }
+        }
+      }
+    },
+    "menu.playlists.hotkeyBound" : {
+      "comment" : "Keyboard Shortcut: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キーボードショートカット: %@"
+          }
+        }
+      }
+    },
     "menu.playlists.importList" : {
       "comment" : "Import Playlist",
       "extractionState" : "manual",
@@ -2871,6 +3135,18 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "並べ替え"
+          }
+        }
+      }
+    },
+    "menu.track.convert" : {
+      "comment" : "Convert…",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "変換…"
           }
         }
       }
@@ -3751,6 +4027,30 @@
         }
       }
     },
+    "playlist.hotkey.note" : {
+      "comment" : "Shows the playlist while the player's window is in front. Can be a single letter. Esc cancels, ⌫ clears.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プレーヤーのウインドウが手前にあるときにプレイリストを表示します。1文字だけでも設定できます。Escでキャンセル、⌫で消去します。"
+          }
+        }
+      }
+    },
+    "playlist.hotkey.title" : {
+      "comment" : "Playlist Keyboard Shortcut",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プレイリストのキーボードショートカット"
+          }
+        }
+      }
+    },
     "playlist.imageTrack" : {
       "comment" : "Track %@",
       "extractionState" : "manual",
@@ -4491,6 +4791,30 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "使用中"
+          }
+        }
+      }
+    },
+    "settings.adding.asksName" : {
+      "comment" : "Ask for the new playlist’s name",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新しいプレイリストの名前を確認する"
+          }
+        }
+      }
+    },
+    "settings.adding.asksNameNote" : {
+      "comment" : "When added files open a new playlist, the player asks for its name first. Cancel, and the files are not added.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "追加するファイルのために新しいプレイリストを開くとき、先にその名前を確認します。キャンセルすると、ファイルは追加されません。"
           }
         }
       }
@@ -5247,6 +5571,30 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "一時停止・再開時に音をフェード"
+          }
+        }
+      }
+    },
+    "settings.crossfade.playsOut" : {
+      "comment" : "Always play the previous track to its end",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "前の曲を必ず最後まで再生"
+          }
+        }
+      }
+    },
+    "settings.crossfade.playsOut.help" : {
+      "comment" : "Works when the new track is started from another playlist: it sounds at once, and the previous one plays to its end. Inside one playlist the change of track is the usual one.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "別のプレイリストから新しい曲を再生したときに働きます。新しい曲はすぐに鳴り始め、前の曲は最後まで再生されます。同じプレイリスト内では通常の切り替えになります。"
           }
         }
       }
@@ -6655,6 +7003,18 @@
         }
       }
     },
+    "settings.hotkeys.refused.playlist" : {
+      "comment" : "Used by playlist: %@",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プレイリストが使用中: %@"
+          }
+        }
+      }
+    },
     "settings.hotkeys.refused.system" : {
       "comment" : "Used by the system",
       "extractionState" : "manual",
@@ -7203,6 +7563,30 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "このセクションは開発中です"
+          }
+        }
+      }
+    },
+    "settings.playlists.asksName" : {
+      "comment" : "Ask for a name when creating a playlist",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プレイリストの作成時に名前を確認する"
+          }
+        }
+      }
+    },
+    "settings.playlists.asksNameNote" : {
+      "comment" : "Applies to the “+” button by the tabs, to the New Playlist command and to sending tracks to a new playlist.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "タブの横の「+」ボタン、「新規プレイリスト」コマンド、トラックを新規プレイリストへ送る操作が対象です。"
           }
         }
       }
