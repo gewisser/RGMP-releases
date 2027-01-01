@@ -5,7 +5,7 @@
 <p align="center">
   <b>A free music player for macOS.</b><br>
   Files on your disk, your own Navidrome server, internet radio from around the world, YouTube and
-  Yandex Music, in one native app with a 20-band equalizer.
+  Yandex Music, in one native app with DJ mix, AirPlay and a 20-band equalizer.
 </p>
 
 <p align="center">
@@ -43,7 +43,7 @@ No account, no subscription, no ads.
   <tr>
     <td align="center"><h3>20</h3>equalizer bands</td>
     <td align="center"><h3>11</h3>built-in sound effects</td>
-    <td align="center"><h3>36</h3>hotkey commands that work from any app</td>
+    <td align="center"><h3>45</h3>hotkey commands that work from any app</td>
     <td align="center"><h3>8</h3>formats to record radio to</td>
   </tr>
 </table>
@@ -51,17 +51,45 @@ No account, no subscription, no ads.
 ## Sound tuned to your ears
 
 <p align="center">
-  <img src="images/readme/en/equalizer.png" alt="The 20-band equalizer with its curve" width="580">
+  <img src="images/readme/en/equalizer.png" alt="The 20-band equalizer with a curve of its own for headphones" width="580">
 </p>
 
-The 20-band equalizer can keep a curve of its own for each output device: one for your headphones,
-another for your speakers, switched on by itself when the sound goes there.
+An equalizer curve of its own for each output device: one for your headphones, another for your
+speakers. All 20 bands switch by themselves when the sound goes to another device.
 
 - Eleven built-in effects: echo, reverb, flanger, chorus, bass, stereo width, a low-pass and
   high-pass filter, speed, tempo, pitch and vocal suppression
 - AudioUnit and VST3 effects in one chain over everything you play
 - Loudness normalization, and silence removed at the edges and inside a track
-- Crossfades between tracks, and soft pauses and seeks
+- Soft pauses, stops and seeks
+
+## Transitions the way a DJ does them
+
+<p align="center">
+  <img src="images/readme/en/mixing.png" alt="The DJ mix and fade settings" width="580">
+</p>
+
+DJ mix matches the tempo of the next track to the playing one without changing its pitch, lines up
+the beats and bars, and passes the bass from one track to the other on a downbeat. A pair that
+cannot be mixed cleanly gets an ordinary transition.
+
+- DJ SYNC and the automatic move to the next track, separately for each playlist
+- Ordinary crossfades, a pause between tracks, and fades, each as long as you set it
+- A jingle plays to its end under the new track instead of being cut off (in test version 2.12 for
+  now)
+
+## Sound where you want it
+
+<p align="center">
+  <img src="images/readme/en/headphones.png" alt="The main window and the Listening window: one track in the speakers, another in the headphones" width="560">
+</p>
+
+The AirPlay button sends the player's sound to one or several receivers, while the Mac's other
+programs keep playing where they did.
+
+- Listen to any track in headphones while another plays through the speakers
+- Change the output device from the menu bar, or with a hotkey from any app
+- Exclusive mode: programs that were playing through the device go silent
 
 ## A library that keeps up with your folders
 
@@ -72,10 +100,11 @@ another for your speakers, switched on by itself when the sound goes there.
 Add your music folders and the Local Files tab shows them in ten groupings. A new file turns up by
 itself, and one renamed in Finder keeps its play count and its rating.
 
-- Search across the whole collection
-- Play counts, and ratings written into the file's tags
-- An internet radio catalog by country, language and genre
-- Recording a station to eight formats
+- Search across the whole collection, play counts, and ratings written into the file's tags
+- Albums with a CUE sheet: one FLAC, APE, MP3 or WavPack file opens as separate tracks
+- A tag editor
+- An internet radio catalog by country, language and genre, and recording a station to eight formats
+- Converting tracks to eight formats (in test version 2.12 for now)
 
 ## Playlists that build themselves
 
@@ -91,6 +120,7 @@ up in it a second or two later.
 - A play queue drawn from any playlist
 - A five-star rating right in the row
 - A checkbox per track: it stays in the playlist but is not played
+- Drag tracks into Finder, a browser and other apps (in test version 2.12 for now)
 
 ## Your own server, radio and links
 
@@ -110,7 +140,9 @@ step both ways.
 ## Pictures to the music
 
 <p align="center">
-  <img src="images/readme/en/spectrum.png" alt="The visualization window with the built-in Spectrum" width="640">
+  <img src="images/readme/en/projectm.png" alt="The visualization window with a projectM preset" width="400">
+  &nbsp;&nbsp;
+  <img src="images/readme/en/spectrum.png" alt="The visualization window with the built-in Spectrum" width="400">
 </p>
 
 A visualization window of its own: resize it, move it to a second display or take it full screen.
@@ -129,12 +161,13 @@ Milkdrop presets.
   <img src="images/readme/en/menubar.png" alt="The menu of RGMP's menu bar item" width="240">
 </p>
 
-A menu bar item, the media keys, Control Center and Now Playing, a mini player and 36 commands for
-hotkeys that work from any app.
+A menu bar item, the media keys, Control Center and Now Playing, a mini player and 45 commands for
+hotkeys: each takes one key that works from any app and another for the player's window.
 
-- Light, dark or system appearance, and a color of your own
-- Window scale from 90 to 150%
-- Five interface languages: English, Russian, German, French and Japanese
+- Volume by the mouse wheel over the menu bar icon
+- Light, dark or system appearance, a color of your own, window scale from 90 to 150%
+- Five interface languages: English, Russian, German, French and Japanese, and open
+  [translations](#translations)
 - Apple Silicon and Intel, macOS 26 or later
 
 ## An AI assistant at the controls
@@ -182,7 +215,8 @@ output devices are never sent. The whole story is the
 The `.zip` next to the image is what an installed copy downloads when it updates itself, so there
 is no reason to take that one by hand.
 
-macOS 26 or newer. Universal build: Apple Silicon and Intel. Every version so far is a test version.
+macOS 26 or newer. Universal build: Apple Silicon and Intel. On the
+Releases page, a test version is marked "Pre-release".
 
 ## The first launch
 
